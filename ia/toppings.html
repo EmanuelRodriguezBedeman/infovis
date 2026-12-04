@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Topping Preferences</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1000px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #333; }
+        canvas { max-height: 700px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Pizza Topping Preferences by Gender</h1>
+        <canvas id="chart"></canvas>
+    </div>
+
+    <script>
+        const data = {
+            labels: ['Mushrooms', 'Onion', 'Ham', 'Peppers', 'Chicken', 'Pepperoni', 'Tomato', 'Bacon', 'Pineapple', 'Sweetcorn', 'Beef', 'Olives', 'Chillies', 'Jalapenos', 'Spinach', 'Pork', 'Tuna', 'Anchovies', 'Something else'],
+            datasets: [
+                {
+                    label: 'Male',
+                    data: [63, 62, 66, 63, 60, 66, 49, 56, 40, 38, 47, 33, 42, 39, 20, 34, 23, 21, 12],
+                    backgroundColor: '#4C78A8',
+                    borderColor: '#4C78A8',
+                    borderWidth: 1
+                },
+                {
+                    label: 'Female',
+                    data: [68, 63, 56, 57, 52, 46, 54, 43, 44, 46, 26, 32, 22, 21, 32, 17, 21, 15, 10],
+                    backgroundColor: '#F58518',
+                    borderColor: '#F58518',
+                    borderWidth: 1
+                }
+            ]
+        };
+
+        const config = {
+            type: 'bar',
+            data: data,
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                plugins: {
+                    title: { display: true, text: 'Preferences (%)' },
+                    legend: { position: 'top' }
+                },
+                scales: {
+                    x: { beginAtZero: true, max: 75, title: { display: true, text: 'Percentage' } },
+                    y: { title: { display: true, text: 'Topping' } }
+                }
+            }
+        };
+
+        new Chart(document.getElementById('chart'), config);
+    </script>
+</body>
+</html>
