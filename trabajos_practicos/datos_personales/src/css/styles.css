@@ -178,6 +178,9 @@ footer p { margin: 0; }
 
 .side-decor {
   --k: 1;
+  /* Separación visible entre cada dibujo y el borde del page-shell.
+     Es la misma para todos, sea cual sea el margen interno de su SVG. */
+  --gap: 24px;
   position: absolute;
   inset: 0;
   z-index: 0;
@@ -185,10 +188,11 @@ footer p { margin: 0; }
 }
 
 .decor {
+  --bw: calc(var(--w, 84px) * var(--k));
   position: absolute;
   top: var(--top, 0%);
-  width: calc(var(--w, 84px) * var(--k));
-  height: calc(var(--w, 84px) * var(--k));
+  width: var(--bw);
+  height: var(--bw);
   background-color: var(--c, rgba(139, 170, 210, 0.6));
   -webkit-mask: var(--icon) center / contain no-repeat;
   mask: var(--icon) center / contain no-repeat;
@@ -197,19 +201,22 @@ footer p { margin: 0; }
   animation-delay: var(--delay, 0s);
 }
 
+/* --dx-min / --dx-max: hasta dónde llega el dibujo (no su caja) respecto
+   del centro del cuadrado, en fracciones de su ancho. Se usan para que
+   todos queden a la misma distancia real del shell. */
 .decor--left {
-  left: calc(-1 * var(--w, 84px) * var(--k) - 6px);
+  left: calc(-1 * var(--gap) - var(--bw) * (0.5 + var(--dx-max, 0.5)));
 }
 
 .decor--right {
-  right: calc(-1 * var(--w, 84px) * var(--k) - 6px);
+  right: calc(-1 * (var(--gap) + var(--bw) * (0.5 - var(--dx-min, -0.5))));
 }
 
-.decor--notas     { --icon: url("../decor/notas.svg"); }
-.decor--vinilo    { --icon: url("../decor/vinilo.svg"); }
-.decor--tambor    { --icon: url("../decor/tambor.svg"); }
-.decor--guitarra  { --icon: url("../decor/guitarra.svg"); }
-.decor--microfono { --icon: url("../decor/microfono.svg"); }
+.decor--notas     { --icon: url("../decor/notas.svg");     --dx-min: -0.330; --dx-max: 0.382; }
+.decor--vinilo    { --icon: url("../decor/vinilo.svg");    --dx-min: -0.473; --dx-max: 0.457; }
+.decor--tambor    { --icon: url("../decor/tambor.svg");    --dx-min: -0.453; --dx-max: 0.453; }
+.decor--guitarra  { --icon: url("../decor/guitarra.svg");  --dx-min: -0.274; --dx-max: 0.175; }
+.decor--microfono { --icon: url("../decor/microfono.svg"); --dx-min: -0.328; --dx-max: 0.328; }
 
 @media (prefers-reduced-motion: reduce) {
   .decor { animation: none; }
