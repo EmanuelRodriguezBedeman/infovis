@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datos Personales - Visualizaciones</title>
+  <link rel="stylesheet" href="src/css/styles.css">
+  <script src="https://public.flourish.studio/resources/embed.js"></script>
+</head>
+<body>
+
+  <div class="page-shell">
+
+    <!-- Dibujos musicales que acompañan todo el alto de la página -->
+    <div class="side-decor" aria-hidden="true">
+      <span class="decor decor--notas decor--left" style="--top: 2%; --w: 64px; --c: rgba(223, 234, 247, 0.35); --r: -8deg; --dur: 11s;"></span>
+      <span class="decor decor--tambor decor--right" style="--top: 5%; --w: 88px; --c: rgba(139, 170, 210, 0.7); --r: 6deg; --dur: 13s; --delay: -3s;"></span>
+      <span class="decor decor--guitarra decor--left" style="--top: 13%; --w: 96px; --c: rgba(76, 120, 168, 0.75); --r: -45deg; --dur: 15s; --delay: -2s;"></span>
+      <span class="decor decor--guitarra decor--right" style="--top: 23%; --w: 96px; --c: rgba(223, 234, 247, 0.3); --r: -45deg; --dur: 16s; --delay: -5s;"></span>
+      <span class="decor decor--microfono decor--left" style="--top: 34%; --w: 84px; --c: rgba(139, 170, 210, 0.7); --r: 10deg; --dur: 12s; --delay: -1s;"></span>
+      <span class="decor decor--notas decor--right" style="--top: 44%; --w: 72px; --c: rgba(76, 120, 168, 0.7); --r: -10deg; --dur: 14s; --delay: -6s;"></span>
+      <span class="decor decor--guitarra decor--left" style="--top: 55%; --w: 92px; --c: rgba(139, 170, 210, 0.65); --r: -45deg; --dur: 17s; --delay: -4s;"></span>
+      <span class="decor decor--tambor decor--right" style="--top: 66%; --w: 84px; --c: rgba(56, 92, 145, 0.9); --r: -6deg; --dur: 13s; --delay: -2s;"></span>
+      <span class="decor decor--guitarra decor--left" style="--top: 77%; --w: 88px; --c: rgba(76, 120, 168, 0.7); --r: -45deg; --dur: 15s; --delay: -7s;"></span>
+      <span class="decor decor--microfono decor--right" style="--top: 88%; --w: 76px; --c: rgba(223, 234, 247, 0.3); --r: -8deg; --dur: 12s; --delay: -3s;"></span>
+      <span class="decor decor--vinilo decor--left" style="--top: 95%; --w: 68px; --c: rgba(139, 170, 210, 0.65); --r: 12deg; --dur: 10s; --delay: -4s;"></span>
+    </div>
+
+    <header>
+      <h1>Datos Personales</h1>
+      <p>TP de Visualización de Datos — historial de escucha de YouTube Music</p>
+    </header>
+
+    <main class="grid">
+
+      <!-- ============================================================
+           RAWGraphs
+           ============================================================ -->
+      <section class="card">
+        <h2 class="question">¿Qué tan constante o irregular es tu escucha a lo largo de los años?</h2>
+        <div class="chart-slot">
+          <object data="src/graphs/calendar_heatmap.svg" type="image/svg+xml"></object>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           Flourish
+           ============================================================ -->
+      <section class="card">
+        <h2>Flourish</h2>
+        <div class="chart-slot">
+          <!-- Flourish -->
+          <div class="placeholder">
+            Flourish
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           Datawrapper
+           ============================================================ -->
+      <section class="card">
+        <h2>Datawrapper</h2>
+        <div class="chart-slot">
+          <!-- Datawrapper-->
+          <div class="placeholder">
+            Datawrapper
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           Tableau Public
+           ============================================================ -->
+      <section class="card">
+        <h2>Tableau</h2>
+        <div class="chart-slot">
+          <!-- Tableau Public -->
+          <div class="placeholder">
+            Tableau Public
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Visualización de Datos — ITBA</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

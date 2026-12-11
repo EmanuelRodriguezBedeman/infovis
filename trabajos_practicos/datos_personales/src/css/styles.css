@@ -1,0 +1,235 @@
+/* ============================================================
+   Estilos del TP de Datos Personales
+   Paleta basada en los azules del calendar heatmap (RAWGraphs):
+   #08306b · #385c91 · #4c78a8 · #a9c4eb
+   ============================================================ */
+
+:root {
+  --bg-deep: #071322;
+  --bg-deep-2: #0a1c31;
+  --ink: #0a2540;
+  --ink-soft: #1b3b5d;
+  --ink-muted: #33587e;
+  --accent: #385c91;
+  --accent-soft: #4c78a8;
+  --line: #bfd1e4;
+  --surface: #eaf1f8;
+  --card: #f2f7fc;
+  --surface-deep: #dfe9f4;
+  --shadow: rgba(4, 14, 27, 0.45);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 30px clamp(24px, 10vw, 200px);
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background-color: var(--bg-deep);
+  background-image:
+    radial-gradient(1100px 700px at 10% -12%, #14375c 0%, transparent 58%),
+    radial-gradient(900px 650px at 102% 8%, #0e2f52 0%, transparent 55%),
+    radial-gradient(800px 600px at 50% 118%, #0b2641 0%, transparent 60%),
+    linear-gradient(165deg, #071322 0%, #08182b 52%, #050f1b 100%);
+}
+
+::selection {
+  background: rgba(76, 120, 168, 0.35);
+  color: var(--ink);
+}
+
+@keyframes floaty {
+  from { translate: 0 0; }
+  to   { translate: var(--dx, 8px) -18px; }
+}
+
+/* ------------------------------------------------------------
+   Contenido
+   ------------------------------------------------------------ */
+
+.page-shell {
+  position: relative;
+  z-index: 1;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 34px 26px;
+  background: linear-gradient(180deg, #edf3f9 0%, #e5eef7 100%);
+  border: 1px solid rgba(169, 196, 235, 0.5);
+  border-radius: 20px;
+  box-shadow:
+    0 26px 60px var(--shadow),
+    inset 0 1px 0 rgba(235, 243, 250, 0.8);
+}
+
+/* El contenido queda por encima de los dibujos laterales */
+.page-shell > header,
+.page-shell > main,
+.page-shell > footer {
+  position: relative;
+  z-index: 1;
+}
+
+header {
+  max-width: 760px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+}
+
+header p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 26px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(10, 37, 64, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h2 {
+  margin: 0;
+  padding: 15px 20px;
+  font-size: 1.05rem;
+  color: var(--ink);
+  background: linear-gradient(180deg, rgba(214, 228, 242, 0.85), rgba(225, 236, 247, 0.55));
+  border-bottom: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+}
+
+.card h2.question {
+  text-align: center;
+}
+
+.chart-slot {
+  padding: 20px;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-slot > * {
+  width: 100%;
+}
+
+.chart-slot > object {
+  height: auto;
+  display: block;
+}
+
+.placeholder {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px;
+  border: 2px dashed rgba(76, 120, 168, 0.5);
+  border-radius: 8px;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  background: linear-gradient(180deg, var(--surface) 0%, var(--surface-deep) 100%);
+}
+
+.placeholder code {
+  color: var(--ink);
+  background: rgba(76, 120, 168, 0.12);
+  border: 1px solid rgba(76, 120, 168, 0.18);
+  border-radius: 5px;
+  padding: 2px 6px;
+  font-size: 0.82em;
+}
+
+footer {
+  margin: 30px auto 0;
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+}
+
+footer p { margin: 0; }
+
+/* ------------------------------------------------------------
+   Dibujos musicales a los costados del page-shell.
+   Son SVG en src/decor/ usados como máscara para poder
+   pintarlos con los colores de la paleta.
+   ------------------------------------------------------------ */
+
+.side-decor {
+  --k: 1;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.decor {
+  position: absolute;
+  top: var(--top, 0%);
+  width: calc(var(--w, 84px) * var(--k));
+  height: calc(var(--w, 84px) * var(--k));
+  background-color: var(--c, rgba(139, 170, 210, 0.6));
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+  rotate: var(--r, 0deg);
+  animation: floaty var(--dur, 12s) ease-in-out infinite alternate;
+  animation-delay: var(--delay, 0s);
+}
+
+.decor--left {
+  left: calc(-1 * var(--w, 84px) * var(--k) - 6px);
+}
+
+.decor--right {
+  right: calc(-1 * var(--w, 84px) * var(--k) - 6px);
+}
+
+.decor--notas     { --icon: url("../decor/notas.svg"); }
+.decor--vinilo    { --icon: url("../decor/vinilo.svg"); }
+.decor--tambor    { --icon: url("../decor/tambor.svg"); }
+.decor--guitarra  { --icon: url("../decor/guitarra.svg"); }
+.decor--microfono { --icon: url("../decor/microfono.svg"); }
+
+@media (prefers-reduced-motion: reduce) {
+  .decor { animation: none; }
+}
+
+@media (max-width: 1180px) {
+  .side-decor { --k: 0.82; }
+}
+
+@media (min-width: 1600px) {
+  .side-decor { --k: 1.15; }
+}
+
+@media (max-width: 900px) {
+  .side-decor { display: none; }
+}
+
+@media (max-width: 640px) {
+  body { padding: 14px; }
+  .page-shell { padding: 22px 18px 18px; border-radius: 16px; }
+  header h1 { font-size: 1.6rem; }
+  .chart-slot { padding: 14px; }
+}
