@@ -1,43 +1,42 @@
-/* ============================================================
-   Estilos del TP de Datos Personales
-   Paleta basada en los azules del calendar heatmap (RAWGraphs):
+/* Diario de escucha. Paleta del calendar heatmap:
    #08306b · #385c91 · #4c78a8 · #a9c4eb
-   ============================================================ */
+   Un acento de etiqueta de vinilo para que no quede un dashboard. */
 
 :root {
   --bg-deep: #071322;
-  --bg-deep-2: #0a1c31;
-  --ink: #0a2540;
-  --ink-soft: #1b3b5d;
-  --ink-muted: #33587e;
+  --ink: #10243c;
+  --ink-soft: #2c4a68;
+  --ink-muted: #5b7690;
   --accent: #385c91;
-  --accent-soft: #4c78a8;
-  --line: #bfd1e4;
-  --surface: #eaf1f8;
-  --card: #f2f7fc;
-  --surface-deep: #dfe9f4;
-  --shadow: rgba(4, 14, 27, 0.45);
+  --line: #d5e2ee;
+  --paper: #f4efe6;
+  --paper-2: #efe7da;
+  --card: #fbf8f2;
+  --stamp: #9c3b3b;
+  --shadow: rgba(4, 14, 27, 0.5);
+  --serif: "Fraunces", "Palatino Linotype", Palatino, serif;
+  --sans: "Outfit", "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  padding: 30px clamp(24px, 10vw, 200px);
+  padding: 36px clamp(20px, 8vw, 160px);
   min-height: 100vh;
   overflow-x: hidden;
-  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  font-family: var(--sans);
+  font-weight: 360;
   color: var(--ink);
   background-color: var(--bg-deep);
   background-image:
-    radial-gradient(1100px 700px at 10% -12%, #14375c 0%, transparent 58%),
-    radial-gradient(900px 650px at 102% 8%, #0e2f52 0%, transparent 55%),
-    radial-gradient(800px 600px at 50% 118%, #0b2641 0%, transparent 60%),
-    linear-gradient(165deg, #071322 0%, #08182b 52%, #050f1b 100%);
+    radial-gradient(1100px 700px at 8% -10%, #14375c 0%, transparent 58%),
+    radial-gradient(900px 650px at 104% 6%, #0e2f52 0%, transparent 55%),
+    linear-gradient(168deg, #071322 0%, #08182b 55%, #050f1b 100%);
 }
 
 ::selection {
-  background: rgba(76, 120, 168, 0.35);
+  background: rgba(156, 59, 59, 0.22);
   color: var(--ink);
 }
 
@@ -46,140 +45,222 @@ body {
   to   { translate: var(--dx, 8px) -18px; }
 }
 
-/* ------------------------------------------------------------
-   Contenido
-   ------------------------------------------------------------ */
-
 .page-shell {
   position: relative;
   z-index: 1;
-  max-width: 1080px;
+  max-width: 980px;
   margin: 0 auto;
-  padding: 32px 34px 26px;
-  background: linear-gradient(180deg, #edf3f9 0%, #e5eef7 100%);
-  border: 1px solid rgba(169, 196, 235, 0.5);
-  border-radius: 20px;
+  padding: 48px 48px 32px;
+  background:
+    linear-gradient(90deg, rgba(156, 59, 59, 0.55) 0 7px, transparent 7px),
+    repeating-linear-gradient(
+      180deg,
+      transparent 0 27px,
+      rgba(56, 92, 145, 0.045) 27px 28px
+    ),
+    linear-gradient(180deg, var(--paper) 0%, var(--paper-2) 100%);
+  border-radius: 6px 18px 18px 6px;
   box-shadow:
-    0 26px 60px var(--shadow),
-    inset 0 1px 0 rgba(235, 243, 250, 0.8);
+    0 28px 70px var(--shadow),
+    inset 0 1px 0 rgba(255, 252, 246, 0.7);
 }
 
-/* El contenido queda por encima de los dibujos laterales */
 .page-shell > header,
+.page-shell > nav,
 .page-shell > main,
 .page-shell > footer {
   position: relative;
   z-index: 1;
 }
 
-header {
-  max-width: 760px;
-  margin: 0 auto 28px;
-  text-align: center;
+.mast {
+  max-width: 40rem;
+  margin: 0 0 28px;
+  padding-left: 8px;
 }
 
-header h1 {
-  margin: 0 0 8px;
-  font-size: 2rem;
-  letter-spacing: 0.01em;
+.kicker {
+  margin: 0 0 14px;
+  font-size: 0.72rem;
+  font-weight: 640;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--stamp);
+}
+
+.mast h1 {
+  margin: 0 0 14px;
+  font-family: var(--serif);
+  font-weight: 460;
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
   color: var(--ink);
 }
 
-header p {
+.lede {
+  margin: 0;
+  max-width: 38rem;
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 28px 0 0;
+}
+
+.facts div {
+  padding-top: 10px;
+  border-top: 1px solid rgba(16, 36, 60, 0.22);
+}
+
+.facts dt {
+  font-size: 0.68rem;
+  font-weight: 640;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.facts dd {
+  margin: 4px 0 0;
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  font-weight: 620;
+  letter-spacing: -0.03em;
+}
+
+.suite {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 8px 0 36px;
+  padding: 14px 8px 0;
+  border-top: 1px solid rgba(16, 36, 60, 0.12);
+}
+
+.suite a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.suite a span {
+  font-family: var(--serif);
+  color: var(--stamp);
+  margin-right: 4px;
+}
+
+.suite a:hover { color: var(--ink); }
+
+.movement {
+  margin: 0 0 42px;
+  padding: 8px 0 8px;
+}
+
+.movement-head {
+  max-width: 40rem;
+  margin-bottom: 16px;
+  padding-left: 8px;
+}
+
+.tool {
+  margin: 0 0 6px;
+  font-size: 0.72rem;
+  font-weight: 640;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.movement h2 {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-weight: 460;
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.movement-head p:last-child {
   margin: 0;
   color: var(--ink-soft);
-  font-size: 0.95rem;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 26px;
-}
-
-.card {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  box-shadow: 0 10px 24px rgba(10, 37, 64, 0.1);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-
-.card h2 {
-  margin: 0;
-  padding: 15px 20px;
-  font-size: 1.05rem;
-  color: var(--ink);
-  background: linear-gradient(180deg, rgba(214, 228, 242, 0.85), rgba(225, 236, 247, 0.55));
-  border-bottom: 1px solid var(--line);
-  border-left: 4px solid var(--accent);
-}
-
-.card h2.question {
-  text-align: center;
+  line-height: 1.55;
 }
 
 .chart-slot {
-  padding: 20px;
-  min-height: 340px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.chart-slot > * {
-  width: 100%;
+  padding: 8px;
+  background: var(--card);
+  border-radius: 4px;
+  box-shadow: 0 1px 0 rgba(16, 36, 60, 0.06);
 }
 
 .chart-slot > object {
+  width: 100%;
   height: auto;
   display: block;
 }
 
 .placeholder {
-  height: 300px;
+  min-height: 280px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 18px;
   text-align: center;
-  padding: 16px;
-  border: 2px dashed rgba(76, 120, 168, 0.5);
-  border-radius: 8px;
-  color: var(--ink-soft);
-  font-size: 0.9rem;
-  background: linear-gradient(180deg, var(--surface) 0%, var(--surface-deep) 100%);
+  color: var(--ink-muted);
 }
 
-.placeholder code {
+.placeholder::before {
+  content: "";
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 50% 50%,
+      var(--paper) 0 7px,
+      #1a3350 8px 16px,
+      #0c1c30 17px 46px,
+      rgba(16, 36, 60, 0.28) 47px 48px,
+      #16304c 49px);
+  box-shadow: 0 12px 22px rgba(16, 36, 60, 0.14);
+}
+
+.placeholder p { margin: 0; font-size: 0.95rem; }
+
+.coda {
+  margin: 8px 8px 12px;
+  padding: 18px 8px 4px;
+  border-top: 1px solid rgba(16, 36, 60, 0.16);
+  max-width: 40rem;
+}
+
+.coda p:last-child {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  line-height: 1.45;
   color: var(--ink);
-  background: rgba(76, 120, 168, 0.12);
-  border: 1px solid rgba(76, 120, 168, 0.18);
-  border-radius: 5px;
-  padding: 2px 6px;
-  font-size: 0.82em;
 }
 
 footer {
-  margin: 30px auto 0;
-  text-align: center;
+  margin: 28px 8px 0;
   color: var(--ink-muted);
-  font-size: 0.85rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
 }
 
 footer p { margin: 0; }
 
-/* ------------------------------------------------------------
-   Dibujos musicales a los costados del page-shell.
-   Son SVG en src/decor/ usados como máscara para poder
-   pintarlos con los colores de la paleta.
-   ------------------------------------------------------------ */
+/* Dibujos laterales. SVG de src/decor/ como máscara. */
 
 .side-decor {
   --k: 1;
-  /* Separación visible entre cada dibujo y el borde del page-shell.
-     Es la misma para todos, sea cual sea el margen interno de su SVG. */
   --gap: 24px;
   position: absolute;
   inset: 0;
@@ -201,9 +282,6 @@ footer p { margin: 0; }
   animation-delay: var(--delay, 0s);
 }
 
-/* --dx-min / --dx-max: hasta dónde llega el dibujo (no su caja) respecto
-   del centro del cuadrado, en fracciones de su ancho. Se usan para que
-   todos queden a la misma distancia real del shell. */
 .decor--left {
   left: calc(-1 * var(--gap) - var(--bw) * (0.5 + var(--dx-max, 0.5)));
 }
@@ -234,9 +312,17 @@ footer p { margin: 0; }
   .side-decor { display: none; }
 }
 
+@media (max-width: 720px) {
+  .facts { grid-template-columns: 1fr 1fr; }
+}
+
 @media (max-width: 640px) {
   body { padding: 14px; }
-  .page-shell { padding: 22px 18px 18px; border-radius: 16px; }
-  header h1 { font-size: 1.6rem; }
-  .chart-slot { padding: 14px; }
+  .page-shell {
+    padding: 28px 18px 18px;
+    background:
+      linear-gradient(90deg, rgba(156, 59, 59, 0.55) 0 5px, transparent 5px),
+      linear-gradient(180deg, var(--paper) 0%, var(--paper-2) 100%);
+  }
+  .mast h1 { font-size: 2.4rem; }
 }

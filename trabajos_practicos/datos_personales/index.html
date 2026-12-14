@@ -3,7 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Datos Personales - Visualizaciones</title>
+  <title>Un diario de escucha — Datos personales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,460;9..144,620&family=Outfit:wght@360;500;640&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="src/css/styles.css">
   <script src="https://public.flourish.studio/resources/embed.js"></script>
 </head>
@@ -11,7 +14,6 @@
 
   <div class="page-shell">
 
-    <!-- Dibujos musicales que acompañan todo el alto de la página -->
     <div class="side-decor" aria-hidden="true">
       <span class="decor decor--notas decor--left" style="--top: 2%; --w: 64px; --c: rgba(223, 234, 247, 0.35); --dur: 11s;"></span>
       <span class="decor decor--tambor decor--right" style="--top: 5%; --w: 88px; --c: rgba(139, 170, 210, 0.7); --dur: 13s; --delay: -3s;"></span>
@@ -26,61 +28,116 @@
       <span class="decor decor--vinilo decor--left" style="--top: 95%; --w: 68px; --c: rgba(139, 170, 210, 0.65); --dur: 10s; --delay: -4s;"></span>
     </div>
 
-    <header>
-      <h1>Datos Personales</h1>
-      <p>TP de Visualización de Datos — historial de escucha de YouTube Music</p>
+    <header class="mast">
+      <p class="kicker">ITBA · Visualización de datos · historial de YouTube Music</p>
+      <h1>Un diario de escucha</h1>
+      <p class="lede">
+        Cada play deja una marca: el día, el artista, cuánto duró la canción y cuánto
+        de eso dejé sonar. Estas páginas leen ese rastro como las notas interiores
+        de un disco. Cuatro preguntas, cuatro gráficos.
+      </p>
+
+      <dl class="facts">
+        <div>
+          <dt>Sesiones</dt>
+          <dd>670</dd>
+        </div>
+        <div>
+          <dt>Artistas</dt>
+          <dd>287</dd>
+        </div>
+        <div>
+          <dt>Géneros</dt>
+          <dd>8</dd>
+        </div>
+        <div>
+          <dt>Día más lleno</dt>
+          <dd>Domingo</dd>
+        </div>
+      </dl>
     </header>
 
-    <main class="grid">
+    <nav class="suite" aria-label="Recorrido">
+      <a href="#constancia"><span>I</span> Constancia</a>
+      <a href="#artistas"><span>II</span> Artistas</a>
+      <a href="#semana"><span>III</span> La semana</a>
+      <a href="#generos"><span>IV</span> Géneros</a>
+    </nav>
 
-      <!-- ============================================================
-           RAWGraphs
-           ============================================================ -->
-      <section class="card">
-        <h2 class="question">¿Qué tan constante o irregular soy escuchando música?</h2>
-        <div class="chart-slot">
-          <object data="src/graphs/calendar_heatmap.svg" type="image/svg+xml"></object>
-        </div>
+    <main>
+
+      <section class="movement" id="constancia">
+        <header class="movement-head">
+          <p class="tool">I · RAWGraphs</p>
+          <h2>¿Qué tan constante o irregular soy escuchando música?</h2>
+          <p>
+            El domingo suma 958 reproducciones y el sábado 937. El jueves baja a 698.
+            El calendario muestra si ese volumen arma rachas o aparece en días sueltos.
+          </p>
+        </header>
+        <figure class="chart-slot">
+          <object data="src/graphs/calendar_heatmap.svg" type="image/svg+xml" aria-label="Calendario de escucha"></object>
+        </figure>
       </section>
 
-      <!-- ============================================================
-           Flourish
-           ============================================================ -->
-      <section class="card">
-        <h2>Flourish</h2>
+      <section class="movement" id="artistas">
+        <header class="movement-head">
+          <p class="tool">II · Flourish</p>
+          <h2>¿A quién vuelvo una y otra vez?</h2>
+          <p>
+            Pink Floyd encabeza el conteo, con 518 reproducciones. Después vienen
+            Él Mató a un Policía Motorizado (379) y Massacre (266). David Gilmour
+            aparece aparte, con 132: la cima puede ser un artista o un mundo entero.
+          </p>
+        </header>
         <div class="chart-slot">
-          <!-- Flourish -->
           <div class="placeholder">
-            Flourish
+            <p>El gráfico de Flourish entra acá.</p>
           </div>
         </div>
       </section>
 
-      <!-- ============================================================
-           Datawrapper
-           ============================================================ -->
-      <section class="card">
-        <h2>Datawrapper</h2>
+      <section class="movement" id="semana">
+        <header class="movement-head">
+          <p class="tool">III · Datawrapper</p>
+          <h2>¿El fin de semana suena distinto que la semana?</h2>
+          <p>
+            De domingo a jueves el conteo cae de a poco. Falta ver si cambia solo
+            la cantidad de plays o también quién suena.
+          </p>
+        </header>
         <div class="chart-slot">
-          <!-- Datawrapper-->
           <div class="placeholder">
-            Datawrapper
+            <p>El gráfico de Datawrapper entra acá.</p>
           </div>
         </div>
       </section>
 
-      <!-- ============================================================
-           Tableau Public
-           ============================================================ -->
-      <section class="card">
-        <h2>Tableau</h2>
+      <section class="movement" id="generos">
+        <header class="movement-head">
+          <p class="tool">IV · Tableau</p>
+          <h2>¿El metal es amplitud y el punk es fidelidad?</h2>
+          <p>
+            El catálogo tiene ocho géneros: Metal, Punk, Rock, Blues, Hardcore, Rap,
+            Jazz y un resto llamado Otro. El metal suma 1.526 reproducciones entre
+            65 artistas. El punk suma 874 entre solo 18. Uno se abre. El otro insiste.
+          </p>
+        </header>
         <div class="chart-slot">
-          <!-- Tableau Public -->
           <div class="placeholder">
-            Tableau Public
+            <p>El gráfico de Tableau entra acá.</p>
           </div>
         </div>
       </section>
+
+      <aside class="coda">
+        <p class="tool">Coda</p>
+        <p>
+          Lo que suena dura, en la mediana, 246 segundos: cerca de cuatro minutos.
+          Las excepciones son piezas largas. <em>Echoes</em> de Pink Floyd pasa los
+          veinte minutos. Un registro en vivo de Metallica llega a más de dos horas.
+        </p>
+      </aside>
 
     </main>
 
