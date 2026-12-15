@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Infoviz — El producto por habitante</title>
+  <style>
+    :root {
+      --ink: #111;
+      --rule: #111;
+      --paper: #f3efe4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #d9d3c5;
+      color: var(--ink);
+      font-family: "Times New Roman", Times, serif;
+    }
+    .sheet {
+      max-width: 980px;
+      margin: 24px auto;
+      padding: 28px 36px 48px;
+      background: var(--paper);
+      border: 1px solid #111;
+      box-shadow: 0 0 0 8px var(--paper), 0 0 0 9px #111;
+    }
+    .masthead {
+      text-align: center;
+      border-top: 3px solid var(--rule);
+      border-bottom: 3px double var(--rule);
+      padding: 8px 0 10px;
+    }
+    .kicker {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 12px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+    }
+    h1.paper {
+      margin: 4px 0 2px;
+      font-weight: 700;
+      font-size: 68px;
+      line-height: 0.9;
+      letter-spacing: -0.02em;
+    }
+    .edition {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 8px;
+      font-size: 13px;
+      font-variant: small-caps;
+      letter-spacing: 0.04em;
+    }
+    .banner {
+      margin: 14px 0 8px;
+      text-align: center;
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 6px;
+    }
+    h2 {
+      margin: 8px 0 10px;
+      font-size: 40px;
+      line-height: 1.05;
+      font-weight: 700;
+      text-align: center;
+    }
+    .deck {
+      margin: 0 auto 16px;
+      max-width: 42em;
+      text-align: center;
+      font-size: 18px;
+      font-style: italic;
+      line-height: 1.35;
+    }
+    .byline {
+      text-align: center;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      margin-bottom: 18px;
+    }
+    .columns em { font-style: italic; }
+    .chart-lead {
+      margin: 0 0 8px;
+      font-size: 16px;
+      line-height: 1.45;
+      text-align: justify;
+    }
+    .columns {
+      column-count: 2;
+      column-gap: 28px;
+      column-rule: 1px solid var(--rule);
+      font-size: 17px;
+      line-height: 1.45;
+      text-align: justify;
+      hyphens: auto;
+    }
+    .columns p { margin: 0 0 0.8em; }
+    .columns p:first-child::first-letter {
+      float: left;
+      font-size: 58px;
+      line-height: 0.8;
+      padding-right: 6px;
+      font-weight: 700;
+    }
+    .charts {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 22px;
+      border-top: 3px solid var(--rule);
+      padding-top: 16px;
+    }
+    figure {
+      margin: 0;
+      break-inside: avoid;
+    }
+    .chart-frame {
+      min-height: 220px;
+      border: 1px solid var(--rule);
+      background:
+        linear-gradient(to right, transparent 31px, rgba(0,0,0,0.06) 32px) 0 0 / 32px 100%,
+        linear-gradient(to bottom, transparent 23px, rgba(0,0,0,0.06) 24px) 0 0 / 100% 24px,
+        #f7f4ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    figcaption {
+      margin-top: 6px;
+      font-size: 14px;
+      line-height: 1.35;
+    }
+    figcaption strong {
+      font-variant: small-caps;
+      letter-spacing: 0.04em;
+    }
+    footer {
+      margin-top: 22px;
+      border-top: 3px double var(--rule);
+      padding-top: 8px;
+      font-size: 12px;
+      text-align: center;
+      letter-spacing: 0.04em;
+    }
+    @media (max-width: 720px) {
+      .sheet { margin: 0; padding: 16px; box-shadow: none; }
+      h1.paper { font-size: 46px; }
+      h2 { font-size: 30px; }
+      .columns { column-count: 1; column-rule: none; }
+      .edition { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="masthead">
+      <p class="kicker">Edición datos</p>
+      <h1 class="paper">Infoviz</h1>
+      <div class="edition">
+        <span>Vol. I · Nº 1</span>
+        <span>Buenos Aires</span>
+        <span>Diciembre de 2026</span>
+      </div>
+    </header>
+
+    <p class="banner">Economía · Crecimiento y empleo</p>
+    <h2>Qué mide el producto por habitante</h2>
+    <p class="deck">El PIB por persona, en dólares corrientes, dice cuánto produce una economía en un año y lo reparte entre quienes viven ahí. No descuenta la inflación.</p>
+    <p class="byline">Fuente: World Development Indicators · World Bank Data Group, Data360</p>
+
+    <div class="columns">
+      <p>El producto interno bruto es el ingreso que se genera al producir bienes y servicios dentro de un territorio durante <em>un año</em>. Se puede armar por lo que se gasta, por lo que se paga en ingresos o por lo que se produce. Dividido por la población, ese total pasa a ser una cifra <em>por habitante</em>.</p>
+      <p>Esta nota usa la versión en <em>dólares corrientes</em>, sin corregir por el cambio de precios. Un aumento puede venir de producir más, de precios más altos o de un dólar más barato frente a la moneda local. Por eso no alcanza, solo, para decir si la gente vive mejor.</p>
+      <p>La serie es <em>anual</em> y corre de <em>1960</em> a <em>2025</em>. Cada fila es un lugar y un año. El lugar puede ser un país, como <em>Argentina</em>, o un agregado, como <em>el mundo</em>, <em>América Latina</em> o el grupo de <em>ingreso alto</em>. Los gráficos de abajo van a usar esa tabla completa.</p>
+    </div>
+
+    <section class="charts" aria-label="Gráficos de la nota">
+      <p class="chart-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum. Donec ullamcorper nulla non metus auctor fringilla.</p>
+      <figure id="grafico-1">
+        <div class="chart-frame" data-slot="1">Gráfico 1</div>
+        <figcaption><strong>Gráfico 1.</strong> Espacio reservado.</figcaption>
+      </figure>
+      <p class="chart-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Aenean lacinia bibendum nulla sed consectetur. Vestibulum id ligula porta felis euismod semper.</p>
+      <figure id="grafico-2">
+        <div class="chart-frame" data-slot="2">Gráfico 2</div>
+        <figcaption><strong>Gráfico 2.</strong> Espacio reservado.</figcaption>
+      </figure>
+      <p class="chart-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas faucibus mollis interdum. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>
+      <figure id="grafico-3">
+        <div class="chart-frame" data-slot="3">Gráfico 3</div>
+        <figcaption><strong>Gráfico 3.</strong> Espacio reservado.</figcaption>
+      </figure>
+    </section>
+
+    <footer>Infoviz · WB_WDI_NY_GDP_PCAP_CD · GDP per capita (current US$)</footer>
+  </article>
+</body>
+</html>
