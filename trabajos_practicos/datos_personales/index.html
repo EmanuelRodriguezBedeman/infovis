@@ -15,52 +15,79 @@
   <div class="page-shell">
 
     <div class="side-decor" aria-hidden="true">
-      <span class="decor decor--notas decor--left" style="--top: 2%; --w: 64px; --c: rgba(223, 234, 247, 0.35); --dur: 11s;"></span>
-      <span class="decor decor--tambor decor--right" style="--top: 5%; --w: 88px; --c: rgba(139, 170, 210, 0.7); --dur: 13s; --delay: -3s;"></span>
-      <span class="decor decor--guitarra decor--left" style="--top: 13%; --w: 96px; --c: rgba(76, 120, 168, 0.75); --r: -45deg; --dur: 15s; --delay: -2s;"></span>
-      <span class="decor decor--guitarra decor--right" style="--top: 23%; --w: 96px; --c: rgba(223, 234, 247, 0.3); --r: -45deg; --dur: 16s; --delay: -5s;"></span>
-      <span class="decor decor--microfono decor--left" style="--top: 34%; --w: 84px; --c: rgba(139, 170, 210, 0.7); --dur: 12s; --delay: -1s;"></span>
-      <span class="decor decor--notas decor--right" style="--top: 44%; --w: 72px; --c: rgba(76, 120, 168, 0.7); --dur: 14s; --delay: -6s;"></span>
-      <span class="decor decor--guitarra decor--left" style="--top: 55%; --w: 92px; --c: rgba(139, 170, 210, 0.65); --r: -45deg; --dur: 17s; --delay: -4s;"></span>
-      <span class="decor decor--tambor decor--right" style="--top: 66%; --w: 84px; --c: rgba(56, 92, 145, 0.9); --dur: 13s; --delay: -2s;"></span>
-      <span class="decor decor--guitarra decor--left" style="--top: 77%; --w: 88px; --c: rgba(76, 120, 168, 0.7); --r: -45deg; --dur: 15s; --delay: -7s;"></span>
-      <span class="decor decor--microfono decor--right" style="--top: 88%; --w: 76px; --c: rgba(223, 234, 247, 0.3); --dur: 12s; --delay: -3s;"></span>
-      <span class="decor decor--vinilo decor--left" style="--top: 95%; --w: 68px; --c: rgba(139, 170, 210, 0.65); --dur: 10s; --delay: -4s;"></span>
+      <span class="decor decor--notas decor--left" style="--top: 2%; --w: 64px; --c: rgba(255, 255, 255, 0.28); --dur: 11s;"></span>
+      <span class="decor decor--tambor decor--right" style="--top: 5%; --w: 88px; --c: rgba(255, 78, 69, 0.55); --dur: 13s; --delay: -3s;"></span>
+      <span class="decor decor--guitarra decor--left" style="--top: 13%; --w: 96px; --c: rgba(255, 255, 255, 0.22); --r: -45deg; --dur: 15s; --delay: -2s;"></span>
+      <span class="decor decor--guitarra decor--right" style="--top: 23%; --w: 96px; --c: rgba(255, 78, 69, 0.35); --r: -45deg; --dur: 16s; --delay: -5s;"></span>
+      <span class="decor decor--microfono decor--left" style="--top: 34%; --w: 84px; --c: rgba(255, 255, 255, 0.2); --dur: 12s; --delay: -1s;"></span>
+      <span class="decor decor--notas decor--right" style="--top: 44%; --w: 72px; --c: rgba(255, 78, 69, 0.4); --dur: 14s; --delay: -6s;"></span>
+      <span class="decor decor--guitarra decor--left" style="--top: 55%; --w: 92px; --c: rgba(255, 255, 255, 0.18); --r: -45deg; --dur: 17s; --delay: -4s;"></span>
+      <span class="decor decor--tambor decor--right" style="--top: 66%; --w: 84px; --c: rgba(255, 255, 255, 0.22); --dur: 13s; --delay: -2s;"></span>
+      <span class="decor decor--guitarra decor--left" style="--top: 77%; --w: 88px; --c: rgba(255, 78, 69, 0.32); --r: -45deg; --dur: 15s; --delay: -7s;"></span>
+      <span class="decor decor--microfono decor--right" style="--top: 88%; --w: 76px; --c: rgba(255, 255, 255, 0.2); --dur: 12s; --delay: -3s;"></span>
+      <span class="decor decor--vinilo decor--left" style="--top: 95%; --w: 68px; --c: rgba(255, 78, 69, 0.4); --dur: 10s; --delay: -4s;"></span>
     </div>
 
     <header class="mast">
-      <p class="kicker">ITBA · Visualización de datos · historial de YouTube Music</p>
+      <p class="kicker">
+        <span>ITBA · Visualización de datos</span>
+        <span class="source">
+          <svg class="ytm-mark" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="1" y="4" width="22" height="16" rx="5" fill="#ff0033"/>
+            <path d="M10 8.5v7l6.2-3.5L10 8.5z" fill="#fff"/>
+          </svg>
+          YouTube Music
+        </span>
+      </p>
       <h1>Un diario de escucha</h1>
       <p class="lede">
-        Cada play deja una marca: el día, el artista, cuánto duró la canción y cuánto
-        de eso dejé sonar. Estas páginas leen ese rastro como las notas interiores
-        de un disco. Cuatro preguntas, cuatro gráficos.
+        Cada play deja una marca: el día, el artista y cuánto de eso dejé sonar.
+        Estas páginas leen ese rastro como las notas interiores de un disco.
       </p>
 
-      <dl class="facts">
-        <div>
-          <dt>Sesiones</dt>
-          <dd>670</dd>
-        </div>
-        <div>
-          <dt>Artistas</dt>
-          <dd>287</dd>
-        </div>
-        <div>
-          <dt>Géneros</dt>
-          <dd>8</dd>
-        </div>
-        <div>
-          <dt>Día más lleno</dt>
-          <dd>Domingo</dd>
-        </div>
-      </dl>
+      <ul class="facts">
+        <li>
+          <button type="button" class="stat">
+            <span class="stat-label">Sesiones</span>
+            <span class="stat-value">670</span>
+            <span class="stat-more">Plays seguidos. Si pasan 30 minutos entre una canción y la siguiente, empieza otra sesión.</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="stat">
+            <span class="stat-label">Reproducciones</span>
+            <span class="stat-value">5.957</span>
+            <span class="stat-more">Cada canción que empieza, porque apreté Play o porque siguió la siguiente.</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="stat">
+            <span class="stat-label">Total de horas</span>
+            <span class="stat-value">403.45</span>
+            <span class="stat-more">La suma del tiempo escuchado, en horas.</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="stat">
+            <span class="stat-label">Artistas</span>
+            <span class="stat-value">287</span>
+            <span class="stat-more">Soy de escuchar artistas muy distintos.</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="stat">
+            <span class="stat-label">Géneros</span>
+            <span class="stat-value">8</span>
+            <span class="stat-more">Con un total de 94 sub_generos.</span>
+          </button>
+        </li>
+      </ul>
     </header>
 
     <nav class="suite" aria-label="Recorrido">
       <a href="#constancia"><span>I</span> Constancia</a>
-      <a href="#artistas"><span>II</span> Artistas</a>
-      <a href="#semana"><span>III</span> La semana</a>
+      <a href="#semana"><span>II</span> La semana</a>
+      <a href="#artistas"><span>III</span> Artistas</a>
       <a href="#generos"><span>IV</span> Géneros</a>
     </nav>
 
@@ -68,11 +95,11 @@
 
       <section class="movement" id="constancia">
         <header class="movement-head">
-          <p class="tool">I · RAWGraphs</p>
           <h2>¿Qué tan constante o irregular soy escuchando música?</h2>
           <p>
-            El domingo suma 958 reproducciones y el sábado 937. El jueves baja a 698.
-            El calendario muestra si ese volumen arma rachas o aparece en días sueltos.
+            Empecé a usar YouTube Music el miércoles 8 de noviembre de 2023.
+            El 14 de febrero de 2026 fue el día con más reproducciones: 97.
+            El 16 de diciembre de 2023 fue el día en que menos escuché: una sola.
           </p>
         </header>
         <figure class="chart-slot">
@@ -80,9 +107,24 @@
         </figure>
       </section>
 
+      <section class="movement" id="semana">
+        <header class="movement-head">
+          <h2>¿El fin de semana suena distinto que la semana?</h2>
+          <p>
+            De domingo a jueves el conteo cae de a poco, ¿pero es por lo que escucho?
+          </p>
+        </header>
+        <div class="chart-slot">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/31247177">
+            <noscript>
+              <img src="https://public.flourish.studio/visualisation/31247177/thumbnail" width="100%" alt="Reproducciones por día y género">
+            </noscript>
+          </div>
+        </div>
+      </section>
+
       <section class="movement" id="artistas">
         <header class="movement-head">
-          <p class="tool">II · Flourish</p>
           <h2>¿A quién vuelvo una y otra vez?</h2>
           <p>
             Pink Floyd encabeza el conteo, con 518 reproducciones. Después vienen
@@ -92,30 +134,13 @@
         </header>
         <div class="chart-slot">
           <div class="placeholder">
-            <p>El gráfico de Flourish entra acá.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="movement" id="semana">
-        <header class="movement-head">
-          <p class="tool">III · Datawrapper</p>
-          <h2>¿El fin de semana suena distinto que la semana?</h2>
-          <p>
-            De domingo a jueves el conteo cae de a poco. Falta ver si cambia solo
-            la cantidad de plays o también quién suena.
-          </p>
-        </header>
-        <div class="chart-slot">
-          <div class="placeholder">
-            <p>El gráfico de Datawrapper entra acá.</p>
+            <!-- -->
           </div>
         </div>
       </section>
 
       <section class="movement" id="generos">
         <header class="movement-head">
-          <p class="tool">IV · Tableau</p>
           <h2>¿El metal es amplitud y el punk es fidelidad?</h2>
           <p>
             El catálogo tiene ocho géneros: Metal, Punk, Rock, Blues, Hardcore, Rap,
@@ -125,7 +150,7 @@
         </header>
         <div class="chart-slot">
           <div class="placeholder">
-            <p>El gráfico de Tableau entra acá.</p>
+            <!-- -->
           </div>
         </div>
       </section>
