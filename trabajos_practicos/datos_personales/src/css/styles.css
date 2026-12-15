@@ -1,6 +1,7 @@
 /* Diario de escucha. Negro de YouTube Music y el rojo del logo. */
 
 :root {
+  color-scheme: dark;
   --bg-deep: #0f0f0f;
   --ink: #f1f1f1;
   --ink-soft: #aaaaaa;
@@ -279,10 +280,7 @@ body {
   display: block;
 }
 
-.chart-slot .flourish-embed {
-  width: 100%;
-  min-height: 420px;
-}
+
 
 .placeholder {
   min-height: 280px;

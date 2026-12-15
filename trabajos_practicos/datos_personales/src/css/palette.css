@@ -1,0 +1,13 @@
+/* Paleta de géneros del gráfico de Flourish.
+   Mismos hex en Datawrapper y Tableau. */
+
+:root {
+  --genero-blues: #2f6fed;
+  --genero-hardcore: #7a45d6;
+  --genero-jazz: #c9892d;
+  --genero-metal: #c5ccd3;
+  --genero-otro: #a89880;
+  --genero-punk: #c8f542;
+  --genero-rap: #f5c400;
+  --genero-rock: #ff1f3d;
+}
