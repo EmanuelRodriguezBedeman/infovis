@@ -2,26 +2,27 @@
 
 ## Objetivo
 
-Identificar, en la API Data360 del Banco Mundial, la serie de PIB por habitante en dólares corrientes y documentar la ruta de consulta que la recupera. El identificador es `WB_WDI_NY_GDP_PCAP_CD`: **WB** (World Bank), **WDI** (World Development Indicators), **NY** (cuentas nacionales), **GDP** (gross domestic product), **PCAP** (per capita) y **CD** (current US dollars). Pertenece a la base `WB_WDI`. En el catálogo temático del sitio queda bajo Prosperity, Growth and Jobs y Growth.
+Identificar, en la API Data360 del Banco Mundial, la serie de PBI por habitante en dólares corrientes y documentar la ruta de consulta que la recupera. 
 
 ## Definiciones
 
-**Indicador.** Una medición con nombre, unidad y una lista de números. Es el termómetro, no cada lectura. "GDP per capita (current US$)" es el indicador. Que Argentina haya registrado unos 14.262 dólares en 2023 es una observación de ese indicador.
+Van de la caja más grande a la más chica. El tópico no es una caja: es una etiqueta. La faceta tampoco: es un conteo.
 
-**Tópico.** La etiqueta de estante, distinta de la base que publica la serie. Dos bases pueden ofrecer el mismo nombre y solo una estar en el estante buscado. En WDI el estante es Prosperity, luego Growth and Jobs, luego Growth. `WB_GS_NY_GDP_PCAP_CD` se llama igual y no tiene estante. Por eso una búsqueda por texto no alcanza para llegar al camino del sitio.
+**Catálogo.** La biblioteca entera. Data360 es el catálogo: adentro están todas las bases.
 
-**Faceta.** Un conteo del catálogo, sin abrir las series. Equivale a preguntar cuántos libros hay en cada estante, sin leerlos. Pedida sobre `database_id`, devuelve cada base y su cantidad de indicadores. No devuelve el PIB.
+**Base.** Un estante de esa biblioteca. `WB_WDI` es una base. Si al lado dice `1546`, esa base tiene 1.546 indicadores. No hay 1.546 bases llamadas `WB_WDI`.
 
-## Procedimiento
+**Indicador.** Una medición. Por ejemplo: `GDP per capita (current US$)`. No es un tópico.
 
-1. La faceta de `POST /data360/searchv2` registra a `WB_WDI` entre las bases del índice, con 1.546 indicadores.
-2. La búsqueda textual "GDP per capita current US" ordena por similitud del nombre. El primer identificador es `WB_GS_NY_GDP_PCAP_CD`, sin tópicos.
-3. El filtro `topics/any(t: t/name eq 'Growth and Jobs')` retiene `WB_WDI_NY_GDP_PCAP_CD`.
-4. `POST /data360/metadata` confirma el nombre, la periodicidad anual, la definición y el árbol Prosperity, Growth and Jobs, Growth.
-5. `GET /data360/disaggregation` establece los cortes disponibles: área de referencia y año, en dólares.
-6. `GET /data360/data` recupera las observaciones. El archivo consolidado incluye todas las áreas y todos los años de la serie.
+**Serie.** Esa medición, año tras año, para un lugar. La serie de Argentina es su PBI por habitante, un número por año.
 
-## Endpoints aplicados a esta serie
+**Observación.** Un solo número de la serie. Argentina registró unos `14.262` dólares en `2023`.
+
+**Tópico.** La etiqueta de tema pegada al indicador. `Growth and Jobs` es un tópico. `GDP per capita (current US$)` no lo es. `WB_GS` es otra base, Gender Statistics: tiene una medición con el mismo nombre y sin esa etiqueta, por eso el filtro la deja afuera.
+
+**Faceta.** Un conteo, sin abrir los números. Pregunta cuántos indicadores hay en cada base. No devuelve el PBI.
+
+## Endpoints de la API
 
 ### `POST /data360/searchv2`
 
@@ -43,9 +44,9 @@ Selección por tópico:
 ```json
 {
   "count": true,
+  "select": "series_description/idno, series_description/name, series_description/database_id",
   "search": "GDP per capita current US",
   "filter": "series_description/topics/any(t: t/name eq 'Growth and Jobs')",
-  "select": "series_description/idno, series_description/name, series_description/database_id",
   "top": 5
 }
 ```
@@ -93,3 +94,33 @@ GET /data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_NY_GDP_PCAP_CD&timePeriodF
 ```
 
 Cada fila trae `REF_AREA`, `TIME_PERIOD` y `OBS_VALUE`. Sin filtrar `REF_AREA`, la consulta abarca todas las áreas. El archivo `data/gdp_per_capita_current_usd.csv` consolida las páginas: 14.811 filas, 262 áreas, 1960–2025, con países (por ejemplo `ARG`) y agregados (`WLD`, `LCN`, `HIC`).
+
+## Procedimiento de busqueda 'GDP per capita (current US$)'
+
+1. De la API utilizo el endpoint `/data360/searchv2` para buscar `GDP per capita (current US$)` utilizando el body:
+
+```json
+{
+  "count": true,
+  "select": "series_description/idno, series_description/name, series_description/database_id",
+  "search": "GDP per capita (current US$)",
+  "top": 10
+}
+```
+
+2. La búsqueda textual ordena los resultados por similitud del nombre. El primer identificador es `WB_GS_NY_GDP_PCAP_CD`, sin tópicos.
+3. Obtengo que la BD registra a `WB_WDI` entre las bases del índice, con 1.546 indicadores.
+4. El filtro `topics/any(t: t/name eq 'Growth and Jobs')` retiene `WB_WDI_NY_GDP_PCAP_CD`.
+5. `POST /data360/metadata` confirma el nombre, la periodicidad anual, la definición y el árbol Prosperity, Growth and Jobs, Growth.
+6. `GET /data360/disaggregation` establece los cortes disponibles: área de referencia y año, en dólares.
+7. `GET /data360/data` recupera las observaciones. El archivo consolidado incluye todas las áreas y todos los años de la serie.
+
+El identificador del indicador es `WB_WDI_NY_GDP_PCAP_CD`. El tópico es `Growth and Jobs`. La sigla se lee así:
+- **WB** (World Bank)
+- **WDI** (World Development Indicators)
+- **NY** (cuentas nacionales)
+- **GDP** (gross domestic product)
+- **PCAP** (per capita)
+- **CD** (current US dollars). 
+
+Pertenece a la base `WB_WDI`. En el catálogo temático del sitio queda bajo Prosperity, Growth and Jobs y Growth.
