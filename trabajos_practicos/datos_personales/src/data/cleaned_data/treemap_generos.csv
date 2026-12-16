@@ -1,0 +1,95 @@
+genero,sub_genero,horas
+Blues,Blues Rock,3.6
+Blues,Blues,0.77
+Hardcore,Christian Hardcore,0.08
+Jazz,Jazz Fusion,0.27
+Jazz,Jazz,0.23
+Jazz,Acid Jazz,0.16
+Jazz,Jazz Rock,0.06
+Metal,Thrash Metal,27.69
+Metal,Heavy Metal,27.39
+Metal,Nu Metal,10.2
+Metal,Progressive Metal,7.91
+Metal,Metal,7.24
+Metal,Melodic Death Metal,6.95
+Metal,Metalcore,6.71
+Metal,Groove Metal,5.6
+Metal,Glam Metal,5.51
+Metal,Industrial Metal,1.62
+Metal,Alternative Metal,1.39
+Metal,Power Metal,0.83
+Metal,Death Metal,0.63
+Otro,Boogie,7.83
+Otro,Folk,6.49
+Otro,New Wave,5.29
+Otro,Electronic,3.96
+Otro,Indietronica,3.09
+Otro,Pop,3.03
+Otro,Synthwave,3.03
+Otro,Singer-Songwriter,2.67
+Otro,Deathcore,2.0
+Otro,Oi,1.9
+Otro,Modern Classical,1.63
+Otro,Classical,1.43
+Otro,Doo-Wop,1.12
+Otro,Grunge,0.99
+Otro,Reggae,0.97
+Otro,Aire a Chamame,0.77
+Otro,Disco,0.71
+Otro,Cowboy Poetry,0.69
+Otro,Soul,0.31
+Otro,Latin Pop,0.29
+Otro,Americana,0.27
+Otro,Latin Ballad,0.26
+Otro,House,0.25
+Otro,Latin,0.25
+Otro,Candombe,0.24
+Otro,Indie Folk,0.21
+Otro,Tango,0.18
+Otro,Bhangra,0.13
+Otro,Symphonic Prog,0.12
+Otro,D-Beat,0.11
+Otro,Psychedelic Soul,0.1
+Otro,Electrotango,0.08
+Otro,Funk,0.07
+Otro,Trip Hop,0.07
+Otro,Reggaeton,0.06
+Otro,Ambient,0.05
+Otro,Dream Pop,0.05
+Otro,Emo,0.05
+Otro,Folk Pop,0.05
+Otro,Indie Pop,0.04
+Otro,Ska,0.02
+Otro,Minimal Techno,0.01
+Otro,Country,0.0
+Punk,Skate Punk,18.17
+Punk,Horror Punk,8.38
+Punk,Punk Rock,7.97
+Punk,Punk,4.78
+Punk,Hardcore Punk,4.47
+Punk,Rock Punk,1.65
+Punk,Pop Punk,0.59
+Punk,Art Punk,0.05
+Rap,Hip Hop,5.2
+Rap,Rap,1.13
+Rap,East Coast Hip Hop,0.04
+Rock,Progressive Rock,60.13
+Rock,Indie Rock,37.87
+Rock,Rock,24.98
+Rock,Hard Rock,20.6
+Rock,Alternative Rock,11.03
+Rock,Experimental Rock,8.35
+Rock,Stoner Rock,7.66
+Rock,Latin Rock,4.39
+Rock,Funk Rock,2.88
+Rock,Swamp Rock,2.29
+Rock,Pop Rock,1.89
+Rock,Psychedelic Rock,1.0
+Rock,Southern Rock,0.92
+Rock,Acoustic Rock,0.88
+Rock,Art Rock,0.12
+Rock,Folk Rock,0.06
+Rock,Garage Rock,0.06
+Rock,Heartland Rock,0.06
+Rock,Noise Rock,0.06
+Rock,Comedy Rock,0.05
