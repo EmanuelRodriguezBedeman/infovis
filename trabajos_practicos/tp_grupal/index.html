@@ -3,210 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Infoviz — El producto por habitante</title>
-  <style>
-    :root {
-      --ink: #111;
-      --rule: #111;
-      --paper: #f3efe4;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #d9d3c5;
-      color: var(--ink);
-      font-family: "Times New Roman", Times, serif;
-    }
-    .sheet {
-      max-width: 980px;
-      margin: 32px auto 48px;
-      padding: 40px 40px 64px;
-      background: var(--paper);
-      border: 1px solid #111;
-      box-shadow: 0 0 0 8px var(--paper), 0 0 0 9px #111;
-    }
-    .masthead {
-      text-align: center;
-      border-top: 3px solid var(--rule);
-      border-bottom: 3px double var(--rule);
-      padding: 18px 0 20px;
-      margin-bottom: 56px;
-    }
-    .kicker {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 12px;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-    }
-    h1.paper {
-      margin: 4px 0 2px;
-      font-weight: 700;
-      font-size: 68px;
-      line-height: 0.9;
-      letter-spacing: -0.02em;
-    }
-    .edition {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      margin-top: 8px;
-      font-size: 13px;
-      font-variant: small-caps;
-      letter-spacing: 0.04em;
-    }
-    .banner {
-      margin: 28px 0 22px;
-      text-align: center;
-      font-size: 13px;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      border-bottom: 1px solid var(--rule);
-      padding-bottom: 6px;
-    }
-    h2 {
-      margin: 18px 0 18px;
-      font-size: 40px;
-      line-height: 1.05;
-      font-weight: 700;
-      text-align: center;
-    }
-    .deck {
-      margin: 0 auto 16px;
-      max-width: 42em;
-      text-align: center;
-      font-size: 18px;
-      font-style: italic;
-      line-height: 1.35;
-    }
-    .byline {
-      text-align: center;
-      font-size: 13px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      font-weight: 700;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      margin: 12px 0 56px;
-    }
-    .columns em { font-style: italic; }
-    .chart-lead {
-      margin: 28px 0 14px;
-      font-size: 16px;
-      line-height: 1.45;
-      text-align: justify;
-    }
-    .columns {
-      column-count: 2;
-      column-gap: 28px;
-      column-rule: 1px solid var(--rule);
-      font-size: 17px;
-      line-height: 1.45;
-      text-align: justify;
-      hyphens: auto;
-    }
-    .columns p { margin: 0 0 1.15em; }
-    .columns p:first-child::first-letter {
-      float: left;
-      font-size: 58px;
-      line-height: 0.8;
-      padding-right: 6px;
-      font-weight: 700;
-    }
-    .charts {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 8px;
-      margin-top: 72px;
-      border-top: 3px solid var(--rule);
-      padding-top: 48px;
-    }
-    figure {
-      margin: 0 0 56px;
-      break-inside: avoid;
-    }
-    .chart-frame {
-      min-height: 220px;
-      border: 1px solid var(--rule);
-      background:
-        linear-gradient(to right, transparent 31px, rgba(0,0,0,0.06) 32px) 0 0 / 32px 100%,
-        linear-gradient(to bottom, transparent 23px, rgba(0,0,0,0.06) 24px) 0 0 / 100% 24px,
-        #f7f4ea;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-    }
-    figcaption {
-      margin-top: 6px;
-      font-size: 14px;
-      line-height: 1.35;
-    }
-    figcaption strong {
-      font-variant: small-caps;
-      letter-spacing: 0.04em;
-    }
-    footer {
-      margin-top: 72px;
-      border-top: 3px double var(--rule);
-      padding-top: 8px;
-      font-size: 12px;
-      text-align: center;
-      letter-spacing: 0.04em;
-    }
-    @media (max-width: 720px) {
-      .sheet { margin: 0; padding: 16px; box-shadow: none; }
-      h1.paper { font-size: 46px; }
-      h2 { font-size: 30px; }
-      .columns { column-count: 1; column-rule: none; }
-      .edition { flex-direction: column; text-align: center; }
-    }
-  </style>
+  <title>Infoviz — Producto Bruto Interno</title>
+  <link rel="stylesheet" href="src/css/style.css">
 </head>
 <body>
-  <article class="sheet">
-    <header class="masthead">
-      <p class="kicker">Edición datos</p>
-      <h1 class="paper">Infoviz</h1>
-      <div class="edition">
+  <div class="desk">
+    <article class="sheet">
+      <header class="masthead">
+        <h1 class="paper">Infoviz</h1>
+      </header>
+      <p class="edition">
         <span>Vol. I · Nº 1</span>
         <span>Buenos Aires</span>
         <span>Diciembre de 2026</span>
+      </p>
+
+      <h2 class="headline">Producto Bruto Interno (PBI)</h2>
+      <h3 class="kicker">Lo que produce un país en un año, repartido entre sus habitantes</h3>
+      <p class="byline"><span>Fuente</span>: World Development Indicators · World Bank Data Group, Data360</p>
+      <p>El producto bruto interno es el ingreso que se genera al producir bienes y servicios dentro de un territorio durante <em>un año</em>. Dividido por la población, ese total pasa a ser una cifra <em>por habitante</em>.</p>
+      <p>Esta nota usa dólares corrientes. Una suba puede venir de producir más, de precios más altos o de un dólar más barato. No alcanza, sola, para decir si la gente vive mejor.</p>
+      <p>En <em>2024</em> hay dato para <em>199</em> países. La mediana es <em>7.951</em> dólares. Argentina queda en el puesto <em>80</em>, con <em>13.970</em> dólares, en la franja de 10.000 a 30.000.</p>
+      <p>La altura de cada barra es la cantidad de países, no el monto. Mundo y América Latina no entran en este conteo: son agregados.</p>
+      <div class="frame">
+        <div class="plot"><svg id="chart-bands" viewBox="0 0 640 300" role="img" aria-label="Países por franja de PBI por habitante en 2024"></svg></div>
       </div>
-    </header>
+      <p class="readout" id="read-bands">Pase el cursor por una barra.</p>
+      <figcaption><strong>Gráfico 1.</strong> Países según el PBI por habitante. Dólares corrientes, 2024.</figcaption>
+      <p class="conclusion">“En 2024 Argentina no está en la cima: puesto 80, con 13.970 dólares por habitante.”</p>
 
-    <p class="banner">Economía · Crecimiento y empleo</p>
-    <h2>Qué mide el producto por habitante</h2>
-    <p class="deck">El PIB por persona, en dólares corrientes, dice cuánto produce una economía en un año y lo reparte entre quienes viven ahí. No descuenta la inflación.</p>
-    <p class="byline">Fuente: World Development Indicators · World Bank Data Group, Data360</p>
+      <h3 class="kicker next">Dónde está cada país</h3>
+      <p>Prueba de los dos mapas. El color es el PBI por habitante en <em>2024</em>, en las mismas cuatro franjas del gráfico 1. Arrastrá el globo para girarlo. En los dos, al pasar el cursor se leen el país y el monto.</p>
+      <div class="frame">
+        <div class="plot" id="chart-globe" role="img" aria-label="Globo del PBI por habitante en 2024"></div>
+      </div>
+      <p class="readout" id="read-globe">Pase el cursor sobre un país.</p>
+      <figcaption><strong>Gráfico 2.</strong> Prueba. Globo, dólares corrientes, 2024.</figcaption>
 
-    <div class="columns">
-      <p>El producto interno bruto es el ingreso que se genera al producir bienes y servicios dentro de un territorio durante <em>un año</em>. Se puede armar por lo que se gasta, por lo que se paga en ingresos o por lo que se produce. Dividido por la población, ese total pasa a ser una cifra <em>por habitante</em>.</p>
-      <p>Esta nota usa la versión en <em>dólares corrientes</em>, sin corregir por el cambio de precios. Un aumento puede venir de producir más, de precios más altos o de un dólar más barato frente a la moneda local. Por eso no alcanza, solo, para decir si la gente vive mejor.</p>
-      <p>La serie es <em>anual</em> y corre de <em>1960</em> a <em>2025</em>. Cada fila es un lugar y un año. El lugar puede ser un país, como <em>Argentina</em>, o un agregado, como <em>el mundo</em>, <em>América Latina</em> o el grupo de <em>ingreso alto</em>. Los gráficos de abajo van a usar esa tabla completa.</p>
-    </div>
-
-    <section class="charts" aria-label="Gráficos de la nota">
-      <p class="chart-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum. Donec ullamcorper nulla non metus auctor fringilla.</p>
-      <figure id="grafico-1">
-        <div class="chart-frame" data-slot="1">Gráfico 1</div>
-        <figcaption><strong>Gráfico 1.</strong> Espacio reservado.</figcaption>
-      </figure>
-      <p class="chart-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Aenean lacinia bibendum nulla sed consectetur. Vestibulum id ligula porta felis euismod semper.</p>
-      <figure id="grafico-2">
-        <div class="chart-frame" data-slot="2">Gráfico 2</div>
-        <figcaption><strong>Gráfico 2.</strong> Espacio reservado.</figcaption>
-      </figure>
-      <p class="chart-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas faucibus mollis interdum. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>
-      <figure id="grafico-3">
-        <div class="chart-frame" data-slot="3">Gráfico 3</div>
-        <figcaption><strong>Gráfico 3.</strong> Espacio reservado.</figcaption>
-      </figure>
-    </section>
-
-    <footer>Infoviz · GDP per capita (current US$)</footer>
-  </article>
+      <div class="frame">
+        <div class="plot" id="chart-map" role="img" aria-label="Mapa plano del PBI por habitante en 2024"></div>
+      </div>
+      <p class="readout" id="read-map">Pase el cursor sobre un país.</p>
+      <figcaption><strong>Gráfico 3.</strong> Prueba. Mapa plano, dólares corrientes, 2024.</figcaption>
+      <p class="conclusion">“Cerca del mundo no es lo mismo que un nivel de vida alto: el dólar corriente no descuenta la inflación.”</p>
+      <div class="method">
+        <p>Serie anual, 1960 a 2025. 14.811 filas y 262 lugares. Los tres gráficos usan países en 2024. Los agregados no entran en los mapas. Cuaderno <em>eda.ipynb</em>. Archivo <em>data/gdp_per_capita_current_usd.csv</em>.</p>
+      </div>
+    </article>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+  <script src="src/scripts/main.js"></script>
+  <script src="src/scripts/charts.js"></script>
 </body>
 </html>
