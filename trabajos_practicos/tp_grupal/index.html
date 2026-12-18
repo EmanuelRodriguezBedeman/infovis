@@ -32,22 +32,49 @@
       <figcaption><strong>Gráfico 1.</strong> Prueba. Altair, tres series, dólares corrientes, 1960 a 2025.</figcaption>
       <p class="conclusion">“En 2024 Argentina no está en la cima: puesto 80, con 13.970 dólares por habitante.”</p>
 
-      <h3 class="kicker next">Dónde está cada país</h3>
-      <p>Prueba de los dos mapas. El color es el PBI por habitante en <em>2024</em>, en cuatro franjas: menos de 2.000, hasta 10.000, hasta 30.000 y más de 30.000. Arrastrá el globo para girarlo. En los dos, al pasar el cursor se leen el país y el monto.</p>
+      <h3 class="kicker next">Pobreza y producto</h3>
+      <p>Prueba del gráfico de dispersión. Cada punto es un país con dato de pobreza multidimensional en el año elegido (2019 a 2024). El eje horizontal es el PBI por habitante, en escala logarítmica; el vertical, el porcentaje de la población en pobreza multidimensional. Use la barra de abajo para cambiar de año; al pasar el cursor se leen el país, el año, el monto y el porcentaje.</p>
       <div class="frame">
-        <div class="plot" id="chart-globe" role="img" aria-label="Globo del PBI por habitante en 2024"></div>
+        <div class="plot" id="chart-poverty" role="img" aria-label="Diagrama de dispersión de pobreza multidimensional en función del PBI por habitante"></div>
+        <div class="year-slider">
+          <label for="poverty-year">Año <output id="poverty-year-value">2024</output></label>
+          <input type="range" id="poverty-year" min="0" max="0" step="1" value="0" aria-label="Año del gráfico de pobreza">
+          <div class="year-ticks" id="poverty-year-ticks" aria-hidden="true"></div>
+        </div>
       </div>
-      <p class="readout" id="read-globe">Pase el cursor sobre un país.</p>
-      <figcaption><strong>Gráfico 2.</strong> Prueba. Globo, dólares corrientes, 2024.</figcaption>
+      <p class="readout" id="read-poverty">Pase el cursor sobre un país.</p>
+      <figcaption><strong>Gráfico 2.</strong> Prueba. Diagrama de dispersión, pobreza multidimensional y PBI por habitante, 2019 a 2024. Observable/D3.</figcaption>
 
+      <h3 class="kicker next">Dónde está cada país</h3>
+      <p>Prueba del mapa plano. El color es el último PBI por habitante disponible hasta <em>2024</em>, en cuatro franjas: menos de 2.000, hasta 10.000, hasta 30.000 y más de 30.000. Al pasar el cursor se ven todos los indicadores disponibles del país. Haga clic en un país para ver su ficha completa y elegir otro para comparar.</p>
       <div class="frame">
-        <div class="plot" id="chart-map" role="img" aria-label="Mapa plano del PBI por habitante en 2024"></div>
+        <div class="plot" id="chart-map" role="img" aria-label="Mapa plano del PBI por habitante"></div>
       </div>
-      <p class="readout" id="read-map">Pase el cursor sobre un país.</p>
-      <figcaption><strong>Gráfico 3.</strong> Prueba. Mapa plano, dólares corrientes, 2024.</figcaption>
+      <p class="readout" id="read-map">Haga clic en un país para ver su detalle y compararlo con otro.</p>
+      <section class="country-panel" id="country-panel" aria-live="polite">
+        <div class="country-panel-head">
+          <h4>Detalle del país y comparación</h4>
+          <button type="button" class="clear-btn" id="clear-selection">CLEAR</button>
+        </div>
+        <div class="country-cards">
+          <article class="country-card" id="country-primary">
+            <p class="country-empty">Haga clic en un país del mapa para ver sus indicadores.</p>
+          </article>
+          <article class="country-card" id="country-compare">
+            <label class="compare-label" for="compare-select">Comparar con</label>
+            <select id="compare-select" disabled>
+              <option value="">Elija un país</option>
+            </select>
+            <div class="compare-body" id="compare-body">
+              <p class="country-empty">Seleccione primero un país en el mapa.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <figcaption><strong>Gráfico 3.</strong> Prueba. Mapa plano, último dato disponible hasta 2024.</figcaption>
       <p class="conclusion">“Cerca del mundo no es lo mismo que un nivel de vida alto: el dólar corriente no descuenta la inflación.”</p>
       <div class="method">
-        <p>Serie anual, 1960 a 2025. 14.811 filas y 262 lugares. Los tres gráficos usan países en 2024. Los agregados no entran en los mapas. Cuaderno <em>eda.ipynb</em>. Archivo <em>data/gdp_per_capita_current_usd.csv</em>.</p>
+        <p>Serie anual, 1960 a 2025. 14.811 filas y 262 lugares. El gráfico de pobreza usa 112 países con PBI y pobreza multidimensional (2019 a 2024, un dato por país); el mapa usa 214 países y el último dato disponible hasta 2024 de cada indicador. Los agregados no entran en el mapa. Cuaderno <em>eda.ipynb</em>. Archivos <em>src/data/gdp_per_capita_current_usd.csv</em>, <em>src/data/pobreza_pbi.json</em> y <em>src/data/mapa_indicadores.json</em>.</p>
       </div>
     </article>
   </div>

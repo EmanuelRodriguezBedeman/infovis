@@ -147,28 +147,281 @@ h1.paper {
 }
 
 #chart-lines .vega-embed { width: 100%; }
+
+/* Controles (País y Región) alineados debajo del gráfico 1 */
+#chart-lines .vega-bindings {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+}
+
+#chart-lines .vega-bind { width: 100%; }
+
+#chart-lines .vega-bind label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+#chart-lines .vega-bind-name {
+  display: inline-block;
+  min-width: 58px;
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  font-size: 15px;
+}
+
 #chart-lines summary, #chart-lines select {
   font-family: Georgia, "Palatino Linotype", Palatino, serif;
   font-size: 15px;
 }
 
-#chart-globe svg { cursor: grab; }
-#chart-map svg { cursor: default; }
+#chart-lines select {
+  width: 280px;
+  max-width: calc(100% - 72px);
+  padding: 4px 6px;
+  border: 1px solid #2c2c2c;
+  background: #f7f3ea;
+  color: #1c1c1c;
+}
 
-.map-tip {
+#chart-map svg { cursor: default; }
+#chart-map .country.has-data { cursor: pointer; }
+#chart-map .country.is-primary {
+  stroke: #b23a2f;
+  stroke-width: 2.4px;
+  paint-order: stroke;
+}
+#chart-map .country.is-compare {
+  stroke: #3d5a73;
+  stroke-width: 2.4px;
+  paint-order: stroke;
+}
+
+.poverty-axis path,
+.poverty-axis line {
+  stroke: #2c2c2c;
+}
+
+.poverty-axis text,
+.poverty-label,
+.poverty-note {
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  fill: #2c2c2c;
+}
+
+.poverty-axis text { font-size: 12px; }
+.poverty-label { font-size: 13px; }
+.poverty-note { font-size: 12px; font-weight: 700; pointer-events: none; }
+
+.poverty-grid line {
+  stroke: #d6cdbf;
+  stroke-dasharray: 2 3;
+}
+
+.poverty-dots circle { cursor: pointer; }
+.poverty-highlight { pointer-events: none; }
+
+/* Barra deslizable del gráfico 2 */
+.year-slider {
+  margin-top: 14px;
+  padding: 0 2px;
+}
+
+.year-slider label {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.year-slider output {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.year-slider input[type="range"] {
+  width: 100%;
+  margin: 10px 0 2px;
+  accent-color: #b23a2f;
+  cursor: pointer;
+}
+
+.year-ticks {
+  position: relative;
+  height: 18px;
+  margin: 0 6px;
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  font-size: 12px;
+  color: #5e584e;
+}
+
+.year-ticks span {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.year-ticks span.is-active {
+  color: #1c1c1c;
+  font-weight: 700;
+}
+
+/* Tooltip compartido por los gráficos D3 */
+.chart-tip {
   position: fixed;
   z-index: 20;
   display: none;
-  max-width: 280px;
-  padding: 6px 10px;
+  max-width: 340px;
+  padding: 7px 11px;
   background: #2a2a2a;
   color: #f3efe6;
   font-family: Georgia, "Palatino Linotype", Palatino, serif;
-  font-size: 15px;
+  font-size: 14px;
+  line-height: 1.4;
   pointer-events: none;
 }
 
-.map-tip.is-on { display: block; }
+.chart-tip.is-on { display: block; }
+.chart-tip-title { font-weight: 700; }
+
+/* Recuadro de detalle y comparación debajo del mapa */
+.country-panel {
+  margin: 0 0 20px;
+  padding: 16px 18px;
+  border: 2px solid var(--rule);
+  background: #f7f3ea;
+}
+
+.country-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.country-panel-head h4 {
+  margin: 0;
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.clear-btn {
+  padding: 6px 14px;
+  border: 2px solid var(--rule);
+  background: transparent;
+  color: var(--ink);
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: var(--rule);
+  color: var(--paper);
+}
+
+.country-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.country-card {
+  min-height: 150px;
+  padding: 12px 14px;
+  border: 1px solid #d6cdbf;
+  background: #f3efe6;
+}
+
+.country-name {
+  margin: 0 0 2px;
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  font-size: 18px;
+}
+
+.country-meta {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  color: #5e584e;
+}
+
+.compare-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+#compare-select {
+  width: 100%;
+  max-width: 280px;
+  margin-bottom: 12px;
+  padding: 5px 6px;
+  border: 1px solid #2c2c2c;
+  background: #f7f3ea;
+  color: #1c1c1c;
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  font-size: 14px;
+}
+
+#compare-select:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.indicator-list {
+  margin: 0;
+}
+
+.indicator-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+  border-bottom: 1px dotted #cfc6b4;
+}
+
+.indicator-row dt {
+  font-size: 13px;
+}
+
+.indicator-row dd {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: right;
+}
+
+.indicator-row dd.is-missing {
+  font-weight: 400;
+  font-style: italic;
+  color: #7a7469;
+}
+
+.country-empty {
+  margin: 0;
+  font-size: 14px;
+  font-style: italic;
+  color: #5e584e;
+}
 
 .sheet .readout,
 .sheet .legend,
@@ -214,4 +467,5 @@ figcaption {
   .edition { grid-template-columns: 1fr; text-align: center; }
   .edition span:last-child { text-align: center; }
   .sheet { padding: 16px; }
+  .country-cards { grid-template-columns: 1fr; }
 }

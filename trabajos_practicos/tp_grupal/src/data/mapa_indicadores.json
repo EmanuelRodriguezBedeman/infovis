@@ -1,0 +1,4833 @@
+[
+  {
+    "codigo": "AFG",
+    "nombre": "Afghanistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 416.87,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 5.12,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.76,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ALB",
+    "nombre": "Albania",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 11374.01,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 29.4,
+      "anio": 2020
+    },
+    "fem_labor": {
+      "valor": 58.15,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.34,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "DZA",
+    "nombre": "Algeria",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 5752.99,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 27.6,
+      "anio": 2011
+    },
+    "fem_labor": {
+      "valor": 14.31,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.72,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ASM",
+    "nombre": "American Samoa",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 18017.46,
+      "anio": 2022
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 2.31,
+      "anio": 2022
+    }
+  },
+  {
+    "codigo": "AND",
+    "nombre": "Andorra",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 49357.44,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.09,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "AGO",
+    "nombre": "Angola",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 2720.82,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 51.3,
+      "anio": 2018
+    },
+    "fem_labor": {
+      "valor": 72.36,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 5.05,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ATG",
+    "nombre": "Antigua and Barbuda",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 23059.83,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.58,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ARG",
+    "nombre": "Argentina",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 13969.78,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.97,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 42.4,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 52.28,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.5,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ARM",
+    "nombre": "Armenia",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 8556.21,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.93,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 27.4,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 51.59,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.7,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ABW",
+    "nombre": "Aruba",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 38590.57,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.61,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "AUS",
+    "nombre": "Australia",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 64609.99,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 3.44,
+      "anio": 2020
+    },
+    "gini": {
+      "valor": 33.8,
+      "anio": 2020
+    },
+    "fem_labor": {
+      "valor": 62.65,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.48,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "AUT",
+    "nombre": "Austria",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 58268.88,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.53,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 31.2,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 55.41,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.31,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "AZE",
+    "nombre": "Azerbaijan",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 7294.64,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 26.6,
+      "anio": 2005
+    },
+    "fem_labor": {
+      "valor": 61.35,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.43,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BHS",
+    "nombre": "Bahamas, The",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 39455.45,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 70.97,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.37,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BHR",
+    "nombre": "Bahrain",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 29717.14,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 42.41,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.8,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BGD",
+    "nombre": "Bangladesh",
+    "region": "South Asia",
+    "pbi": {
+      "valor": 2593.42,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 7.4,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 30.9,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 38.71,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.14,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BRB",
+    "nombre": "Barbados",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 26897.2,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 34.1,
+      "anio": 2016
+    },
+    "fem_labor": {
+      "valor": 61.37,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.71,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BLR",
+    "nombre": "Belarus",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 8605.61,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 3.16,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 24.4,
+      "anio": 2020
+    },
+    "fem_labor": {
+      "valor": 57.23,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.22,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BEL",
+    "nombre": "Belgium",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 56581.94,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.64,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 26.8,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 49.97,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.44,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BLZ",
+    "nombre": "Belize",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 7681.24,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 39.9,
+      "anio": 2018
+    },
+    "fem_labor": {
+      "valor": 43.83,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.02,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BEN",
+    "nombre": "Benin",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1485.38,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 51.08,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 34.4,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 74.98,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.48,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BMU",
+    "nombre": "Bermuda",
+    "region": "North America",
+    "pbi": {
+      "valor": 142250.43,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.41,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BTN",
+    "nombre": "Bhutan",
+    "region": "South Asia",
+    "pbi": {
+      "valor": 4228.05,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.28,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 28.5,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 56.64,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.45,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BOL",
+    "nombre": "Bolivia",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 4421.17,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 5.36,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 40.9,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 72.39,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.52,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BIH",
+    "nombre": "Bosnia and Herzegovina",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 9397.91,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 30.3,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 39.4,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.49,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BWA",
+    "nombre": "Botswana",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 7649.82,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 54.9,
+      "anio": 2015
+    },
+    "fem_labor": {
+      "valor": 63.45,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.7,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BRA",
+    "nombre": "Brazil",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 10310.55,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 4.29,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 50.3,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 53.58,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.61,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BRN",
+    "nombre": "Brunei Darussalam",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 33153.47,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 54.71,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.73,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BGR",
+    "nombre": "Bulgaria",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 17596.92,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.25,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 39.5,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 50.49,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.72,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BFA",
+    "nombre": "Burkina Faso",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 982.49,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 60.01,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 37.4,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 64.11,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.11,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "BDI",
+    "nombre": "Burundi",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 216.23,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 84.21,
+      "anio": 2020
+    },
+    "gini": {
+      "valor": 37.5,
+      "anio": 2020
+    },
+    "fem_labor": {
+      "valor": 79.73,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.79,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CPV",
+    "nombre": "Cabo Verde",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 5170.21,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 42.4,
+      "anio": 2015
+    },
+    "fem_labor": {
+      "valor": 50.43,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.51,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "KHM",
+    "nombre": "Cambodia",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 2627.88,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 77.3,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.55,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CMR",
+    "nombre": "Cameroon",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1830.01,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 42.72,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 42.2,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 57.1,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.26,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CAN",
+    "nombre": "Canada",
+    "region": "North America",
+    "pbi": {
+      "valor": 55015.71,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 31.5,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 60.41,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.25,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CYM",
+    "nombre": "Cayman Islands",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 104292.9,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.52,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CAF",
+    "nombre": "Central African Republic",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 516.16,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 43.0,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 65.54,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 5.95,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TCD",
+    "nombre": "Chad",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 980.67,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 81.95,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 37.4,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 47.55,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 6.03,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CHI",
+    "nombre": "Channel Islands",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 74585.52,
+      "anio": 2023
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 50.0,
+      "anio": 2023
+    },
+    "fecundidad": {
+      "valor": 1.37,
+      "anio": 2023
+    }
+  },
+  {
+    "codigo": "CHL",
+    "nombre": "Chile",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 16658.97,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.59,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 43.0,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 52.78,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.14,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CHN",
+    "nombre": "China",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 13293.12,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 36.0,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 59.45,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.01,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "COL",
+    "nombre": "Colombia",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 7951.09,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 8.07,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 54.4,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 51.72,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.63,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "COM",
+    "nombre": "Comoros",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1857.87,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 30.3,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 47.13,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.82,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "COD",
+    "nombre": "Congo, Dem. Rep.",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 692.89,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 87.96,
+      "anio": 2020
+    },
+    "gini": {
+      "valor": 44.7,
+      "anio": 2020
+    },
+    "fem_labor": {
+      "valor": 61.89,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 5.98,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "COG",
+    "nombre": "Congo, Rep.",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 2482.25,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 48.9,
+      "anio": 2011
+    },
+    "fem_labor": {
+      "valor": 65.6,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.11,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CRI",
+    "nombre": "Costa Rica",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 18853.28,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.32,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 45.8,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 45.98,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.32,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CIV",
+    "nombre": "Cote d'Ivoire",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 2727.89,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 34.92,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 35.3,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 59.47,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.23,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "HRV",
+    "nombre": "Croatia",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 24049.94,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.4,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 30.1,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 47.54,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.46,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CUB",
+    "nombre": "Cuba",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 9605.28,
+      "anio": 2020
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 42.29,
+      "anio": 2020
+    },
+    "fecundidad": {
+      "valor": 1.49,
+      "anio": 2020
+    }
+  },
+  {
+    "codigo": "CUW",
+    "nombre": "Curacao",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 22832.9,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.4,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CYP",
+    "nombre": "Cyprus",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 38674.31,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.98,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 31.8,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 61.41,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.38,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CZE",
+    "nombre": "Czechia",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 31827.76,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.01,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 25.7,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 53.66,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.36,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "DNK",
+    "nombre": "Denmark",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 71026.48,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.83,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 29.9,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 60.9,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.47,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "DJI",
+    "nombre": "Djibouti",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 3552.72,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 41.6,
+      "anio": 2017
+    },
+    "fem_labor": {
+      "valor": 19.23,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.62,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "DMA",
+    "nombre": "Dominica",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 10405.28,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.48,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "DOM",
+    "nombre": "Dominican Republic",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 10875.66,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.62,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 39.0,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 53.27,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.22,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ECU",
+    "nombre": "Ecuador",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 6826.53,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 8.2,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 45.2,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 52.39,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.81,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "EGY",
+    "nombre": "Egypt, Arab Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 3338.47,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 2.02,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 28.5,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 18.47,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.73,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SLV",
+    "nombre": "El Salvador",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 5503.1,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 6.25,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 39.8,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 48.96,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.77,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GNQ",
+    "nombre": "Equatorial Guinea",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 7003.58,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 19.96,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 38.5,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 53.04,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.12,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ERI",
+    "nombre": "Eritrea",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 688.68,
+      "anio": 2011
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 73.72,
+      "anio": 2011
+    },
+    "fecundidad": {
+      "valor": 4.49,
+      "anio": 2011
+    }
+  },
+  {
+    "codigo": "EST",
+    "nombre": "Estonia",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 31428.35,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.35,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 30.7,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 61.26,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.18,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SWZ",
+    "nombre": "Eswatini",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 3909.56,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 54.6,
+      "anio": 2016
+    },
+    "fem_labor": {
+      "valor": 48.42,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.72,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ETH",
+    "nombre": "Ethiopia",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1133.88,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 67.14,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 31.1,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 58.39,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.91,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "FRO",
+    "nombre": "Faroe Islands",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 74175.28,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.91,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "FJI",
+    "nombre": "Fiji",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 6425.74,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 4.92,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 30.7,
+      "anio": 2019
+    },
+    "fem_labor": {
+      "valor": 38.5,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.27,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "FIN",
+    "nombre": "Finland",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 53155.55,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.72,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 27.4,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 56.67,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.25,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "FRA",
+    "nombre": "France",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 46103.08,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.26,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 31.8,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 51.77,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.61,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PYF",
+    "nombre": "French Polynesia",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 22439.88,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 46.98,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.49,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GAB",
+    "nombre": "Gabon",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 8230.04,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 38.0,
+      "anio": 2017
+    },
+    "fem_labor": {
+      "valor": 41.81,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.59,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GMB",
+    "nombre": "Gambia, The",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 871.34,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 38.97,
+      "anio": 2020
+    },
+    "gini": {
+      "valor": 38.8,
+      "anio": 2020
+    },
+    "fem_labor": {
+      "valor": 45.43,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.91,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GEO",
+    "nombre": "Georgia",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 8967.68,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 4.24,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 33.9,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 56.67,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.8,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "DEU",
+    "nombre": "Germany",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 56103.73,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.41,
+      "anio": 2020
+    },
+    "gini": {
+      "valor": 33.7,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 55.62,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.36,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GHA",
+    "nombre": "Ghana",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 2419.25,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 43.5,
+      "anio": 2016
+    },
+    "fem_labor": {
+      "valor": 55.73,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.34,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GRC",
+    "nombre": "Greece",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 24626.15,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.93,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 33.4,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 45.03,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.24,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GRL",
+    "nombre": "Greenland",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 58498.97,
+      "anio": 2023
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.77,
+      "anio": 2023
+    }
+  },
+  {
+    "codigo": "GRD",
+    "nombre": "Grenada",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 11528.92,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 43.8,
+      "anio": 2018
+    },
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.47,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GUM",
+    "nombre": "Guam",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 41833.15,
+      "anio": 2022
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 56.29,
+      "anio": 2022
+    },
+    "fecundidad": {
+      "valor": 2.82,
+      "anio": 2022
+    }
+  },
+  {
+    "codigo": "GTM",
+    "nombre": "Guatemala",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 6150.89,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 13.67,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 45.2,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 38.42,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.29,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GIN",
+    "nombre": "Guinea",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1694.95,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 29.6,
+      "anio": 2018
+    },
+    "fem_labor": {
+      "valor": 42.88,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.13,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GNB",
+    "nombre": "Guinea-Bissau",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 998.38,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 48.32,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 33.4,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 60.17,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.76,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GUY",
+    "nombre": "Guyana",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 29675.25,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 45.1,
+      "anio": 1998
+    },
+    "fem_labor": {
+      "valor": 47.38,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.4,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "HTI",
+    "nombre": "Haiti",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 2060.36,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 41.1,
+      "anio": 2012
+    },
+    "fem_labor": {
+      "valor": 58.32,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.62,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "HND",
+    "nombre": "Honduras",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 3415.96,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 18.4,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 45.7,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 39.62,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.48,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "HKG",
+    "nombre": "Hong Kong SAR, China",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 54274.75,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 52.26,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 0.84,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "HUN",
+    "nombre": "Hungary",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 23305.45,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 30.6,
+      "anio": 2017
+    },
+    "fem_labor": {
+      "valor": 54.4,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.41,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ISL",
+    "nombre": "Iceland",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 85863.15,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.11,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 26.8,
+      "anio": 2019
+    },
+    "fem_labor": {
+      "valor": 70.25,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.56,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "IND",
+    "nombre": "India",
+    "region": "South Asia",
+    "pbi": {
+      "valor": 2591.99,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 17.74,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 23.0,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 32.41,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.96,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "IDN",
+    "nombre": "Indonesia",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 4925.44,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 5.68,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 34.9,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 53.59,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.12,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "IRN",
+    "nombre": "Iran, Islamic Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 5190.17,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 2.55,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 35.9,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 14.14,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.68,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "IRQ",
+    "nombre": "Iraq",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 6073.61,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 17.68,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 29.8,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 11.0,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.22,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "IRL",
+    "nombre": "Ireland",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 112894.95,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.46,
+      "anio": 2020
+    },
+    "gini": {
+      "valor": 29.0,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 59.84,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.47,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "IMN",
+    "nombre": "Isle of Man",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 90015.21,
+      "anio": 2023
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.55,
+      "anio": 2023
+    }
+  },
+  {
+    "codigo": "ISR",
+    "nombre": "Israel",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 54216.52,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.26,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 38.3,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 62.2,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.87,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ITA",
+    "nombre": "Italy",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 40429.62,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 2.28,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 34.3,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 41.03,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.18,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "JAM",
+    "nombre": "Jamaica",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 7753.81,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.59,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 39.9,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 62.91,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.35,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "JPN",
+    "nombre": "Japan",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 33797.1,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.85,
+      "anio": 2020
+    },
+    "gini": {
+      "valor": 32.3,
+      "anio": 2020
+    },
+    "fem_labor": {
+      "valor": 55.6,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.15,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "JOR",
+    "nombre": "Jordan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 5073.92,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 33.7,
+      "anio": 2010
+    },
+    "fem_labor": {
+      "valor": 16.01,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.6,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "KAZ",
+    "nombre": "Kazakhstan",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 14154.63,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 29.2,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 65.29,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.98,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "KEN",
+    "nombre": "Kenya",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 2133.46,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 48.71,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 38.5,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 63.01,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.17,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "KIR",
+    "nombre": "Kiribati",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 2550.98,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 9.71,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 24.7,
+      "anio": 2023
+    },
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 3.12,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "KOR",
+    "nombre": "Korea, Rep.",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 36238.64,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.07,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 32.9,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 56.83,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 0.75,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "XKX",
+    "nombre": "Kosovo",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 7026.7,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 9.98,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 38.3,
+      "anio": 2022
+    },
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.54,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "KWT",
+    "nombre": "Kuwait",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 32855.72,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 47.34,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.56,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "KGZ",
+    "nombre": "Kyrgyz Republic",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 2514.81,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 4.55,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 27.5,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 44.26,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.6,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LAO",
+    "nombre": "Lao PDR",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 2123.98,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 34.7,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 61.47,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.4,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LVA",
+    "nombre": "Latvia",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 23578.97,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.71,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 34.0,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 55.52,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.24,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LBN",
+    "nombre": "Lebanon",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 4473.27,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 6.54,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 35.5,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 22.23,
+      "anio": 2023
+    },
+    "fecundidad": {
+      "valor": 2.23,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LSO",
+    "nombre": "Lesotho",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1023.04,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 44.9,
+      "anio": 2017
+    },
+    "fem_labor": {
+      "valor": 48.46,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.66,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LBR",
+    "nombre": "Liberia",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 851.5,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 35.3,
+      "anio": 2016
+    },
+    "fem_labor": {
+      "valor": 72.02,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.86,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LBY",
+    "nombre": "Libya",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 6569.16,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 33.28,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.3,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LIE",
+    "nombre": "Liechtenstein",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 220167.23,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.37,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LTU",
+    "nombre": "Lithuania",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 29603.78,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.26,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 36.0,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 57.86,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.11,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LUX",
+    "nombre": "Luxembourg",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 137781.68,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 3.33,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 33.6,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 57.65,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.25,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MAC",
+    "nombre": "Macao SAR, China",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 72004.74,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 63.51,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 0.58,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MDG",
+    "nombre": "Madagascar",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 550.38,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 79.31,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 36.8,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 82.92,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.91,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MWI",
+    "nombre": "Malawi",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 522.37,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 80.96,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 38.5,
+      "anio": 2019
+    },
+    "fem_labor": {
+      "valor": 58.53,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.59,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MYS",
+    "nombre": "Malaysia",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 11874.43,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.31,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 40.7,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 51.62,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.54,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MDV",
+    "nombre": "Maldives",
+    "region": "South Asia",
+    "pbi": {
+      "valor": 13379.35,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.0,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 29.3,
+      "anio": 2019
+    },
+    "fem_labor": {
+      "valor": 40.45,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.56,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MLI",
+    "nombre": "Mali",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1093.25,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 56.08,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 35.7,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 53.09,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 5.51,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MLT",
+    "nombre": "Malta",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 44023.63,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.17,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 31.8,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 55.89,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.01,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MHL",
+    "nombre": "Marshall Islands",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 7590.28,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 2.25,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 35.5,
+      "anio": 2019
+    },
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 2.86,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MRT",
+    "nombre": "Mauritania",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 2104.54,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 42.74,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 32.0,
+      "anio": 2019
+    },
+    "fem_labor": {
+      "valor": 26.24,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.62,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MUS",
+    "nombre": "Mauritius",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 11990.94,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 36.8,
+      "anio": 2017
+    },
+    "fem_labor": {
+      "valor": 47.45,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.44,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MEX",
+    "nombre": "Mexico",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 13988.04,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 2.83,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 42.6,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 47.41,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.89,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "FSM",
+    "nombre": "Micronesia, Fed. Sts.",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 4251.69,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 40.1,
+      "anio": 2013
+    },
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 2.74,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MDA",
+    "nombre": "Moldova",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 7578.9,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.15,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 26.8,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 72.18,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.73,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MCO",
+    "nombre": "Monaco",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 288001.57,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 2.1,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MNG",
+    "nombre": "Mongolia",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 6750.63,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.34,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 31.4,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 52.1,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.5,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MNE",
+    "nombre": "Montenegro",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 13270.18,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 34.3,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 51.43,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.8,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MAR",
+    "nombre": "Morocco",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 4153.19,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 39.5,
+      "anio": 2013
+    },
+    "fem_labor": {
+      "valor": 19.83,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.21,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MOZ",
+    "nombre": "Mozambique",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 656.98,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 84.97,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 49.6,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 77.21,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.69,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MMR",
+    "nombre": "Myanmar",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 1359.05,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 30.7,
+      "anio": 2017
+    },
+    "fem_labor": {
+      "valor": 40.96,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.1,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "NAM",
+    "nombre": "Namibia",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 4501.85,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 59.1,
+      "anio": 2015
+    },
+    "fem_labor": {
+      "valor": 54.91,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.21,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "NRU",
+    "nombre": "Naoero",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 14048.16,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 32.4,
+      "anio": 2012
+    },
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 3.29,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "NPL",
+    "nombre": "Nepal",
+    "region": "South Asia",
+    "pbi": {
+      "valor": 1460.28,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 4.38,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 30.0,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 27.38,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.96,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "NLD",
+    "nombre": "Netherlands",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 67465.32,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.64,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 25.7,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 62.88,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.43,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "NCL",
+    "nombre": "New Caledonia",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 29213.19,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 51.61,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.96,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "NZL",
+    "nombre": "New Zealand",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 49432.36,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 66.25,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.57,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "NIC",
+    "nombre": "Nicaragua",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 2847.88,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 46.2,
+      "anio": 2014
+    },
+    "fem_labor": {
+      "valor": 51.08,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.21,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "NER",
+    "nombre": "Niger",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 729.86,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 79.35,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 32.9,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 72.79,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 5.93,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "NGA",
+    "nombre": "Nigeria",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1084.16,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 47.03,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 33.9,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 80.71,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.38,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MKD",
+    "nombre": "North Macedonia",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 9291.86,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 4.33,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 33.5,
+      "anio": 2019
+    },
+    "fem_labor": {
+      "valor": 42.88,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.4,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MNP",
+    "nombre": "Northern Mariana Islands",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 23785.75,
+      "anio": 2022
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 2.39,
+      "anio": 2022
+    }
+  },
+  {
+    "codigo": "NOR",
+    "nombre": "Norway",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 89888.95,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.33,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 26.5,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 62.29,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.45,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "OMN",
+    "nombre": "Oman",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 20285.23,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 30.06,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.51,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PAK",
+    "nombre": "Pakistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 1479.48,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 33.5,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 23.99,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.55,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PLW",
+    "nombre": "Palau",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 18169.08,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.88,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PAN",
+    "nombre": "Panama",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 19161.22,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 4.27,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 49.7,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 54.83,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.11,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PNG",
+    "nombre": "Papua New Guinea",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 2912.49,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 41.9,
+      "anio": 2009
+    },
+    "fem_labor": {
+      "valor": 50.7,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.07,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PRY",
+    "nombre": "Paraguay",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 6456.61,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 2.34,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 44.2,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 58.94,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.42,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PER",
+    "nombre": "Peru",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 8526.3,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 6.06,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 40.1,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 64.94,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.97,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PHL",
+    "nombre": "Philippines",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 3985.29,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 6.19,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 39.3,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 50.51,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.89,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "POL",
+    "nombre": "Poland",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 25103.57,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.01,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 28.5,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 51.91,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.14,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PRT",
+    "nombre": "Portugal",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 29328.31,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.94,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 33.9,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 54.89,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.41,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "PRI",
+    "nombre": "Puerto Rico (US)",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 39353.22,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 36.68,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 0.92,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "QAT",
+    "nombre": "Qatar",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 75685.09,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 35.1,
+      "anio": 2017
+    },
+    "fem_labor": {
+      "valor": 61.78,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.72,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ROU",
+    "nombre": "Romania",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 20080.21,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.01,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 29.8,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 41.9,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.39,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "RUS",
+    "nombre": "Russian Federation",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 14961.9,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 5.01,
+      "anio": 2020
+    },
+    "gini": {
+      "valor": 33.0,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 55.21,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.42,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "RWA",
+    "nombre": "Rwanda",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1059.94,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 41.4,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 39.4,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 57.1,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.65,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "WSM",
+    "nombre": "Samoa",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 5392.88,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 38.7,
+      "anio": 2013
+    },
+    "fem_labor": {
+      "valor": 31.14,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.8,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SMR",
+    "nombre": "San Marino",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 59871.33,
+      "anio": 2023
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.15,
+      "anio": 2023
+    }
+  },
+  {
+    "codigo": "STP",
+    "nombre": "Sao Tome and Principe",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 3502.62,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 40.7,
+      "anio": 2017
+    },
+    "fem_labor": {
+      "valor": 22.77,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.6,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SAU",
+    "nombre": "Saudi Arabia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 35527.79,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 33.3,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.31,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SEN",
+    "nombre": "Senegal",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1738.73,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 33.31,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 36.2,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 37.99,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.77,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SRB",
+    "nombre": "Serbia",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 13677.78,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.37,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 32.8,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 52.62,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.64,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SYC",
+    "nombre": "Seychelles",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 18364.53,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 32.1,
+      "anio": 2018
+    },
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.85,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SLE",
+    "nombre": "Sierra Leone",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 806.65,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 35.7,
+      "anio": 2018
+    },
+    "fem_labor": {
+      "valor": 51.81,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.7,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SGP",
+    "nombre": "Singapore",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 94896.56,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 63.14,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 0.97,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SXM",
+    "nombre": "Sint Maarten (Dutch part)",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 41472.59,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.44,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SVK",
+    "nombre": "Slovak Republic",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 25992.67,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.45,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 23.8,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 55.46,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.46,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SVN",
+    "nombre": "Slovenia",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 34301.03,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.0,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 24.7,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 52.64,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.52,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SLB",
+    "nombre": "Solomon Islands",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 1933.56,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 37.1,
+      "anio": 2012
+    },
+    "fem_labor": {
+      "valor": 82.33,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.51,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SOM",
+    "nombre": "Somalia, Fed. Rep.",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 629.54,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 20.72,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 6.01,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ZAF",
+    "nombre": "South Africa",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 6267.19,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 54.1,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 49.8,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.21,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SSD",
+    "nombre": "South Sudan",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1080.15,
+      "anio": 2015
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 46.3,
+      "anio": 2009
+    },
+    "fem_labor": {
+      "valor": 71.81,
+      "anio": 2015
+    },
+    "fecundidad": {
+      "valor": 4.7,
+      "anio": 2015
+    }
+  },
+  {
+    "codigo": "ESP",
+    "nombre": "Spain",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 35326.77,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 3.24,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 33.4,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 53.2,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.1,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LKA",
+    "nombre": "Sri Lanka",
+    "region": "South Asia",
+    "pbi": {
+      "valor": 4545.36,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 2.82,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 37.7,
+      "anio": 2019
+    },
+    "fem_labor": {
+      "valor": 31.0,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.95,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "KNA",
+    "nombre": "St. Kitts and Nevis",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 23960.65,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.53,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "LCA",
+    "nombre": "St. Lucia",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 14493.66,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 43.7,
+      "anio": 2015
+    },
+    "fem_labor": {
+      "valor": 61.88,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.39,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "MAF",
+    "nombre": "St. Martin (French part)",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 21668.38,
+      "anio": 2021
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 2.8,
+      "anio": 2021
+    }
+  },
+  {
+    "codigo": "VCT",
+    "nombre": "St. Vincent and the Grenadines",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 11501.23,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 59.25,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.76,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SDN",
+    "nombre": "Sudan",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 984.61,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 34.2,
+      "anio": 2014
+    },
+    "fem_labor": {
+      "valor": 14.45,
+      "anio": 2022
+    },
+    "fecundidad": {
+      "valor": 4.26,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SUR",
+    "nombre": "Suriname",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 6961.79,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 3.02,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 39.2,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 44.89,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.23,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SWE",
+    "nombre": "Sweden",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 57222.71,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.63,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 29.3,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 61.68,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.43,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CHE",
+    "nombre": "Switzerland",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 107702.07,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.29,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 33.5,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 62.53,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.29,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "SYR",
+    "nombre": "Syrian Arab Republic",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 1056.78,
+      "anio": 2022
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 26.4,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 13.02,
+      "anio": 2022
+    },
+    "fecundidad": {
+      "valor": 2.75,
+      "anio": 2022
+    }
+  },
+  {
+    "codigo": "TJK",
+    "nombre": "Tajikistan",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 1362.03,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 36.1,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 21.95,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.04,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TZA",
+    "nombre": "Tanzania",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1192.61,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 40.5,
+      "anio": 2018
+    },
+    "fem_labor": {
+      "valor": 80.29,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.54,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "THA",
+    "nombre": "Thailand",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 7386.64,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.12,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 33.3,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 59.47,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.2,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TLS",
+    "nombre": "Timor-Leste",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 1331.97,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 28.7,
+      "anio": 2014
+    },
+    "fem_labor": {
+      "valor": 61.46,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.63,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TGO",
+    "nombre": "Togo",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1266.09,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 44.34,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 37.9,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 56.6,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.12,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TON",
+    "nombre": "Tonga",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 6215.39,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.41,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 27.1,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 42.5,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.1,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TTO",
+    "nombre": "Trinidad and Tobago",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 18733.41,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 40.2,
+      "anio": 1992
+    },
+    "fem_labor": {
+      "valor": 48.15,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.54,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TUN",
+    "nombre": "Tunisia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 4187.64,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.79,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 33.7,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 26.64,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.82,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TUR",
+    "nombre": "Turkiye",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 15892.72,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.56,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 43.7,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 36.79,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.48,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TKM",
+    "nombre": "Turkmenistan",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 5904.26,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 40.8,
+      "anio": 1998
+    },
+    "fem_labor": {
+      "valor": 38.35,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.66,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TCA",
+    "nombre": "Turks and Caicos Islands",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 37506.78,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 1.45,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TUV",
+    "nombre": "Tuvalu",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 5883.5,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 39.1,
+      "anio": 2010
+    },
+    "fem_labor": null,
+    "fecundidad": {
+      "valor": 3.17,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "UGA",
+    "nombre": "Uganda",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1077.91,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 64.82,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 38.2,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 75.56,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.17,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "UKR",
+    "nombre": "Ukraine",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 5391.62,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.68,
+      "anio": 2020
+    },
+    "gini": {
+      "valor": 25.6,
+      "anio": 2020
+    },
+    "fem_labor": {
+      "valor": 47.74,
+      "anio": 2021
+    },
+    "fecundidad": {
+      "valor": 0.99,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ARE",
+    "nombre": "United Arab Emirates",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 50273.51,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 26.4,
+      "anio": 2018
+    },
+    "fem_labor": {
+      "valor": 52.52,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.21,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "GBR",
+    "nombre": "United Kingdom",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 53341.31,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 32.4,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 57.49,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.55,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "USA",
+    "nombre": "United States",
+    "region": "North America",
+    "pbi": {
+      "valor": 86169.66,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.28,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 41.8,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 56.56,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.63,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "URY",
+    "nombre": "Uruguay",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 24308.5,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.18,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 40.0,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 57.26,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.4,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "UZB",
+    "nombre": "Uzbekistan",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 3337.45,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 2.72,
+      "anio": 2024
+    },
+    "gini": {
+      "valor": 34.6,
+      "anio": 2024
+    },
+    "fem_labor": {
+      "valor": 41.27,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.49,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "VUT",
+    "nombre": "Vanuatu",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 3959.88,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 27.31,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 32.3,
+      "anio": 2019
+    },
+    "fem_labor": {
+      "valor": 53.53,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.57,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "VEN",
+    "nombre": "Venezuela, RB",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 4244.46,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 44.7,
+      "anio": 2006
+    },
+    "fem_labor": {
+      "valor": 37.33,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 2.08,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "VNM",
+    "nombre": "Viet Nam",
+    "region": "East Asia & Pacific",
+    "pbi": {
+      "valor": 4716.66,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 1.9,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 36.1,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 68.91,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.9,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "VIR",
+    "nombre": "Virgin Islands (U.S.)",
+    "region": "Latin America & Caribbean",
+    "pbi": {
+      "valor": 44320.91,
+      "anio": 2022
+    },
+    "pobreza": null,
+    "gini": null,
+    "fem_labor": {
+      "valor": 52.91,
+      "anio": 2022
+    },
+    "fecundidad": {
+      "valor": 2.0,
+      "anio": 2022
+    }
+  },
+  {
+    "codigo": "PSE",
+    "nombre": "West Bank and Gaza",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 3028.25,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 2.04,
+      "anio": 2023
+    },
+    "gini": {
+      "valor": 36.4,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 18.93,
+      "anio": 2022
+    },
+    "fecundidad": {
+      "valor": 3.25,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "YEM",
+    "nombre": "Yemen, Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "pbi": {
+      "valor": 633.89,
+      "anio": 2018
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 36.7,
+      "anio": 2014
+    },
+    "fem_labor": {
+      "valor": 4.99,
+      "anio": 2018
+    },
+    "fecundidad": {
+      "valor": 4.61,
+      "anio": 2018
+    }
+  },
+  {
+    "codigo": "ZMB",
+    "nombre": "Zambia",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 1187.11,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 72.73,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 51.5,
+      "anio": 2022
+    },
+    "fem_labor": {
+      "valor": 56.37,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.04,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "ZWE",
+    "nombre": "Zimbabwe",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 2496.16,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 50.75,
+      "anio": 2019
+    },
+    "gini": {
+      "valor": 50.3,
+      "anio": 2019
+    },
+    "fem_labor": {
+      "valor": 62.12,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.67,
+      "anio": 2024
+    }
+  }
+]

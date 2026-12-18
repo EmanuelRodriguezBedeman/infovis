@@ -1,111 +1,570 @@
-const gdp2024 = {ABW:38591,AFE:1628,AFG:417,AFW:1416,AGO:2721,ALB:11374,AND:49357,ARB:7602,ARE:50274,ARG:13970,ARM:8556,ATG:23060,AUS:64610,AUT:58269,AZE:7295,BDI:216,BEL:56582,BEN:1485,BFA:982,BGD:2593,BGR:17597,BHR:29717,BHS:39455,BIH:9398,BLR:8606,BLZ:7681,BMU:142250,BOL:4421,BRA:10311,BRB:26897,BRN:33153,BTN:4228,BWA:7650,CAF:516,CAN:55016,CEB:24616,CHE:107702,CHL:16659,CHN:13293,CIV:2728,CMR:1830,COD:693,COG:2482,COL:7951,COM:1858,CPV:5170,CRI:18853,CSS:19924,CUW:22833,CYM:104293,CYP:38674,CZE:31828,DEU:56104,DJI:3553,DMA:10405,DNK:71026,DOM:10876,DZA:5753,EAP:10391,EAR:4405,EAS:13482,ECA:9802,ECS:31631,ECU:6827,EGY:3338,EMU:46424,ESP:35327,EST:31428,ETH:1134,EUU:43314,FCV:1770,FIN:53156,FJI:6426,FRA:46103,FRO:74175,FSM:4252,GAB:8230,GBR:53341,GEO:8968,GHA:2419,GIN:1695,GMB:871,GNB:998,GNQ:7004,GRC:24626,GRD:11529,GTM:6151,GUY:29675,HIC:50907,HKG:54275,HND:3416,HPC:1221,HRV:24050,HTI:2060,HUN:23305,IBD:8187,IBT:6304,IDA:1487,IDB:1659,IDN:4925,IDX:1396,IND:2592,IRL:112895,IRN:5190,IRQ:6074,ISL:85863,ISR:54217,ITA:40430,JAM:7754,JOR:5074,JPN:33797,KAZ:14155,KEN:2133,KGZ:2515,KHM:2628,KIR:2551,KNA:23961,KOR:36239,KWT:32856,LAC:10066,LAO:2124,LBN:4473,LBR:851,LBY:6569,LCA:14494,LCN:10705,LDC:1299,LIC:809,LIE:220167,LKA:4545,LMC:2354,LMY:5874,LSO:1023,LTE:12875,LTU:29604,LUX:137782,LVA:23579,MAC:72005,MAR:4153,MCO:288002,MDA:7579,MDG:550,MDV:13379,MEA:6275,MEX:13988,MHL:7590,MIC:6507,MKD:9292,MLI:1093,MLT:44024,MMR:1359,MNA:2963,MNE:13270,MNG:6751,MOZ:657,MRT:2105,MUS:11991,MWI:522,MYS:11874,NAC:82808,NAM:4502,NCL:29213,NER:730,NGA:1084,NIC:2848,NLD:67465,NOR:89889,NPL:1460,NRU:14048,NZL:49432,OED:48882,OMN:20285,OSS:16112,PAK:1479,PAN:19161,PER:8526,PHL:3985,PLW:18169,PNG:2912,POL:25104,PRE:1373,PRI:39353,PRT:29328,PRY:6457,PSE:3028,PSS:4528,PST:56385,PYF:22440,QAT:75685,ROU:20080,RUS:14962,RWA:1060,SAS:2602,SAU:35528,SDN:985,SEN:1739,SGP:94897,SLB:1934,SLE:807,SLV:5503,SOM:630,SRB:13678,SSA:1541,SSF:1543,SST:15409,STP:3503,SUR:6962,SVK:25993,SVN:34301,SWE:57223,SWZ:3910,SXM:41473,SYC:18365,TCA:37507,TCD:981,TEA:10508,TEC:13364,TGO:1266,THA:7387,TJK:1362,TKM:5904,TLA:10441,TLS:1332,TMN:2963,TON:6215,TSA:2602,TSS:1543,TTO:18733,TUN:4188,TUR:15893,TUV:5884,TZA:1193,UGA:1078,UKR:5392,UMC:10443,URY:24308,USA:86170,UZB:3337,VCT:11501,VEN:4244,VNM:4717,VUT:3960,WLD:13717,WSM:5393,XKX:7027,ZAF:6267,ZMB:1187,ZWE:2496};
+// ============================================================================
+// Gráficos 2 y 3 (Observable / D3)
+//
+// Los datos que se muestran salen procesados desde eda.ipynb:
+//   - src/data/pobreza_pbi.json      -> gráfico 2 (dispersión)
+//   - src/data/mapa_indicadores.json -> gráfico 3 (mapa plano)
+//
+// El archivo se organiza en tres bloques:
+//   1. Utilidades compartidas (formato de números y tooltip).
+//   2. Gráfico 2: dispersión de pobreza vs. PBI con selector de año.
+//   3. Gráfico 3: mapa plano con selección y comparación de países.
+// ============================================================================
 
-const money = new Intl.NumberFormat("es-AR");
-const regionNames = new Intl.DisplayNames(["es"], { type: "region" });
-const tip = document.createElement("div");
-tip.className = "map-tip";
-document.body.appendChild(tip);
+// ---------------------------------------------------------------------------
+// 1. Utilidades compartidas
+// ---------------------------------------------------------------------------
 
-function ink(value) {
-  if (value == null) return "#efeae0";
+const fmtInteger = new Intl.NumberFormat("es-AR", { maximumFractionDigits: 0 });
+const fmtDecimal = new Intl.NumberFormat("es-AR", { maximumFractionDigits: 2 });
+
+// Definición única de los indicadores del mapa: clave en el JSON, etiqueta
+// visible y forma de formatear el valor.
+const INDICATOR_SPECS = [
+  {
+    key: "pbi",
+    label: "PBI por habitante",
+    format: (value) => fmtInteger.format(value) + " USD",
+  },
+  {
+    key: "pobreza",
+    label: "Pobreza multidimensional",
+    format: (value) => fmtDecimal.format(value) + "%",
+  },
+  {
+    key: "gini",
+    label: "Índice de Gini",
+    format: (value) => fmtDecimal.format(value),
+  },
+  {
+    key: "fem_labor",
+    label: "Participación laboral femenina",
+    format: (value) => fmtDecimal.format(value) + "%",
+  },
+  {
+    key: "fecundidad",
+    label: "Fecundidad",
+    format: (value) => fmtDecimal.format(value) + " hijos por mujer",
+  },
+];
+
+// Tooltip único, reutilizado por los dos gráficos D3.
+const tooltip = document.createElement("div");
+tooltip.className = "chart-tip";
+document.body.appendChild(tooltip);
+
+// Muestra un tooltip con una línea por elemento. La primera línea es el título.
+function showTooltip(event, lines) {
+  tooltip.replaceChildren();
+  lines.forEach((line, index) => {
+    const row = document.createElement("div");
+    if (index === 0) row.className = "chart-tip-title";
+    row.textContent = line;
+    tooltip.appendChild(row);
+  });
+  tooltip.classList.add("is-on");
+  moveTooltip(event);
+}
+
+// Ubica el tooltip junto al cursor sin que se salga de la ventana.
+function moveTooltip(event) {
+  const gap = 14;
+  const margin = 8;
+  tooltip.style.left = event.clientX + gap + "px";
+  tooltip.style.top = event.clientY + gap + "px";
+
+  const rect = tooltip.getBoundingClientRect();
+  if (event.clientX + gap + rect.width > window.innerWidth - margin) {
+    tooltip.style.left = Math.max(margin, event.clientX - rect.width - gap) + "px";
+  }
+  if (event.clientY + gap + rect.height > window.innerHeight - margin) {
+    tooltip.style.top = Math.max(margin, event.clientY - rect.height - gap) + "px";
+  }
+}
+
+function hideTooltip() {
+  tooltip.classList.remove("is-on");
+}
+
+// Devuelve el valor formateado con su año, por ejemplo "13.970 USD (2024)".
+function indicatorText(spec, entry) {
+  return spec.format(entry.valor) + " (" + entry.anio + ")";
+}
+
+// ---------------------------------------------------------------------------
+// 2. Gráfico 2: pobreza multidimensional vs. PBI por habitante
+// ---------------------------------------------------------------------------
+
+async function drawPovertyChart() {
+  const host = document.getElementById("chart-poverty");
+  if (!host) return;
+
+  // Cada fila es un país con su dato de pobreza multidimensional y el PBI
+  // del mismo año. La tabla tiene una observación por país (2019 a 2024).
+  const rawData = await d3.json("src/data/pobreza_pbi.json");
+  const data = rawData.filter((d) => d.pbi != null && d.pobreza != null);
+  if (!data.length) return;
+
+  const years = [...new Set(data.map((d) => d.anio))].sort(d3.ascending);
+
+  // Dimensiones SVG (relación fija con el ancho del contenedor).
+  const margin = { top: 28, right: 28, bottom: 58, left: 78 };
+  const width = host.clientWidth || 640;
+  const height = Math.round(width * 0.52);
+  const innerWidth = width - margin.left - margin.right;
+  const innerHeight = height - margin.top - margin.bottom;
+
+  // Escalas fijas para todos los años: los puntos no cambian de lugar al
+  // mover la barra deslizable, solo aparecen o desaparecen.
+  const x = d3.scaleLog()
+    .domain(d3.extent(data, (d) => d.pbi))
+    .range([0, innerWidth])
+    .nice();
+  const y = d3.scaleLinear()
+    .domain([0, d3.max(data, (d) => d.pobreza)])
+    .nice()
+    .range([innerHeight, 0]);
+
+  const svg = d3.select(host).append("svg")
+    .attr("viewBox", [0, 0, width, height])
+    .attr("role", "img")
+    .attr("aria-label", "Diagrama de dispersión de pobreza multidimensional en función del PBI por habitante");
+
+  const g = svg.append("g")
+    .attr("transform", "translate(" + margin.left + "," + margin.top + ")");
+
+  drawPovertyAxes(g, x, y, innerWidth, innerHeight);
+
+  // Capa de puntos del año elegido y capa del resaltado de Argentina.
+  const dotsLayer = g.append("g").attr("class", "poverty-dots");
+  const highlightLayer = g.append("g").attr("class", "poverty-highlight");
+
+  const slider = document.getElementById("poverty-year");
+  const yearOutput = document.getElementById("poverty-year-value");
+  const ticksHost = document.getElementById("poverty-year-ticks");
+  const readout = document.getElementById("read-poverty");
+
+  // Dibuja solamente los países del año seleccionado.
+  function renderYear(year) {
+    const rows = data.filter((d) => d.anio === year);
+
+    dotsLayer.selectAll("circle")
+      .data(rows, (d) => d.codigo)
+      .join(
+        (enter) => enter.append("circle")
+          .attr("r", 6)
+          .attr("fill", "#b23a2f")
+          .attr("stroke", "#f3efe6")
+          .attr("stroke-width", 1.5)
+          .on("pointermove", (event, d) => showPovertyTooltip(event, d))
+          .on("pointerleave", hideTooltip),
+        (update) => update,
+        (exit) => exit.remove(),
+      )
+      .attr("cx", (d) => x(d.pbi))
+      .attr("cy", (d) => y(d.pobreza));
+
+    drawArgentinaHighlight(highlightLayer, rows, x, y);
+
+    if (yearOutput) yearOutput.textContent = year;
+    if (readout) {
+      readout.textContent =
+        "Año " + year + ": " + rows.length +
+        " países con dato. Pase el cursor sobre un punto.";
+    }
+    updateActiveTick(ticksHost, year);
+  }
+
+  // La barra usa índices 0..n-1 con paso 1, así se detiene en cada año.
+  slider.min = 0;
+  slider.max = years.length - 1;
+  slider.step = 1;
+  slider.value = years.length - 1;
+
+  buildYearTicks(ticksHost, years);
+  slider.addEventListener("input", () => {
+    renderYear(years[Number(slider.value)]);
+  });
+
+  renderYear(years[years.length - 1]);
+}
+
+// Grilla horizontal, ejes y etiquetas del gráfico de dispersión.
+function drawPovertyAxes(g, x, y, innerWidth, innerHeight) {
+  g.append("g")
+    .attr("class", "poverty-grid")
+    .selectAll("line")
+    .data(y.ticks(5))
+    .join("line")
+    .attr("x1", 0)
+    .attr("x2", innerWidth)
+    .attr("y1", (d) => y(d))
+    .attr("y2", (d) => y(d));
+
+  g.append("g")
+    .attr("class", "poverty-axis")
+    .attr("transform", "translate(0," + innerHeight + ")")
+    .call(d3.axisBottom(x).ticks(6, "~s"));
+
+  g.append("g")
+    .attr("class", "poverty-axis")
+    .call(d3.axisLeft(y).ticks(5).tickFormat((d) => d + "%"));
+
+  g.append("text")
+    .attr("class", "poverty-label")
+    .attr("x", innerWidth / 2)
+    .attr("y", innerHeight + 44)
+    .attr("text-anchor", "middle")
+    .text("PBI por habitante (USD corrientes, escala logarítmica)");
+
+  g.append("text")
+    .attr("class", "poverty-label")
+    .attr("transform", "rotate(-90)")
+    .attr("x", -innerHeight / 2)
+    .attr("y", -54)
+    .attr("text-anchor", "middle")
+    .text("Pobreza multidimensional (% de la población)");
+}
+
+// Anillo y etiqueta para destacar a Argentina cuando está en el año elegido.
+function drawArgentinaHighlight(layer, rows, x, y) {
+  layer.selectAll("*").remove();
+  const argentina = rows.find((d) => d.codigo === "ARG");
+  if (!argentina) return;
+
+  layer.append("circle")
+    .attr("cx", x(argentina.pbi))
+    .attr("cy", y(argentina.pobreza))
+    .attr("r", 11)
+    .attr("fill", "none")
+    .attr("stroke", "#1c1c1c")
+    .attr("stroke-width", 2);
+
+  layer.append("text")
+    .attr("class", "poverty-note")
+    .attr("x", x(argentina.pbi) + 15)
+    .attr("y", y(argentina.pobreza) - 10)
+    .text("Argentina " + argentina.anio);
+}
+
+// Crea las marcas de año debajo de la barra deslizable.
+function buildYearTicks(host, years) {
+  if (!host) return;
+  host.replaceChildren();
+  years.forEach((year, index) => {
+    const tick = document.createElement("span");
+    tick.textContent = year;
+    tick.dataset.year = year;
+    const position = years.length > 1 ? (index / (years.length - 1)) * 100 : 50;
+    tick.style.left = position + "%";
+    host.appendChild(tick);
+  });
+}
+
+function updateActiveTick(host, activeYear) {
+  if (!host) return;
+  [...host.children].forEach((tick) => {
+    tick.classList.toggle("is-active", Number(tick.dataset.year) === activeYear);
+  });
+}
+
+function showPovertyTooltip(event, d) {
+  showTooltip(event, [
+    d.nombre + " (" + d.anio + ")",
+    "PBI por habitante: " + fmtInteger.format(d.pbi) + " USD",
+    "Pobreza multidimensional: " + fmtDecimal.format(d.pobreza) + "%",
+  ]);
+
+  const readout = document.getElementById("read-poverty");
+  if (readout) {
+    readout.textContent =
+      d.nombre + " (" + d.anio + "). PBI: " + fmtInteger.format(d.pbi) +
+      " dólares por habitante. Pobreza multidimensional: " +
+      fmtDecimal.format(d.pobreza) + "% de la población.";
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 3. Gráfico 3: mapa plano con detalle y comparación por país
+// ---------------------------------------------------------------------------
+
+// Color del mapa según el último PBI disponible (cuatro franjas).
+function mapColor(pbiEntry) {
+  if (!pbiEntry) return "#efeae0";
+  const value = pbiEntry.valor;
   if (value < 2000) return "#d4cec2";
   if (value < 10000) return "#a39b8c";
   if (value < 30000) return "#5e584e";
   return "#1c1c1c";
 }
 
-function showTip(event, code) {
-  const value = code ? gdp2024[code] : undefined;
-  const name = code ? regionNames.of(code) : "Sin nombre";
-  const readout = event.currentTarget.ownerSVGElement.closest(".frame").nextElementSibling;
-  const line = value == null
-    ? name + ": sin dato en 2024"
-    : name + ": " + money.format(value) + " d\u00f3lares";
-  tip.textContent = line;
-  readout.textContent = value == null
-    ? name + ". Sin dato en 2024."
-    : name + ". " + money.format(value) + " d\u00f3lares por habitante.";
-  tip.style.left = (event.clientX + 14) + "px";
-  tip.style.top = (event.clientY + 14) + "px";
-  tip.classList.add("is-on");
+function emptyMessage(text) {
+  const paragraph = document.createElement("p");
+  paragraph.className = "country-empty";
+  paragraph.textContent = text;
+  return paragraph;
 }
 
-function hideTip() {
-  tip.classList.remove("is-on");
+// Ficha con el nombre, la región y los cinco indicadores disponibles.
+function buildCountryDetail(record) {
+  const detail = document.createElement("div");
+  detail.className = "country-detail";
+
+  const name = document.createElement("h5");
+  name.className = "country-name";
+  name.textContent = record.nombre;
+
+  const meta = document.createElement("p");
+  meta.className = "country-meta";
+  meta.textContent = record.codigo + " · " + record.region;
+
+  const list = document.createElement("dl");
+  list.className = "indicator-list";
+
+  INDICATOR_SPECS.forEach((spec) => {
+    const row = document.createElement("div");
+    row.className = "indicator-row";
+
+    const term = document.createElement("dt");
+    term.textContent = spec.label;
+
+    const value = document.createElement("dd");
+    const entry = record[spec.key];
+    if (entry) {
+      value.textContent = indicatorText(spec, entry);
+    } else {
+      value.textContent = "Sin dato";
+      value.classList.add("is-missing");
+    }
+
+    row.append(term, value);
+    list.appendChild(row);
+  });
+
+  detail.append(name, meta, list);
+  return detail;
 }
 
-function drawCountries(svg, path, countries, byCode) {
-  return svg.selectAll("path.country")
+// Controla el recuadro de abajo del mapa: país seleccionado, país de
+// comparación y botón CLEAR. Avisa de cada cambio con onChange(seleccion).
+function setupCountryPanel(dataByCode, allRecords, onChange) {
+  const primaryHost = document.getElementById("country-primary");
+  const compareBody = document.getElementById("compare-body");
+  const compareSelect = document.getElementById("compare-select");
+  const clearButton = document.getElementById("clear-selection");
+  const readout = document.getElementById("read-map");
+  if (!primaryHost || !compareBody || !compareSelect || !clearButton) return null;
+
+  const defaultReadout =
+    "Haga clic en un país para ver su detalle y compararlo con otro.";
+  const selection = { primary: null, compare: null };
+  const sortedRecords = allRecords
+    .slice()
+    .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
+
+  function fillCompareOptions() {
+    compareSelect.replaceChildren();
+    const placeholder = document.createElement("option");
+    placeholder.value = "";
+    placeholder.textContent = selection.primary
+      ? "Elija un país"
+      : "Elija primero un país";
+    compareSelect.appendChild(placeholder);
+
+    if (!selection.primary) {
+      compareSelect.disabled = true;
+      return;
+    }
+
+    sortedRecords.forEach((record) => {
+      if (record.codigo === selection.primary) return;
+      const option = document.createElement("option");
+      option.value = record.codigo;
+      option.textContent = record.nombre;
+      compareSelect.appendChild(option);
+    });
+    compareSelect.disabled = false;
+    compareSelect.value = selection.compare || "";
+  }
+
+  function renderPrimary() {
+    primaryHost.replaceChildren();
+    if (!selection.primary) {
+      primaryHost.appendChild(
+        emptyMessage("Haga clic en un país del mapa para ver sus indicadores."),
+      );
+      return;
+    }
+    primaryHost.appendChild(buildCountryDetail(dataByCode.get(selection.primary)));
+  }
+
+  function renderCompare() {
+    compareBody.replaceChildren();
+    if (!selection.primary) {
+      compareBody.appendChild(
+        emptyMessage("Seleccione primero un país en el mapa."),
+      );
+      return;
+    }
+    if (!selection.compare) {
+      compareBody.appendChild(
+        emptyMessage("Elija un país en el selector para comparar."),
+      );
+      return;
+    }
+    compareBody.appendChild(buildCountryDetail(dataByCode.get(selection.compare)));
+  }
+
+  function notify() {
+    onChange({ primary: selection.primary, compare: selection.compare });
+  }
+
+  function selectPrimary(code) {
+    if (!dataByCode.has(code)) return;
+    selection.primary = code;
+    if (selection.compare === code) selection.compare = null;
+    fillCompareOptions();
+    renderPrimary();
+    renderCompare();
+    if (readout) {
+      readout.textContent =
+        "Seleccionado: " + dataByCode.get(code).nombre +
+        ". Elija otro país para comparar o use CLEAR para deseleccionar.";
+    }
+    notify();
+  }
+
+  function setCompare(code) {
+    selection.compare =
+      code && code !== selection.primary && dataByCode.has(code) ? code : null;
+    compareSelect.value = selection.compare || "";
+    renderCompare();
+    notify();
+  }
+
+  function clearSelection() {
+    selection.primary = null;
+    selection.compare = null;
+    fillCompareOptions();
+    compareSelect.value = "";
+    renderPrimary();
+    renderCompare();
+    if (readout) readout.textContent = defaultReadout;
+    notify();
+  }
+
+  compareSelect.addEventListener("change", () => setCompare(compareSelect.value));
+  clearButton.addEventListener("click", clearSelection);
+
+  if (readout) readout.textContent = defaultReadout;
+  fillCompareOptions();
+  renderPrimary();
+  renderCompare();
+
+  return {
+    selectPrimary,
+    getSelection: () => ({ ...selection }),
+  };
+}
+
+function showMapTooltip(event, record) {
+  if (!record) {
+    showTooltip(event, ["Sin datos disponibles"]);
+    return;
+  }
+
+  const lines = [record.nombre];
+  INDICATOR_SPECS.forEach((spec) => {
+    const entry = record[spec.key];
+    if (entry) lines.push(spec.label + ": " + indicatorText(spec, entry));
+  });
+  if (lines.length === 1) lines.push("Sin indicadores disponibles");
+  showTooltip(event, lines);
+}
+
+async function drawMap() {
+  const host = document.getElementById("chart-map");
+  if (!host) return;
+
+  // Datos procesados en el EDA, geometría de países e ISO numérico -> alfa-3.
+  const [indicators, iso, world] = await Promise.all([
+    d3.json("src/data/mapa_indicadores.json"),
+    d3.json("https://cdn.jsdelivr.net/gh/lukes/ISO-3166-Countries-with-Regional-Codes@master/all/all.json"),
+    d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json"),
+  ]);
+
+  const dataByCode = new Map(indicators.map((record) => [record.codigo, record]));
+  const alpha3ByNumber = new Map(
+    iso.map((row) => [Number(row["country-code"]), row["alpha-3"]]),
+  );
+  const countries = topojson.feature(world, world.objects.countries).features;
+
+  const width = host.clientWidth || 640;
+  const height = Math.round(width * 0.52);
+  const svg = d3.select(host).append("svg")
+    .attr("viewBox", [0, 0, width, height])
+    .attr("role", "img")
+    .attr("aria-label", "Mapa plano del PBI por habitante");
+  const projection = d3.geoEqualEarth()
+    .fitExtent([[8, 8], [width - 8, height - 8]], { type: "Sphere" });
+  const path = d3.geoPath(projection);
+
+  // Resalta en el mapa el país seleccionado y el de comparación.
+  function updateHighlights(selection) {
+    svg.selectAll("path.country")
+      .classed("is-primary", (d) => {
+        const code = alpha3ByNumber.get(Number(d.id));
+        return code != null && code === selection.primary;
+      })
+      .classed("is-compare", (d) => {
+        const code = alpha3ByNumber.get(Number(d.id));
+        return code != null && code === selection.compare;
+      });
+  }
+
+  const panel = setupCountryPanel(dataByCode, indicators, updateHighlights);
+
+  // Océano de fondo.
+  svg.append("path")
+    .datum({ type: "Sphere" })
+    .attr("fill", "#f7f3ea")
+    .attr("stroke", "#1c1c1c")
+    .attr("d", path);
+
+  // Países: color por PBI, tooltip con todos los indicadores y clic para
+  // seleccionar el país en el recuadro de detalle.
+  svg.selectAll("path.country")
     .data(countries)
     .join("path")
     .attr("class", "country")
     .attr("d", path)
-    .attr("fill", (d) => ink(gdp2024[byCode.get(Number(d.id))]))
+    .attr("fill", (d) => {
+      const code = alpha3ByNumber.get(Number(d.id));
+      const record = code ? dataByCode.get(code) : null;
+      return mapColor(record ? record.pbi : null);
+    })
     .attr("stroke", "#1c1c1c")
     .attr("stroke-width", 0.4)
-    .on("pointermove", (event, d) => showTip(event, byCode.get(Number(d.id))))
-    .on("pointerleave", hideTip);
-}
-
-async function drawMaps() {
-  const [world, iso] = await Promise.all([
-    d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json"),
-    d3.json("https://cdn.jsdelivr.net/gh/lukes/ISO-3166-Countries-with-Regional-Codes@master/all/all.json")
-  ]);
-  const countries = topojson.feature(world, world.objects.countries).features;
-  const byCode = new Map(iso.map((row) => [Number(row["country-code"]), row["alpha-3"]]));
-
-  const globeHost = document.getElementById("chart-globe");
-  const globeWidth = globeHost.clientWidth || 640;
-  const globeHeight = Math.round(globeWidth * 0.72);
-  const globeSvg = d3.select(globeHost).append("svg")
-    .attr("viewBox", [0, 0, globeWidth, globeHeight]);
-  const projection = d3.geoOrthographic()
-    .scale(globeWidth * 0.36)
-    .translate([globeWidth / 2, globeHeight / 2])
-    .rotate([60, -20])
-    .clipAngle(90);
-  const globePath = d3.geoPath(projection);
-  const ocean = globeSvg.append("path")
-    .datum({ type: "Sphere" })
-    .attr("fill", "#f7f3ea")
-    .attr("stroke", "#1c1c1c")
-    .attr("d", globePath);
-  const grid = globeSvg.append("path")
-    .datum(d3.geoGraticule10())
-    .attr("fill", "none")
-    .attr("stroke", "#1c1c1c")
-    .attr("stroke-opacity", 0.25)
-    .attr("d", globePath);
-  const land = drawCountries(globeSvg, globePath, countries, byCode);
-
-  globeSvg.call(d3.drag()
-    .on("start", () => globeSvg.style("cursor", "grabbing"))
-    .on("drag", (event) => {
-      const rotation = projection.rotate();
-      projection.rotate([
-        rotation[0] + event.dx * 0.4,
-        Math.max(-90, Math.min(90, rotation[1] - event.dy * 0.4))
-      ]);
-      ocean.attr("d", globePath);
-      grid.attr("d", globePath);
-      land.attr("d", globePath);
+    .classed("has-data", (d) => {
+      const code = alpha3ByNumber.get(Number(d.id));
+      return code != null && dataByCode.has(code);
     })
-    .on("end", () => globeSvg.style("cursor", "grab")));
-
-  const mapHost = document.getElementById("chart-map");
-  const mapWidth = mapHost.clientWidth || 640;
-  const mapHeight = Math.round(mapWidth * 0.52);
-  const mapSvg = d3.select(mapHost).append("svg")
-    .attr("viewBox", [0, 0, mapWidth, mapHeight]);
-  const flat = d3.geoEqualEarth().fitExtent([[8, 8], [mapWidth - 8, mapHeight - 8]], { type: "Sphere" });
-  const flatPath = d3.geoPath(flat);
-  mapSvg.append("path")
-    .datum({ type: "Sphere" })
-    .attr("fill", "#f7f3ea")
-    .attr("stroke", "#1c1c1c")
-    .attr("d", flatPath);
-  drawCountries(mapSvg, flatPath, countries, byCode);
+    .on("pointermove", (event, d) => {
+      const code = alpha3ByNumber.get(Number(d.id));
+      showMapTooltip(event, code ? dataByCode.get(code) : null);
+    })
+    .on("pointerleave", hideTooltip)
+    .on("click", (event, d) => {
+      const code = alpha3ByNumber.get(Number(d.id));
+      if (code && dataByCode.has(code) && panel) {
+        panel.selectPrimary(code);
+      }
+    });
 }
 
-drawMaps();
+// ---------------------------------------------------------------------------
+// Inicio: se dibujan los dos gráficos cuando el DOM ya existe.
+// ---------------------------------------------------------------------------
+
+drawPovertyChart();
+drawMap();

@@ -1,0 +1,898 @@
+[
+  {
+    "codigo": "MWI",
+    "nombre": "Malawi",
+    "region": "Sub-Saharan Africa",
+    "anio": 2019,
+    "pbi": 580.89,
+    "pobreza": 80.96
+  },
+  {
+    "codigo": "UGA",
+    "nombre": "Uganda",
+    "region": "Sub-Saharan Africa",
+    "anio": 2019,
+    "pbi": 822.17,
+    "pobreza": 64.82
+  },
+  {
+    "codigo": "KIR",
+    "nombre": "Kiribati",
+    "region": "East Asia & Pacific",
+    "anio": 2019,
+    "pbi": 1750.24,
+    "pobreza": 9.71
+  },
+  {
+    "codigo": "MRT",
+    "nombre": "Mauritania",
+    "region": "Sub-Saharan Africa",
+    "anio": 2019,
+    "pbi": 1767.07,
+    "pobreza": 42.74
+  },
+  {
+    "codigo": "ZWE",
+    "nombre": "Zimbabwe",
+    "region": "Sub-Saharan Africa",
+    "anio": 2019,
+    "pbi": 2184.52,
+    "pobreza": 50.75
+  },
+  {
+    "codigo": "VUT",
+    "nombre": "Vanuatu",
+    "region": "East Asia & Pacific",
+    "anio": 2019,
+    "pbi": 3635.62,
+    "pobreza": 27.31
+  },
+  {
+    "codigo": "LKA",
+    "nombre": "Sri Lanka",
+    "region": "South Asia",
+    "anio": 2019,
+    "pbi": 4081.95,
+    "pobreza": 2.82
+  },
+  {
+    "codigo": "MHL",
+    "nombre": "Marshall Islands",
+    "region": "East Asia & Pacific",
+    "anio": 2019,
+    "pbi": 5292.34,
+    "pobreza": 2.25
+  },
+  {
+    "codigo": "FJI",
+    "nombre": "Fiji",
+    "region": "East Asia & Pacific",
+    "anio": 2019,
+    "pbi": 5842.07,
+    "pobreza": 4.92
+  },
+  {
+    "codigo": "MKD",
+    "nombre": "North Macedonia",
+    "region": "Europe & Central Asia",
+    "anio": 2019,
+    "pbi": 6718.86,
+    "pobreza": 4.33
+  },
+  {
+    "codigo": "BLR",
+    "nombre": "Belarus",
+    "region": "Europe & Central Asia",
+    "anio": 2019,
+    "pbi": 6837.77,
+    "pobreza": 3.16
+  },
+  {
+    "codigo": "SRB",
+    "nombre": "Serbia",
+    "region": "Europe & Central Asia",
+    "anio": 2019,
+    "pbi": 7755.63,
+    "pobreza": 0.37
+  },
+  {
+    "codigo": "MDV",
+    "nombre": "Maldives",
+    "region": "South Asia",
+    "anio": 2019,
+    "pbi": 11740.27,
+    "pobreza": 0.0
+  },
+  {
+    "codigo": "POL",
+    "nombre": "Poland",
+    "region": "Europe & Central Asia",
+    "anio": 2019,
+    "pbi": 15874.52,
+    "pobreza": 0.01
+  },
+  {
+    "codigo": "ISL",
+    "nombre": "Iceland",
+    "region": "Europe & Central Asia",
+    "anio": 2019,
+    "pbi": 69296.31,
+    "pobreza": 0.11
+  },
+  {
+    "codigo": "BDI",
+    "nombre": "Burundi",
+    "region": "Sub-Saharan Africa",
+    "anio": 2020,
+    "pbi": 252.7,
+    "pobreza": 84.21
+  },
+  {
+    "codigo": "COD",
+    "nombre": "Congo, Dem. Rep.",
+    "region": "Sub-Saharan Africa",
+    "anio": 2020,
+    "pbi": 486.43,
+    "pobreza": 87.96
+  },
+  {
+    "codigo": "GMB",
+    "nombre": "Gambia, The",
+    "region": "Sub-Saharan Africa",
+    "anio": 2020,
+    "pbi": 720.34,
+    "pobreza": 38.97
+  },
+  {
+    "codigo": "UKR",
+    "nombre": "Ukraine",
+    "region": "Europe & Central Asia",
+    "anio": 2020,
+    "pbi": 3709.77,
+    "pobreza": 1.68
+  },
+  {
+    "codigo": "RUS",
+    "nombre": "Russian Federation",
+    "region": "Europe & Central Asia",
+    "anio": 2020,
+    "pbi": 10108.33,
+    "pobreza": 5.01
+  },
+  {
+    "codigo": "JPN",
+    "nombre": "Japan",
+    "region": "East Asia & Pacific",
+    "anio": 2020,
+    "pbi": 41098.97,
+    "pobreza": 0.85
+  },
+  {
+    "codigo": "DEU",
+    "nombre": "Germany",
+    "region": "Europe & Central Asia",
+    "anio": 2020,
+    "pbi": 47394.87,
+    "pobreza": 0.41
+  },
+  {
+    "codigo": "AUS",
+    "nombre": "Australia",
+    "region": "East Asia & Pacific",
+    "anio": 2020,
+    "pbi": 51983.45,
+    "pobreza": 3.44
+  },
+  {
+    "codigo": "IRL",
+    "nombre": "Ireland",
+    "region": "Europe & Central Asia",
+    "anio": 2020,
+    "pbi": 86514.07,
+    "pobreza": 0.46
+  },
+  {
+    "codigo": "MDG",
+    "nombre": "Madagascar",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 483.47,
+    "pobreza": 79.31
+  },
+  {
+    "codigo": "NER",
+    "nombre": "Niger",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 609.59,
+    "pobreza": 79.35
+  },
+  {
+    "codigo": "ETH",
+    "nombre": "Ethiopia",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 893.01,
+    "pobreza": 67.14
+  },
+  {
+    "codigo": "BFA",
+    "nombre": "Burkina Faso",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 895.54,
+    "pobreza": 60.01
+  },
+  {
+    "codigo": "GNB",
+    "nombre": "Guinea-Bissau",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 926.55,
+    "pobreza": 48.32
+  },
+  {
+    "codigo": "MLI",
+    "nombre": "Mali",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 1027.27,
+    "pobreza": 56.08
+  },
+  {
+    "codigo": "TGO",
+    "nombre": "Togo",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 1076.3,
+    "pobreza": 44.34
+  },
+  {
+    "codigo": "BEN",
+    "nombre": "Benin",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 1318.65,
+    "pobreza": 51.08
+  },
+  {
+    "codigo": "SEN",
+    "nombre": "Senegal",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 1598.11,
+    "pobreza": 33.31
+  },
+  {
+    "codigo": "CMR",
+    "nombre": "Cameroon",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 1672.33,
+    "pobreza": 42.72
+  },
+  {
+    "codigo": "CIV",
+    "nombre": "Cote d'Ivoire",
+    "region": "Sub-Saharan Africa",
+    "anio": 2021,
+    "pbi": 2455.98,
+    "pobreza": 34.92
+  },
+  {
+    "codigo": "EGY",
+    "nombre": "Egypt, Arab Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "anio": 2021,
+    "pbi": 3827.35,
+    "pobreza": 2.02
+  },
+  {
+    "codigo": "TUN",
+    "nombre": "Tunisia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "anio": 2021,
+    "pbi": 3906.94,
+    "pobreza": 0.79
+  },
+  {
+    "codigo": "TON",
+    "nombre": "Tonga",
+    "region": "East Asia & Pacific",
+    "anio": 2021,
+    "pbi": 4922.8,
+    "pobreza": 0.41
+  },
+  {
+    "codigo": "JAM",
+    "nombre": "Jamaica",
+    "region": "Latin America & Caribbean",
+    "anio": 2021,
+    "pbi": 5625.68,
+    "pobreza": 1.59
+  },
+  {
+    "codigo": "MYS",
+    "nombre": "Malaysia",
+    "region": "East Asia & Pacific",
+    "anio": 2021,
+    "pbi": 10903.1,
+    "pobreza": 0.31
+  },
+  {
+    "codigo": "ROU",
+    "nombre": "Romania",
+    "region": "Europe & Central Asia",
+    "anio": 2021,
+    "pbi": 14908.04,
+    "pobreza": 0.01
+  },
+  {
+    "codigo": "PAN",
+    "nombre": "Panama",
+    "region": "Latin America & Caribbean",
+    "anio": 2021,
+    "pbi": 15509.81,
+    "pobreza": 4.27
+  },
+  {
+    "codigo": "KOR",
+    "nombre": "Korea, Rep.",
+    "region": "East Asia & Pacific",
+    "anio": 2021,
+    "pbi": 37518.46,
+    "pobreza": 0.07
+  },
+  {
+    "codigo": "ISR",
+    "nombre": "Israel",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "anio": 2021,
+    "pbi": 52258.47,
+    "pobreza": 0.26
+  },
+  {
+    "codigo": "NLD",
+    "nombre": "Netherlands",
+    "region": "Europe & Central Asia",
+    "anio": 2021,
+    "pbi": 60141.99,
+    "pobreza": 1.64
+  },
+  {
+    "codigo": "MOZ",
+    "nombre": "Mozambique",
+    "region": "Sub-Saharan Africa",
+    "anio": 2022,
+    "pbi": 578.27,
+    "pobreza": 84.97
+  },
+  {
+    "codigo": "TCD",
+    "nombre": "Chad",
+    "region": "Sub-Saharan Africa",
+    "anio": 2022,
+    "pbi": 966.04,
+    "pobreza": 81.95
+  },
+  {
+    "codigo": "NPL",
+    "nombre": "Nepal",
+    "region": "South Asia",
+    "anio": 2022,
+    "pbi": 1385.91,
+    "pobreza": 4.38
+  },
+  {
+    "codigo": "ZMB",
+    "nombre": "Zambia",
+    "region": "Sub-Saharan Africa",
+    "anio": 2022,
+    "pbi": 1447.12,
+    "pobreza": 72.73
+  },
+  {
+    "codigo": "KGZ",
+    "nombre": "Kyrgyz Republic",
+    "region": "Europe & Central Asia",
+    "anio": 2022,
+    "pbi": 1739.72,
+    "pobreza": 4.55
+  },
+  {
+    "codigo": "KEN",
+    "nombre": "Kenya",
+    "region": "Sub-Saharan Africa",
+    "anio": 2022,
+    "pbi": 2109.56,
+    "pobreza": 48.71
+  },
+  {
+    "codigo": "IND",
+    "nombre": "India",
+    "region": "South Asia",
+    "anio": 2022,
+    "pbi": 2279.98,
+    "pobreza": 17.74
+  },
+  {
+    "codigo": "BGD",
+    "nombre": "Bangladesh",
+    "region": "South Asia",
+    "anio": 2022,
+    "pbi": 2716.49,
+    "pobreza": 7.4
+  },
+  {
+    "codigo": "NGA",
+    "nombre": "Nigeria",
+    "region": "Sub-Saharan Africa",
+    "anio": 2022,
+    "pbi": 2899.16,
+    "pobreza": 47.03
+  },
+  {
+    "codigo": "LBN",
+    "nombre": "Lebanon",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "anio": 2022,
+    "pbi": 3654.36,
+    "pobreza": 6.54
+  },
+  {
+    "codigo": "BTN",
+    "nombre": "Bhutan",
+    "region": "South Asia",
+    "anio": 2022,
+    "pbi": 3711.33,
+    "pobreza": 1.28
+  },
+  {
+    "codigo": "VNM",
+    "nombre": "Viet Nam",
+    "region": "East Asia & Pacific",
+    "anio": 2022,
+    "pbi": 4147.7,
+    "pobreza": 1.9
+  },
+  {
+    "codigo": "MNG",
+    "nombre": "Mongolia",
+    "region": "East Asia & Pacific",
+    "anio": 2022,
+    "pbi": 4993.51,
+    "pobreza": 1.34
+  },
+  {
+    "codigo": "XKX",
+    "nombre": "Kosovo",
+    "region": "Europe & Central Asia",
+    "anio": 2022,
+    "pbi": 5298.15,
+    "pobreza": 9.98
+  },
+  {
+    "codigo": "SUR",
+    "nombre": "Suriname",
+    "region": "Latin America & Caribbean",
+    "anio": 2022,
+    "pbi": 6084.44,
+    "pobreza": 3.02
+  },
+  {
+    "codigo": "GNQ",
+    "nombre": "Equatorial Guinea",
+    "region": "Sub-Saharan Africa",
+    "anio": 2022,
+    "pbi": 7589.3,
+    "pobreza": 19.96
+  },
+  {
+    "codigo": "TUR",
+    "nombre": "Turkiye",
+    "region": "Europe & Central Asia",
+    "anio": 2022,
+    "pbi": 10897.84,
+    "pobreza": 0.56
+  },
+  {
+    "codigo": "MEX",
+    "nombre": "Mexico",
+    "region": "Latin America & Caribbean",
+    "anio": 2022,
+    "pbi": 11405.79,
+    "pobreza": 2.83
+  },
+  {
+    "codigo": "CHL",
+    "nombre": "Chile",
+    "region": "Latin America & Caribbean",
+    "anio": 2022,
+    "pbi": 15399.1,
+    "pobreza": 0.59
+  },
+  {
+    "codigo": "MLT",
+    "nombre": "Malta",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "anio": 2022,
+    "pbi": 35658.83,
+    "pobreza": 0.17
+  },
+  {
+    "codigo": "CHE",
+    "nombre": "Switzerland",
+    "region": "Europe & Central Asia",
+    "anio": 2022,
+    "pbi": 97809.1,
+    "pobreza": 0.29
+  },
+  {
+    "codigo": "RWA",
+    "nombre": "Rwanda",
+    "region": "Sub-Saharan Africa",
+    "anio": 2023,
+    "pbi": 1061.06,
+    "pobreza": 41.4
+  },
+  {
+    "codigo": "PSE",
+    "nombre": "West Bank and Gaza",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "anio": 2023,
+    "pbi": 3607.42,
+    "pobreza": 2.04
+  },
+  {
+    "codigo": "PHL",
+    "nombre": "Philippines",
+    "region": "East Asia & Pacific",
+    "anio": 2023,
+    "pbi": 3804.08,
+    "pobreza": 6.19
+  },
+  {
+    "codigo": "BOL",
+    "nombre": "Bolivia",
+    "region": "Latin America & Caribbean",
+    "anio": 2023,
+    "pbi": 4274.71,
+    "pobreza": 5.36
+  },
+  {
+    "codigo": "IRN",
+    "nombre": "Iran, Islamic Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "anio": 2023,
+    "pbi": 5049.3,
+    "pobreza": 2.55
+  },
+  {
+    "codigo": "SLV",
+    "nombre": "El Salvador",
+    "region": "Latin America & Caribbean",
+    "anio": 2023,
+    "pbi": 5319.72,
+    "pobreza": 6.25
+  },
+  {
+    "codigo": "GTM",
+    "nombre": "Guatemala",
+    "region": "Latin America & Caribbean",
+    "anio": 2023,
+    "pbi": 5754.43,
+    "pobreza": 13.67
+  },
+  {
+    "codigo": "IRQ",
+    "nombre": "Iraq",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "anio": 2023,
+    "pbi": 5965.32,
+    "pobreza": 17.68
+  },
+  {
+    "codigo": "MDA",
+    "nombre": "Moldova",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 6799.59,
+    "pobreza": 0.15
+  },
+  {
+    "codigo": "COL",
+    "nombre": "Colombia",
+    "region": "Latin America & Caribbean",
+    "anio": 2023,
+    "pbi": 7012.49,
+    "pobreza": 8.07
+  },
+  {
+    "codigo": "THA",
+    "nombre": "Thailand",
+    "region": "East Asia & Pacific",
+    "anio": 2023,
+    "pbi": 7210.54,
+    "pobreza": 0.12
+  },
+  {
+    "codigo": "ARM",
+    "nombre": "Armenia",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 8159.09,
+    "pobreza": 1.93
+  },
+  {
+    "codigo": "BRA",
+    "nombre": "Brazil",
+    "region": "Latin America & Caribbean",
+    "anio": 2023,
+    "pbi": 10377.59,
+    "pobreza": 4.29
+  },
+  {
+    "codigo": "BGR",
+    "nombre": "Bulgaria",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 15854.02,
+    "pobreza": 1.25
+  },
+  {
+    "codigo": "HRV",
+    "nombre": "Croatia",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 22183.5,
+    "pobreza": 0.4
+  },
+  {
+    "codigo": "LVA",
+    "nombre": "Latvia",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 22710.26,
+    "pobreza": 0.71
+  },
+  {
+    "codigo": "GRC",
+    "nombre": "Greece",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 23343.71,
+    "pobreza": 1.93
+  },
+  {
+    "codigo": "SVK",
+    "nombre": "Slovak Republic",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 24614.87,
+    "pobreza": 0.45
+  },
+  {
+    "codigo": "PRT",
+    "nombre": "Portugal",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 27634.62,
+    "pobreza": 1.94
+  },
+  {
+    "codigo": "LTU",
+    "nombre": "Lithuania",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 27983.37,
+    "pobreza": 1.26
+  },
+  {
+    "codigo": "EST",
+    "nombre": "Estonia",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 30264.01,
+    "pobreza": 0.35
+  },
+  {
+    "codigo": "CZE",
+    "nombre": "Czechia",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 31761.59,
+    "pobreza": 0.01
+  },
+  {
+    "codigo": "SVN",
+    "nombre": "Slovenia",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 32660.48,
+    "pobreza": 0.0
+  },
+  {
+    "codigo": "ESP",
+    "nombre": "Spain",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 33493.22,
+    "pobreza": 3.24
+  },
+  {
+    "codigo": "CYP",
+    "nombre": "Cyprus",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 36623.71,
+    "pobreza": 0.98
+  },
+  {
+    "codigo": "ITA",
+    "nombre": "Italy",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 39279.7,
+    "pobreza": 2.28
+  },
+  {
+    "codigo": "FRA",
+    "nombre": "France",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 44700.14,
+    "pobreza": 1.26
+  },
+  {
+    "codigo": "FIN",
+    "nombre": "Finland",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 52864.69,
+    "pobreza": 1.72
+  },
+  {
+    "codigo": "SWE",
+    "nombre": "Sweden",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 54950.28,
+    "pobreza": 1.63
+  },
+  {
+    "codigo": "BEL",
+    "nombre": "Belgium",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 55244.68,
+    "pobreza": 0.64
+  },
+  {
+    "codigo": "AUT",
+    "nombre": "Austria",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 56579.5,
+    "pobreza": 0.53
+  },
+  {
+    "codigo": "DNK",
+    "nombre": "Denmark",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 68043.55,
+    "pobreza": 0.83
+  },
+  {
+    "codigo": "USA",
+    "nombre": "United States",
+    "region": "North America",
+    "anio": 2023,
+    "pbi": 82586.78,
+    "pobreza": 1.28
+  },
+  {
+    "codigo": "NOR",
+    "nombre": "Norway",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 90984.41,
+    "pobreza": 0.33
+  },
+  {
+    "codigo": "LUX",
+    "nombre": "Luxembourg",
+    "region": "Europe & Central Asia",
+    "anio": 2023,
+    "pbi": 133230.62,
+    "pobreza": 3.33
+  },
+  {
+    "codigo": "UZB",
+    "nombre": "Uzbekistan",
+    "region": "Europe & Central Asia",
+    "anio": 2024,
+    "pbi": 3337.45,
+    "pobreza": 2.72
+  },
+  {
+    "codigo": "HND",
+    "nombre": "Honduras",
+    "region": "Latin America & Caribbean",
+    "anio": 2024,
+    "pbi": 3415.96,
+    "pobreza": 18.4
+  },
+  {
+    "codigo": "IDN",
+    "nombre": "Indonesia",
+    "region": "East Asia & Pacific",
+    "anio": 2024,
+    "pbi": 4925.44,
+    "pobreza": 5.68
+  },
+  {
+    "codigo": "PRY",
+    "nombre": "Paraguay",
+    "region": "Latin America & Caribbean",
+    "anio": 2024,
+    "pbi": 6456.61,
+    "pobreza": 2.34
+  },
+  {
+    "codigo": "ECU",
+    "nombre": "Ecuador",
+    "region": "Latin America & Caribbean",
+    "anio": 2024,
+    "pbi": 6826.53,
+    "pobreza": 8.2
+  },
+  {
+    "codigo": "PER",
+    "nombre": "Peru",
+    "region": "Latin America & Caribbean",
+    "anio": 2024,
+    "pbi": 8526.3,
+    "pobreza": 6.06
+  },
+  {
+    "codigo": "GEO",
+    "nombre": "Georgia",
+    "region": "Europe & Central Asia",
+    "anio": 2024,
+    "pbi": 8967.68,
+    "pobreza": 4.24
+  },
+  {
+    "codigo": "DOM",
+    "nombre": "Dominican Republic",
+    "region": "Latin America & Caribbean",
+    "anio": 2024,
+    "pbi": 10875.66,
+    "pobreza": 1.62
+  },
+  {
+    "codigo": "ARG",
+    "nombre": "Argentina",
+    "region": "Latin America & Caribbean",
+    "anio": 2024,
+    "pbi": 13969.78,
+    "pobreza": 0.97
+  },
+  {
+    "codigo": "CRI",
+    "nombre": "Costa Rica",
+    "region": "Latin America & Caribbean",
+    "anio": 2024,
+    "pbi": 18853.28,
+    "pobreza": 1.32
+  },
+  {
+    "codigo": "URY",
+    "nombre": "Uruguay",
+    "region": "Latin America & Caribbean",
+    "anio": 2024,
+    "pbi": 24308.5,
+    "pobreza": 0.18
+  }
+]
