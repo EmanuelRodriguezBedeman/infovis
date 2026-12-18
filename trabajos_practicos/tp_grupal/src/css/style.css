@@ -146,6 +146,12 @@ h1.paper {
   display: block;
 }
 
+#chart-lines .vega-embed { width: 100%; }
+#chart-lines summary, #chart-lines select {
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  font-size: 15px;
+}
+
 #chart-globe svg { cursor: grab; }
 #chart-map svg { cursor: default; }
 

@@ -24,16 +24,16 @@
       <p>El producto bruto interno es el ingreso que se genera al producir bienes y servicios dentro de un territorio durante <em>un año</em>. Dividido por la población, ese total pasa a ser una cifra <em>por habitante</em>.</p>
       <p>Esta nota usa dólares corrientes. Una suba puede venir de producir más, de precios más altos o de un dólar más barato. No alcanza, sola, para decir si la gente vive mejor.</p>
       <p>En <em>2024</em> hay dato para <em>199</em> países. La mediana es <em>7.951</em> dólares. Argentina queda en el puesto <em>80</em>, con <em>13.970</em> dólares, en la franja de 10.000 a 30.000.</p>
-      <p>La altura de cada barra es la cantidad de países, no el monto. Mundo y América Latina no entran en este conteo: son agregados.</p>
+      <p>El gráfico compara tres series: un país, una región y el mundo. Arranca con Argentina, América Latina y el Caribe, y el mundo. Los dos primeros se cambian en los selectores.</p>
       <div class="frame">
-        <div class="plot"><svg id="chart-bands" viewBox="0 0 640 300" role="img" aria-label="Países por franja de PBI por habitante en 2024"></svg></div>
+        <div class="plot" id="chart-lines"></div>
       </div>
-      <p class="readout" id="read-bands">Pase el cursor por una barra.</p>
-      <figcaption><strong>Gráfico 1.</strong> Países según el PBI por habitante. Dólares corrientes, 2024.</figcaption>
+      <p class="readout">Pase el cursor sobre el gráfico. Los números son dólares por habitante.</p>
+      <figcaption><strong>Gráfico 1.</strong> Prueba. Altair, tres series, dólares corrientes, 1960 a 2025.</figcaption>
       <p class="conclusion">“En 2024 Argentina no está en la cima: puesto 80, con 13.970 dólares por habitante.”</p>
 
       <h3 class="kicker next">Dónde está cada país</h3>
-      <p>Prueba de los dos mapas. El color es el PBI por habitante en <em>2024</em>, en las mismas cuatro franjas del gráfico 1. Arrastrá el globo para girarlo. En los dos, al pasar el cursor se leen el país y el monto.</p>
+      <p>Prueba de los dos mapas. El color es el PBI por habitante en <em>2024</em>, en cuatro franjas: menos de 2.000, hasta 10.000, hasta 30.000 y más de 30.000. Arrastrá el globo para girarlo. En los dos, al pasar el cursor se leen el país y el monto.</p>
       <div class="frame">
         <div class="plot" id="chart-globe" role="img" aria-label="Globo del PBI por habitante en 2024"></div>
       </div>
@@ -51,6 +51,9 @@
       </div>
     </article>
   </div>
+  <script src="https://cdn.jsdelivr.net/npm/vega@6/build/vega.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@6/build/vega-lite.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@7/build/vega-embed.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
   <script src="src/scripts/main.js"></script>
