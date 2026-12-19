@@ -1018,31 +1018,6 @@
     }
   },
   {
-    "codigo": "CIV",
-    "nombre": "Cote d'Ivoire",
-    "region": "Sub-Saharan Africa",
-    "pbi": {
-      "valor": 2727.89,
-      "anio": 2024
-    },
-    "pobreza": {
-      "valor": 34.92,
-      "anio": 2021
-    },
-    "gini": {
-      "valor": 35.3,
-      "anio": 2021
-    },
-    "fem_labor": {
-      "valor": 59.47,
-      "anio": 2024
-    },
-    "fecundidad": {
-      "valor": 4.23,
-      "anio": 2024
-    }
-  },
-  {
     "codigo": "HRV",
     "nombre": "Croatia",
     "region": "Europe & Central Asia",
@@ -1088,7 +1063,7 @@
   },
   {
     "codigo": "CUW",
-    "nombre": "Curacao",
+    "nombre": "Curaçao",
     "region": "Latin America & Caribbean",
     "pbi": {
       "valor": 22832.9,
@@ -1149,6 +1124,31 @@
     },
     "fecundidad": {
       "valor": 1.36,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "CIV",
+    "nombre": "Côte d’Ivoire",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 2727.89,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 34.92,
+      "anio": 2021
+    },
+    "gini": {
+      "valor": 35.3,
+      "anio": 2021
+    },
+    "fem_labor": {
+      "valor": 59.47,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 4.23,
       "anio": 2024
     }
   },
@@ -3507,7 +3507,7 @@
   },
   {
     "codigo": "PRI",
-    "nombre": "Puerto Rico (US)",
+    "nombre": "Puerto Rico",
     "region": "Latin America & Caribbean",
     "pbi": {
       "valor": 39353.22,
@@ -3657,28 +3657,6 @@
     "fecundidad": {
       "valor": 1.15,
       "anio": 2023
-    }
-  },
-  {
-    "codigo": "STP",
-    "nombre": "Sao Tome and Principe",
-    "region": "Sub-Saharan Africa",
-    "pbi": {
-      "valor": 3502.62,
-      "anio": 2024
-    },
-    "pobreza": null,
-    "gini": {
-      "valor": 40.7,
-      "anio": 2017
-    },
-    "fem_labor": {
-      "valor": 22.77,
-      "anio": 2024
-    },
-    "fecundidad": {
-      "valor": 3.6,
-      "anio": 2024
     }
   },
   {
@@ -3900,7 +3878,7 @@
   },
   {
     "codigo": "SOM",
-    "nombre": "Somalia, Fed. Rep.",
+    "nombre": "Somalia, Federal Republic of",
     "region": "Sub-Saharan Africa",
     "pbi": {
       "valor": 629.54,
@@ -4204,6 +4182,28 @@
     }
   },
   {
+    "codigo": "STP",
+    "nombre": "São Tomé and Príncipe",
+    "region": "Sub-Saharan Africa",
+    "pbi": {
+      "valor": 3502.62,
+      "anio": 2024
+    },
+    "pobreza": null,
+    "gini": {
+      "valor": 40.7,
+      "anio": 2017
+    },
+    "fem_labor": {
+      "valor": 22.77,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 3.6,
+      "anio": 2024
+    }
+  },
+  {
     "codigo": "TJK",
     "nombre": "Tajikistan",
     "region": "Europe & Central Asia",
@@ -4392,31 +4392,6 @@
     }
   },
   {
-    "codigo": "TUR",
-    "nombre": "Turkiye",
-    "region": "Europe & Central Asia",
-    "pbi": {
-      "valor": 15892.72,
-      "anio": 2024
-    },
-    "pobreza": {
-      "valor": 0.56,
-      "anio": 2022
-    },
-    "gini": {
-      "valor": 43.7,
-      "anio": 2023
-    },
-    "fem_labor": {
-      "valor": 36.79,
-      "anio": 2024
-    },
-    "fecundidad": {
-      "valor": 1.48,
-      "anio": 2024
-    }
-  },
-  {
     "codigo": "TKM",
     "nombre": "Turkmenistan",
     "region": "Europe & Central Asia",
@@ -4470,6 +4445,31 @@
     "fem_labor": null,
     "fecundidad": {
       "valor": 3.17,
+      "anio": 2024
+    }
+  },
+  {
+    "codigo": "TUR",
+    "nombre": "Türkiye",
+    "region": "Europe & Central Asia",
+    "pbi": {
+      "valor": 15892.72,
+      "anio": 2024
+    },
+    "pobreza": {
+      "valor": 0.55,
+      "anio": 2022
+    },
+    "gini": {
+      "valor": 43.7,
+      "anio": 2023
+    },
+    "fem_labor": {
+      "valor": 36.79,
+      "anio": 2024
+    },
+    "fecundidad": {
+      "valor": 1.48,
       "anio": 2024
     }
   },
@@ -4601,7 +4601,7 @@
       "anio": 2024
     },
     "pobreza": {
-      "valor": 0.18,
+      "valor": 0.17,
       "anio": 2024
     },
     "gini": {
@@ -4691,7 +4691,7 @@
   },
   {
     "codigo": "VNM",
-    "nombre": "Viet Nam",
+    "nombre": "Vietnam",
     "region": "East Asia & Pacific",
     "pbi": {
       "valor": 4716.66,

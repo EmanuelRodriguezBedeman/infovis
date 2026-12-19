@@ -5,7 +5,10 @@
 //   - src/data/pobreza_pbi.json      -> gráfico 2 (dispersión)
 //   - src/data/mapa_indicadores.json -> gráfico 3 (mapa plano)
 //
-// El archivo se organiza en tres bloques:
+// Los nombres llegan en el campo "nombre" desde REF_AREA_LABEL, la columna de
+// los CSV de Data360, así que este archivo no cruza nombres con ninguna lista
+// externa. La región también viene resuelta en "region" (en los agregados
+// coincide con el propio nombre). El archivo se organiza en tres bloques:
 //   1. Utilidades compartidas (formato de números y tooltip).
 //   2. Gráfico 2: dispersión de pobreza vs. PBI con selector de año.
 //   3. Gráfico 3: mapa plano con selección y comparación de países.
@@ -91,6 +94,27 @@ function indicatorText(spec, entry) {
   return spec.format(entry.valor) + " (" + entry.anio + ")";
 }
 
+// Normaliza un registro de los JSON del EDA. El nombre ya viene desde
+// REF_AREA_LABEL; si faltara, se usa el código. La región solo puede faltar en
+// casos borde: se usa el nombre, igual que hace el EDA con los agregados.
+function normalizeRecord(record) {
+  const nombre = record.nombre || record.codigo;
+  return {
+    ...record,
+    nombre,
+    region: record.region || nombre,
+  };
+}
+
+// Texto en minúsculas y sin tildes, para comparar nombres de forma laxa.
+function normalizeName(text) {
+  return String(text || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+}
+
 // ---------------------------------------------------------------------------
 // 2. Gráfico 2: pobreza multidimensional vs. PBI por habitante
 // ---------------------------------------------------------------------------
@@ -102,7 +126,9 @@ async function drawPovertyChart() {
   // Cada fila es un país con su dato de pobreza multidimensional y el PBI
   // del mismo año. La tabla tiene una observación por país (2019 a 2024).
   const rawData = await d3.json("src/data/pobreza_pbi.json");
-  const data = rawData.filter((d) => d.pbi != null && d.pobreza != null);
+  const data = rawData
+    .map(normalizeRecord)
+    .filter((d) => d.pbi != null && d.pobreza != null);
   if (!data.length) return;
 
   const years = [...new Set(data.map((d) => d.anio))].sort(d3.ascending);
@@ -486,17 +512,31 @@ async function drawMap() {
   const host = document.getElementById("chart-map");
   if (!host) return;
 
-  // Datos procesados en el EDA, geometría de países e ISO numérico -> alfa-3.
-  const [indicators, iso, world] = await Promise.all([
+  // Datos procesados en el EDA (nombres desde REF_AREA_LABEL), geometría de
+  // países e ISO numérico -> alfa-3.
+  const [rawIndicators, iso, world] = await Promise.all([
     d3.json("src/data/mapa_indicadores.json"),
     d3.json("https://cdn.jsdelivr.net/gh/lukes/ISO-3166-Countries-with-Regional-Codes@master/all/all.json"),
     d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json"),
   ]);
 
+  const indicators = rawIndicators.map(normalizeRecord);
   const dataByCode = new Map(indicators.map((record) => [record.codigo, record]));
+  // La lista ISO solo traduce el id numérico del TopoJSON a alfa-3, que es el
+  // código REF_AREA de la base; los nombres visibles salen de los JSON del EDA.
   const alpha3ByNumber = new Map(
     iso.map((row) => [Number(row["country-code"]), row["alpha-3"]]),
   );
+  // Respaldo para polígonos sin id numérico (por ejemplo Kosovo): se busca el
+  // nombre del polígono contra el nombre que viene desde REF_AREA_LABEL.
+  const codeByName = new Map(
+    indicators.map((record) => [normalizeName(record.nombre), record.codigo]),
+  );
+  function featureCode(feature) {
+    const byId = alpha3ByNumber.get(Number(feature.id));
+    if (byId) return byId;
+    return codeByName.get(normalizeName(feature.properties && feature.properties.name));
+  }
   const countries = topojson.feature(world, world.objects.countries).features;
 
   const width = host.clientWidth || 640;
@@ -512,14 +552,8 @@ async function drawMap() {
   // Resalta en el mapa el país seleccionado y el de comparación.
   function updateHighlights(selection) {
     svg.selectAll("path.country")
-      .classed("is-primary", (d) => {
-        const code = alpha3ByNumber.get(Number(d.id));
-        return code != null && code === selection.primary;
-      })
-      .classed("is-compare", (d) => {
-        const code = alpha3ByNumber.get(Number(d.id));
-        return code != null && code === selection.compare;
-      });
+      .classed("is-primary", (d) => featureCode(d) === selection.primary)
+      .classed("is-compare", (d) => featureCode(d) === selection.compare);
   }
 
   const panel = setupCountryPanel(dataByCode, indicators, updateHighlights);
@@ -539,23 +573,23 @@ async function drawMap() {
     .attr("class", "country")
     .attr("d", path)
     .attr("fill", (d) => {
-      const code = alpha3ByNumber.get(Number(d.id));
+      const code = featureCode(d);
       const record = code ? dataByCode.get(code) : null;
       return mapColor(record ? record.pbi : null);
     })
     .attr("stroke", "#1c1c1c")
     .attr("stroke-width", 0.4)
     .classed("has-data", (d) => {
-      const code = alpha3ByNumber.get(Number(d.id));
+      const code = featureCode(d);
       return code != null && dataByCode.has(code);
     })
     .on("pointermove", (event, d) => {
-      const code = alpha3ByNumber.get(Number(d.id));
+      const code = featureCode(d);
       showMapTooltip(event, code ? dataByCode.get(code) : null);
     })
     .on("pointerleave", hideTooltip)
     .on("click", (event, d) => {
-      const code = alpha3ByNumber.get(Number(d.id));
+      const code = featureCode(d);
       if (code && dataByCode.has(code) && panel) {
         panel.selectPrimary(code);
       }

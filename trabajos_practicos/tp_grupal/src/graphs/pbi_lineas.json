@@ -9,10 +9,10 @@
     }
   },
   "data": {
-    "name": "data-ee3f887033abeae7cd17925e58aa1107"
+    "name": "data-bb3dae86e7c83283c2452494582ded68"
   },
   "datasets": {
-    "data-ee3f887033abeae7cd17925e58aa1107": [
+    "data-bb3dae86e7c83283c2452494582ded68": [
       {
         "anio": 1960,
         "clase": "Mundo",
@@ -24606,534 +24606,6 @@
         "valor": 19970.1
       },
       {
-        "anio": 1960,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 148.68
-      },
-      {
-        "anio": 1961,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 162.26
-      },
-      {
-        "anio": 1962,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 163.08
-      },
-      {
-        "anio": 1963,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 185.08
-      },
-      {
-        "anio": 1964,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 215.51
-      },
-      {
-        "anio": 1965,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 207.04
-      },
-      {
-        "anio": 1966,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 221.79
-      },
-      {
-        "anio": 1967,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 225.62
-      },
-      {
-        "anio": 1968,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 256.77
-      },
-      {
-        "anio": 1969,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 262.19
-      },
-      {
-        "anio": 1970,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 268.96
-      },
-      {
-        "anio": 1971,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 280.33
-      },
-      {
-        "anio": 1972,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 312.94
-      },
-      {
-        "anio": 1973,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 405.57
-      },
-      {
-        "anio": 1974,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 474.22
-      },
-      {
-        "anio": 1975,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 574.63
-      },
-      {
-        "anio": 1976,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 660.54
-      },
-      {
-        "anio": 1977,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 855.66
-      },
-      {
-        "anio": 1978,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1039.11
-      },
-      {
-        "anio": 1979,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1157.0
-      },
-      {
-        "anio": 1980,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1237.8
-      },
-      {
-        "anio": 1981,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 985.51
-      },
-      {
-        "anio": 1982,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 849.48
-      },
-      {
-        "anio": 1983,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 737.45
-      },
-      {
-        "anio": 1984,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 708.94
-      },
-      {
-        "anio": 1985,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 694.95
-      },
-      {
-        "anio": 1986,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 877.15
-      },
-      {
-        "anio": 1987,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 929.61
-      },
-      {
-        "anio": 1988,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 909.53
-      },
-      {
-        "anio": 1989,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 832.56
-      },
-      {
-        "anio": 1990,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 885.65
-      },
-      {
-        "anio": 1991,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 827.24
-      },
-      {
-        "anio": 1992,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 844.9
-      },
-      {
-        "anio": 1993,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 804.15
-      },
-      {
-        "anio": 1994,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 581.89
-      },
-      {
-        "anio": 1995,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 740.47
-      },
-      {
-        "anio": 1996,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1170.24
-      },
-      {
-        "anio": 1997,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1124.66
-      },
-      {
-        "anio": 1998,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1177.37
-      },
-      {
-        "anio": 1999,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1096.14
-      },
-      {
-        "anio": 2000,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 936.64
-      },
-      {
-        "anio": 2001,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 924.73
-      },
-      {
-        "anio": 2002,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 967.82
-      },
-      {
-        "anio": 2003,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1111.17
-      },
-      {
-        "anio": 2004,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1199.83
-      },
-      {
-        "anio": 2005,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1197.75
-      },
-      {
-        "anio": 2006,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1230.43
-      },
-      {
-        "anio": 2007,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1367.54
-      },
-      {
-        "anio": 2008,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1583.97
-      },
-      {
-        "anio": 2009,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1540.45
-      },
-      {
-        "anio": 2010,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1553.55
-      },
-      {
-        "anio": 2011,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1596.63
-      },
-      {
-        "anio": 2012,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1546.95
-      },
-      {
-        "anio": 2013,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1786.16
-      },
-      {
-        "anio": 2014,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1991.37
-      },
-      {
-        "anio": 2015,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1814.72
-      },
-      {
-        "anio": 2016,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1862.6
-      },
-      {
-        "anio": 2017,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 1964.3
-      },
-      {
-        "anio": 2018,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 2130.87
-      },
-      {
-        "anio": 2019,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 2141.77
-      },
-      {
-        "anio": 2020,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 2179.73
-      },
-      {
-        "anio": 2021,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 2455.98
-      },
-      {
-        "anio": 2022,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 2333.37
-      },
-      {
-        "anio": 2023,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 2591.97
-      },
-      {
-        "anio": 2024,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 2727.89
-      },
-      {
-        "anio": 2025,
-        "clase": "Pais",
-        "codigo": "CIV",
-        "nombre": "Cote d'Ivoire",
-        "orden": 2,
-        "valor": 3050.1
-      },
-      {
         "anio": 1990,
         "clase": "Pais",
         "codigo": "HRV",
@@ -25833,7 +25305,7 @@
         "anio": 2000,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 15841.26
       },
@@ -25841,7 +25313,7 @@
         "anio": 2001,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 16609.85
       },
@@ -25849,7 +25321,7 @@
         "anio": 2002,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 16723.69
       },
@@ -25857,7 +25329,7 @@
         "anio": 2003,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 16695.74
       },
@@ -25865,7 +25337,7 @@
         "anio": 2004,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 16671.34
       },
@@ -25873,7 +25345,7 @@
         "anio": 2005,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 17032.34
       },
@@ -25881,7 +25353,7 @@
         "anio": 2006,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 17400.16
       },
@@ -25889,7 +25361,7 @@
         "anio": 2007,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 18005.72
       },
@@ -25897,7 +25369,7 @@
         "anio": 2008,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19423.34
       },
@@ -25905,7 +25377,7 @@
         "anio": 2009,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19540.25
       },
@@ -25913,7 +25385,7 @@
         "anio": 2010,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19847.23
       },
@@ -25921,7 +25393,7 @@
         "anio": 2011,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19426.33
       },
@@ -25929,7 +25401,7 @@
         "anio": 2012,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19809.82
       },
@@ -25937,7 +25409,7 @@
         "anio": 2013,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19721.29
       },
@@ -25945,7 +25417,7 @@
         "anio": 2014,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19623.03
       },
@@ -25953,7 +25425,7 @@
         "anio": 2015,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19361.81
       },
@@ -25961,7 +25433,7 @@
         "anio": 2016,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 18944.1
       },
@@ -25969,7 +25441,7 @@
         "anio": 2017,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 18938.24
       },
@@ -25977,7 +25449,7 @@
         "anio": 2018,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19119.12
       },
@@ -25985,7 +25457,7 @@
         "anio": 2019,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 19220.69
       },
@@ -25993,7 +25465,7 @@
         "anio": 2020,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 16299.81
       },
@@ -26001,7 +25473,7 @@
         "anio": 2021,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 17795.58
       },
@@ -26009,7 +25481,7 @@
         "anio": 2022,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 20057.14
       },
@@ -26017,7 +25489,7 @@
         "anio": 2023,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 21217.81
       },
@@ -26025,7 +25497,7 @@
         "anio": 2024,
         "clase": "Pais",
         "codigo": "CUW",
-        "nombre": "Curacao",
+        "nombre": "Curaçao",
         "orden": 2,
         "valor": 22832.9
       },
@@ -26724,6 +26196,534 @@
         "nombre": "Czechia",
         "orden": 2,
         "valor": 35917.27
+      },
+      {
+        "anio": 1960,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 148.68
+      },
+      {
+        "anio": 1961,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 162.26
+      },
+      {
+        "anio": 1962,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 163.08
+      },
+      {
+        "anio": 1963,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 185.08
+      },
+      {
+        "anio": 1964,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 215.51
+      },
+      {
+        "anio": 1965,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 207.04
+      },
+      {
+        "anio": 1966,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 221.79
+      },
+      {
+        "anio": 1967,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 225.62
+      },
+      {
+        "anio": 1968,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 256.77
+      },
+      {
+        "anio": 1969,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 262.19
+      },
+      {
+        "anio": 1970,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 268.96
+      },
+      {
+        "anio": 1971,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 280.33
+      },
+      {
+        "anio": 1972,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 312.94
+      },
+      {
+        "anio": 1973,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 405.57
+      },
+      {
+        "anio": 1974,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 474.22
+      },
+      {
+        "anio": 1975,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 574.63
+      },
+      {
+        "anio": 1976,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 660.54
+      },
+      {
+        "anio": 1977,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 855.66
+      },
+      {
+        "anio": 1978,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1039.11
+      },
+      {
+        "anio": 1979,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1157.0
+      },
+      {
+        "anio": 1980,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1237.8
+      },
+      {
+        "anio": 1981,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 985.51
+      },
+      {
+        "anio": 1982,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 849.48
+      },
+      {
+        "anio": 1983,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 737.45
+      },
+      {
+        "anio": 1984,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 708.94
+      },
+      {
+        "anio": 1985,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 694.95
+      },
+      {
+        "anio": 1986,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 877.15
+      },
+      {
+        "anio": 1987,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 929.61
+      },
+      {
+        "anio": 1988,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 909.53
+      },
+      {
+        "anio": 1989,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 832.56
+      },
+      {
+        "anio": 1990,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 885.65
+      },
+      {
+        "anio": 1991,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 827.24
+      },
+      {
+        "anio": 1992,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 844.9
+      },
+      {
+        "anio": 1993,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 804.15
+      },
+      {
+        "anio": 1994,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 581.89
+      },
+      {
+        "anio": 1995,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 740.47
+      },
+      {
+        "anio": 1996,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1170.24
+      },
+      {
+        "anio": 1997,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1124.66
+      },
+      {
+        "anio": 1998,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1177.37
+      },
+      {
+        "anio": 1999,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1096.14
+      },
+      {
+        "anio": 2000,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 936.64
+      },
+      {
+        "anio": 2001,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 924.73
+      },
+      {
+        "anio": 2002,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 967.82
+      },
+      {
+        "anio": 2003,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1111.17
+      },
+      {
+        "anio": 2004,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1199.83
+      },
+      {
+        "anio": 2005,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1197.75
+      },
+      {
+        "anio": 2006,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1230.43
+      },
+      {
+        "anio": 2007,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1367.54
+      },
+      {
+        "anio": 2008,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1583.97
+      },
+      {
+        "anio": 2009,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1540.45
+      },
+      {
+        "anio": 2010,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1553.55
+      },
+      {
+        "anio": 2011,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1596.63
+      },
+      {
+        "anio": 2012,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1546.95
+      },
+      {
+        "anio": 2013,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1786.16
+      },
+      {
+        "anio": 2014,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1991.37
+      },
+      {
+        "anio": 2015,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1814.72
+      },
+      {
+        "anio": 2016,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1862.6
+      },
+      {
+        "anio": 2017,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 1964.3
+      },
+      {
+        "anio": 2018,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 2130.87
+      },
+      {
+        "anio": 2019,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 2141.77
+      },
+      {
+        "anio": 2020,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 2179.73
+      },
+      {
+        "anio": 2021,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 2455.98
+      },
+      {
+        "anio": 2022,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 2333.37
+      },
+      {
+        "anio": 2023,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 2591.97
+      },
+      {
+        "anio": 2024,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 2727.89
+      },
+      {
+        "anio": 2025,
+        "clase": "Pais",
+        "codigo": "CIV",
+        "nombre": "Côte d’Ivoire",
+        "orden": 2,
+        "valor": 3050.1
       },
       {
         "anio": 1960,
@@ -73593,7 +73593,7 @@
         "anio": 1960,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 717.51
       },
@@ -73601,7 +73601,7 @@
         "anio": 1961,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 777.22
       },
@@ -73609,7 +73609,7 @@
         "anio": 1962,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 854.74
       },
@@ -73617,7 +73617,7 @@
         "anio": 1963,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 931.75
       },
@@ -73625,7 +73625,7 @@
         "anio": 1964,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 1006.43
       },
@@ -73633,7 +73633,7 @@
         "anio": 1965,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 1110.83
       },
@@ -73641,7 +73641,7 @@
         "anio": 1966,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 1207.81
       },
@@ -73649,7 +73649,7 @@
         "anio": 1967,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 1335.27
       },
@@ -73657,7 +73657,7 @@
         "anio": 1968,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 1480.69
       },
@@ -73665,7 +73665,7 @@
         "anio": 1969,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 1661.87
       },
@@ -73673,7 +73673,7 @@
         "anio": 1970,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 1852.35
       },
@@ -73681,7 +73681,7 @@
         "anio": 1971,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 2044.32
       },
@@ -73689,7 +73689,7 @@
         "anio": 1972,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 2246.48
       },
@@ -73697,7 +73697,7 @@
         "anio": 1973,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 2432.41
       },
@@ -73705,7 +73705,7 @@
         "anio": 1974,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 2614.5
       },
@@ -73713,7 +73713,7 @@
         "anio": 1975,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 2738.24
       },
@@ -73721,7 +73721,7 @@
         "anio": 1976,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 2946.46
       },
@@ -73729,7 +73729,7 @@
         "anio": 1977,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 3208.77
       },
@@ -73737,7 +73737,7 @@
         "anio": 1978,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 3567.75
       },
@@ -73745,7 +73745,7 @@
         "anio": 1979,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 4024.51
       },
@@ -73753,7 +73753,7 @@
         "anio": 1980,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 4502.84
       },
@@ -73761,7 +73761,7 @@
         "anio": 1981,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 4920.72
       },
@@ -73769,7 +73769,7 @@
         "anio": 1982,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 5115.01
       },
@@ -73777,7 +73777,7 @@
         "anio": 1983,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 5217.72
       },
@@ -73785,7 +73785,7 @@
         "anio": 1984,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 5730.12
       },
@@ -73793,7 +73793,7 @@
         "anio": 1985,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 6008.05
       },
@@ -73801,7 +73801,7 @@
         "anio": 1986,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 6455.18
       },
@@ -73809,7 +73809,7 @@
         "anio": 1987,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 6980.49
       },
@@ -73817,7 +73817,7 @@
         "anio": 1988,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 7595.44
       },
@@ -73825,7 +73825,7 @@
         "anio": 1989,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 8033.09
       },
@@ -73833,7 +73833,7 @@
         "anio": 1990,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 8652.51
       },
@@ -73841,7 +73841,7 @@
         "anio": 1991,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 9064.02
       },
@@ -73849,7 +73849,7 @@
         "anio": 1992,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 9659.34
       },
@@ -73857,7 +73857,7 @@
         "anio": 1993,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 10212.28
       },
@@ -73865,7 +73865,7 @@
         "anio": 1994,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 10876.42
       },
@@ -73873,7 +73873,7 @@
         "anio": 1995,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 11579.18
       },
@@ -73881,7 +73881,7 @@
         "anio": 1996,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 12173.16
       },
@@ -73889,7 +73889,7 @@
         "anio": 1997,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 12817.64
       },
@@ -73897,7 +73897,7 @@
         "anio": 1998,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 14304.4
       },
@@ -73905,7 +73905,7 @@
         "anio": 1999,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 15220.99
       },
@@ -73913,7 +73913,7 @@
         "anio": 2000,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 16192.13
       },
@@ -73921,7 +73921,7 @@
         "anio": 2001,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 18123.2
       },
@@ -73929,7 +73929,7 @@
         "anio": 2002,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 18731.46
       },
@@ -73937,7 +73937,7 @@
         "anio": 2003,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 19557.12
       },
@@ -73945,7 +73945,7 @@
         "anio": 2004,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 20988.99
       },
@@ -73953,7 +73953,7 @@
         "anio": 2005,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 21959.32
       },
@@ -73961,7 +73961,7 @@
         "anio": 2006,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 22935.94
       },
@@ -73969,7 +73969,7 @@
         "anio": 2007,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 23664.88
       },
@@ -73977,7 +73977,7 @@
         "anio": 2008,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 24898.33
       },
@@ -73985,7 +73985,7 @@
         "anio": 2009,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 25768.73
       },
@@ -73993,7 +73993,7 @@
         "anio": 2010,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 26414.88
       },
@@ -74001,7 +74001,7 @@
         "anio": 2011,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 27170.08
       },
@@ -74009,7 +74009,7 @@
         "anio": 2012,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 27742.02
       },
@@ -74017,7 +74017,7 @@
         "anio": 2013,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 28212.05
       },
@@ -74025,7 +74025,7 @@
         "anio": 2014,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 28576.1
       },
@@ -74033,7 +74033,7 @@
         "anio": 2015,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 29242.04
       },
@@ -74041,7 +74041,7 @@
         "anio": 2016,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 29978.09
       },
@@ -74049,7 +74049,7 @@
         "anio": 2017,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 30328.48
       },
@@ -74057,7 +74057,7 @@
         "anio": 2018,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 30679.92
       },
@@ -74065,7 +74065,7 @@
         "anio": 2019,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 31830.53
       },
@@ -74073,7 +74073,7 @@
         "anio": 2020,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 31427.1
       },
@@ -74081,7 +74081,7 @@
         "anio": 2021,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 32618.87
       },
@@ -74089,7 +74089,7 @@
         "anio": 2022,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 35353.56
       },
@@ -74097,7 +74097,7 @@
         "anio": 2023,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 36980.77
       },
@@ -74105,7 +74105,7 @@
         "anio": 2024,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 39353.22
       },
@@ -74113,7 +74113,7 @@
         "anio": 2025,
         "clase": "Pais",
         "codigo": "PRI",
-        "nombre": "Puerto Rico (US)",
+        "nombre": "Puerto Rico",
         "orden": 2,
         "valor": 40620.15
       },
@@ -76372,454 +76372,6 @@
         "nombre": "San Marino",
         "orden": 2,
         "valor": 59871.33
-      },
-      {
-        "anio": 1970,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 479.37
-      },
-      {
-        "anio": 1971,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 470.05
-      },
-      {
-        "anio": 1972,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 511.23
-      },
-      {
-        "anio": 1973,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 676.48
-      },
-      {
-        "anio": 1974,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 682.84
-      },
-      {
-        "anio": 1975,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 693.15
-      },
-      {
-        "anio": 1976,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 585.23
-      },
-      {
-        "anio": 1977,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 538.96
-      },
-      {
-        "anio": 1978,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 586.87
-      },
-      {
-        "anio": 1979,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 683.16
-      },
-      {
-        "anio": 1980,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 828.69
-      },
-      {
-        "anio": 1981,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 829.89
-      },
-      {
-        "anio": 1982,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 783.43
-      },
-      {
-        "anio": 1983,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 719.59
-      },
-      {
-        "anio": 1984,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 735.13
-      },
-      {
-        "anio": 1985,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 761.41
-      },
-      {
-        "anio": 1986,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1043.0
-      },
-      {
-        "anio": 1987,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1017.85
-      },
-      {
-        "anio": 1988,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 846.6
-      },
-      {
-        "anio": 1989,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 821.36
-      },
-      {
-        "anio": 1990,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 970.06
-      },
-      {
-        "anio": 1991,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 855.11
-      },
-      {
-        "anio": 1992,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 740.47
-      },
-      {
-        "anio": 1993,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 963.79
-      },
-      {
-        "anio": 1994,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 989.5
-      },
-      {
-        "anio": 1995,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 768.71
-      },
-      {
-        "anio": 1996,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 987.05
-      },
-      {
-        "anio": 1997,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 661.67
-      },
-      {
-        "anio": 1998,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 513.57
-      },
-      {
-        "anio": 1999,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 542.69
-      },
-      {
-        "anio": 2000,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 529.09
-      },
-      {
-        "anio": 2001,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 518.88
-      },
-      {
-        "anio": 2002,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 568.1
-      },
-      {
-        "anio": 2003,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 663.7
-      },
-      {
-        "anio": 2004,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 726.56
-      },
-      {
-        "anio": 2005,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 844.17
-      },
-      {
-        "anio": 2006,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 861.97
-      },
-      {
-        "anio": 2007,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 878.89
-      },
-      {
-        "anio": 2008,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1081.87
-      },
-      {
-        "anio": 2009,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1128.28
-      },
-      {
-        "anio": 2010,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1045.21
-      },
-      {
-        "anio": 2011,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1219.8
-      },
-      {
-        "anio": 2012,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1210.79
-      },
-      {
-        "anio": 2013,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1382.58
-      },
-      {
-        "anio": 2014,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1489.68
-      },
-      {
-        "anio": 2015,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1298.11
-      },
-      {
-        "anio": 2016,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1434.87
-      },
-      {
-        "anio": 2017,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1555.79
-      },
-      {
-        "anio": 2018,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1825.6
-      },
-      {
-        "anio": 2019,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 1935.29
-      },
-      {
-        "anio": 2020,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 2167.22
-      },
-      {
-        "anio": 2021,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 2362.59
-      },
-      {
-        "anio": 2022,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 2389.74
-      },
-      {
-        "anio": 2023,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 2990.66
-      },
-      {
-        "anio": 2024,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 3502.62
-      },
-      {
-        "anio": 2025,
-        "clase": "Pais",
-        "codigo": "STP",
-        "nombre": "Sao Tome and Principe",
-        "orden": 2,
-        "valor": 4084.4
       },
       {
         "anio": 1960,
@@ -80889,7 +80441,7 @@
         "anio": 1960,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 62.74
       },
@@ -80897,7 +80449,7 @@
         "anio": 1961,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 64.92
       },
@@ -80905,7 +80457,7 @@
         "anio": 1962,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 67.17
       },
@@ -80913,7 +80465,7 @@
         "anio": 1963,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 69.49
       },
@@ -80921,7 +80473,7 @@
         "anio": 1964,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 71.89
       },
@@ -80929,7 +80481,7 @@
         "anio": 1965,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 74.35
       },
@@ -80937,7 +80489,7 @@
         "anio": 1966,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 76.48
       },
@@ -80945,7 +80497,7 @@
         "anio": 1967,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 78.67
       },
@@ -80953,7 +80505,7 @@
         "anio": 1968,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 80.84
       },
@@ -80961,7 +80513,7 @@
         "anio": 1969,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 84.14
       },
@@ -80969,7 +80521,7 @@
         "anio": 1970,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 93.08
       },
@@ -80977,7 +80529,7 @@
         "anio": 1971,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 90.43
       },
@@ -80985,7 +80537,7 @@
         "anio": 1972,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 113.69
       },
@@ -80993,7 +80545,7 @@
         "anio": 1973,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 119.56
       },
@@ -81001,7 +80553,7 @@
         "anio": 1974,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 137.89
       },
@@ -81009,7 +80561,7 @@
         "anio": 1975,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 177.81
       },
@@ -81017,7 +80569,7 @@
         "anio": 1976,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 199.58
       },
@@ -81025,7 +80577,7 @@
         "anio": 1977,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 111.18
       },
@@ -81033,7 +80585,7 @@
         "anio": 1978,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 117.26
       },
@@ -81041,7 +80593,7 @@
         "anio": 1979,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 108.19
       },
@@ -81049,7 +80601,7 @@
         "anio": 1980,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 101.5
       },
@@ -81057,7 +80609,7 @@
         "anio": 1981,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 116.88
       },
@@ -81065,7 +80617,7 @@
         "anio": 1982,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 129.01
       },
@@ -81073,7 +80625,7 @@
         "anio": 1983,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 118.64
       },
@@ -81081,7 +80633,7 @@
         "anio": 1984,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 122.49
       },
@@ -81089,7 +80641,7 @@
         "anio": 1985,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 130.83
       },
@@ -81097,7 +80649,7 @@
         "anio": 1986,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 131.41
       },
@@ -81105,7 +80657,7 @@
         "anio": 1987,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 140.97
       },
@@ -81113,7 +80665,7 @@
         "anio": 1988,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 145.34
       },
@@ -81121,7 +80673,7 @@
         "anio": 1989,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 166.04
       },
@@ -81129,7 +80681,7 @@
         "anio": 1990,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 145.6
       },
@@ -81137,7 +80689,7 @@
         "anio": 1991,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 105.37
       },
@@ -81145,7 +80697,7 @@
         "anio": 1992,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 109.2
       },
@@ -81153,7 +80705,7 @@
         "anio": 1993,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 188.6
       },
@@ -81161,7 +80713,7 @@
         "anio": 1994,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 210.79
       },
@@ -81169,7 +80721,7 @@
         "anio": 1995,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 210.67
       },
@@ -81177,7 +80729,7 @@
         "anio": 1996,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 237.24
       },
@@ -81185,7 +80737,7 @@
         "anio": 1997,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 280.11
       },
@@ -81193,7 +80745,7 @@
         "anio": 1998,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 363.2
       },
@@ -81201,7 +80753,7 @@
         "anio": 1999,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 358.66
       },
@@ -81209,7 +80761,7 @@
         "anio": 2000,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 386.12
       },
@@ -81217,7 +80769,7 @@
         "anio": 2001,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 244.91
       },
@@ -81225,7 +80777,7 @@
         "anio": 2002,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 229.6
       },
@@ -81233,7 +80785,7 @@
         "anio": 2003,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 286.27
       },
@@ -81241,7 +80793,7 @@
         "anio": 2004,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 375.41
       },
@@ -81249,7 +80801,7 @@
         "anio": 2005,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 439.98
       },
@@ -81257,7 +80809,7 @@
         "anio": 2006,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 458.0
       },
@@ -81265,7 +80817,7 @@
         "anio": 2007,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 479.64
       },
@@ -81273,7 +80825,7 @@
         "anio": 2008,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 507.04
       },
@@ -81281,7 +80833,7 @@
         "anio": 2009,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 246.51
       },
@@ -81289,7 +80841,7 @@
         "anio": 2010,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 219.2
       },
@@ -81297,7 +80849,7 @@
         "anio": 2011,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 235.33
       },
@@ -81305,7 +80857,7 @@
         "anio": 2012,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 350.26
       },
@@ -81313,7 +80865,7 @@
         "anio": 2013,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 393.4
       },
@@ -81321,7 +80873,7 @@
         "anio": 2014,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 429.43
       },
@@ -81329,7 +80881,7 @@
         "anio": 2015,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 445.58
       },
@@ -81337,7 +80889,7 @@
         "anio": 2016,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 460.93
       },
@@ -81345,7 +80897,7 @@
         "anio": 2017,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 510.94
       },
@@ -81353,7 +80905,7 @@
         "anio": 2018,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 509.5
       },
@@ -81361,7 +80913,7 @@
         "anio": 2019,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 539.95
       },
@@ -81369,7 +80921,7 @@
         "anio": 2020,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 518.16
       },
@@ -81377,7 +80929,7 @@
         "anio": 2021,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 549.06
       },
@@ -81385,7 +80937,7 @@
         "anio": 2022,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 573.14
       },
@@ -81393,7 +80945,7 @@
         "anio": 2023,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 596.89
       },
@@ -81401,7 +80953,7 @@
         "anio": 2024,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 629.54
       },
@@ -81409,7 +80961,7 @@
         "anio": 2025,
         "clase": "Pais",
         "codigo": "SOM",
-        "nombre": "Somalia, Fed. Rep.",
+        "nombre": "Somalia, Federal Republic of",
         "orden": 2,
         "valor": 661.17
       },
@@ -87134,6 +86686,454 @@
         "valor": 1056.78
       },
       {
+        "anio": 1970,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 479.37
+      },
+      {
+        "anio": 1971,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 470.05
+      },
+      {
+        "anio": 1972,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 511.23
+      },
+      {
+        "anio": 1973,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 676.48
+      },
+      {
+        "anio": 1974,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 682.84
+      },
+      {
+        "anio": 1975,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 693.15
+      },
+      {
+        "anio": 1976,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 585.23
+      },
+      {
+        "anio": 1977,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 538.96
+      },
+      {
+        "anio": 1978,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 586.87
+      },
+      {
+        "anio": 1979,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 683.16
+      },
+      {
+        "anio": 1980,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 828.69
+      },
+      {
+        "anio": 1981,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 829.89
+      },
+      {
+        "anio": 1982,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 783.43
+      },
+      {
+        "anio": 1983,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 719.59
+      },
+      {
+        "anio": 1984,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 735.13
+      },
+      {
+        "anio": 1985,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 761.41
+      },
+      {
+        "anio": 1986,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1043.0
+      },
+      {
+        "anio": 1987,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1017.85
+      },
+      {
+        "anio": 1988,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 846.6
+      },
+      {
+        "anio": 1989,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 821.36
+      },
+      {
+        "anio": 1990,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 970.06
+      },
+      {
+        "anio": 1991,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 855.11
+      },
+      {
+        "anio": 1992,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 740.47
+      },
+      {
+        "anio": 1993,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 963.79
+      },
+      {
+        "anio": 1994,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 989.5
+      },
+      {
+        "anio": 1995,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 768.71
+      },
+      {
+        "anio": 1996,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 987.05
+      },
+      {
+        "anio": 1997,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 661.67
+      },
+      {
+        "anio": 1998,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 513.57
+      },
+      {
+        "anio": 1999,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 542.69
+      },
+      {
+        "anio": 2000,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 529.09
+      },
+      {
+        "anio": 2001,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 518.88
+      },
+      {
+        "anio": 2002,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 568.1
+      },
+      {
+        "anio": 2003,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 663.7
+      },
+      {
+        "anio": 2004,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 726.56
+      },
+      {
+        "anio": 2005,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 844.17
+      },
+      {
+        "anio": 2006,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 861.97
+      },
+      {
+        "anio": 2007,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 878.89
+      },
+      {
+        "anio": 2008,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1081.87
+      },
+      {
+        "anio": 2009,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1128.28
+      },
+      {
+        "anio": 2010,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1045.21
+      },
+      {
+        "anio": 2011,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1219.8
+      },
+      {
+        "anio": 2012,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1210.79
+      },
+      {
+        "anio": 2013,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1382.58
+      },
+      {
+        "anio": 2014,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1489.68
+      },
+      {
+        "anio": 2015,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1298.11
+      },
+      {
+        "anio": 2016,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1434.87
+      },
+      {
+        "anio": 2017,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1555.79
+      },
+      {
+        "anio": 2018,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1825.6
+      },
+      {
+        "anio": 2019,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 1935.29
+      },
+      {
+        "anio": 2020,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 2167.22
+      },
+      {
+        "anio": 2021,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 2362.59
+      },
+      {
+        "anio": 2022,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 2389.74
+      },
+      {
+        "anio": 2023,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 2990.66
+      },
+      {
+        "anio": 2024,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 3502.62
+      },
+      {
+        "anio": 2025,
+        "clase": "Pais",
+        "codigo": "STP",
+        "nombre": "São Tomé and Príncipe",
+        "orden": 2,
+        "valor": 4084.4
+      },
+      {
         "anio": 1990,
         "clase": "Pais",
         "codigo": "TJK",
@@ -90750,534 +90750,6 @@
         "valor": 4656.64
       },
       {
-        "anio": 1960,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 267.09
-      },
-      {
-        "anio": 1961,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 274.35
-      },
-      {
-        "anio": 1962,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 298.24
-      },
-      {
-        "anio": 1963,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 337.02
-      },
-      {
-        "anio": 1964,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 354.37
-      },
-      {
-        "anio": 1965,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 369.97
-      },
-      {
-        "anio": 1966,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 424.98
-      },
-      {
-        "anio": 1967,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 459.45
-      },
-      {
-        "anio": 1968,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 501.12
-      },
-      {
-        "anio": 1969,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 543.95
-      },
-      {
-        "anio": 1970,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 487.57
-      },
-      {
-        "anio": 1971,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 430.9
-      },
-      {
-        "anio": 1972,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 537.34
-      },
-      {
-        "anio": 1973,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 661.08
-      },
-      {
-        "anio": 1974,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 880.73
-      },
-      {
-        "anio": 1975,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1121.54
-      },
-      {
-        "anio": 1976,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1227.92
-      },
-      {
-        "anio": 1977,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1371.96
-      },
-      {
-        "anio": 1978,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1510.19
-      },
-      {
-        "anio": 1979,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 2013.37
-      },
-      {
-        "anio": 1980,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1515.65
-      },
-      {
-        "anio": 1981,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1536.67
-      },
-      {
-        "anio": 1982,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1360.24
-      },
-      {
-        "anio": 1983,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1275.68
-      },
-      {
-        "anio": 1984,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1209.05
-      },
-      {
-        "anio": 1985,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1326.43
-      },
-      {
-        "anio": 1986,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1461.5
-      },
-      {
-        "anio": 1987,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1649.96
-      },
-      {
-        "anio": 1988,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1685.69
-      },
-      {
-        "anio": 1989,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 1948.59
-      },
-      {
-        "anio": 1990,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 2689.53
-      },
-      {
-        "anio": 1991,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 2649.27
-      },
-      {
-        "anio": 1992,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 2743.65
-      },
-      {
-        "anio": 1993,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 3057.94
-      },
-      {
-        "anio": 1994,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 2176.28
-      },
-      {
-        "anio": 1995,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 3845.99
-      },
-      {
-        "anio": 1996,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 4041.36
-      },
-      {
-        "anio": 1997,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 4197.38
-      },
-      {
-        "anio": 1998,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 4331.03
-      },
-      {
-        "anio": 1999,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 3973.78
-      },
-      {
-        "anio": 2000,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 4199.38
-      },
-      {
-        "anio": 2001,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 3052.23
-      },
-      {
-        "anio": 2002,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 3591.09
-      },
-      {
-        "anio": 2003,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 4649.64
-      },
-      {
-        "anio": 2004,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 5979.61
-      },
-      {
-        "anio": 2005,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 7331.85
-      },
-      {
-        "anio": 2006,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 7990.08
-      },
-      {
-        "anio": 2007,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 9766.92
-      },
-      {
-        "anio": 2008,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 10913.41
-      },
-      {
-        "anio": 2009,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 9076.92
-      },
-      {
-        "anio": 2010,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 10698.97
-      },
-      {
-        "anio": 2011,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 11373.64
-      },
-      {
-        "anio": 2012,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 11776.76
-      },
-      {
-        "anio": 2013,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 12635.56
-      },
-      {
-        "anio": 2014,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 12209.39
-      },
-      {
-        "anio": 2015,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 11064.65
-      },
-      {
-        "anio": 2016,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 10984.36
-      },
-      {
-        "anio": 2017,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 10756.39
-      },
-      {
-        "anio": 2018,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 9684.12
-      },
-      {
-        "anio": 2019,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 9395.23
-      },
-      {
-        "anio": 2020,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 8798.12
-      },
-      {
-        "anio": 2021,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 9981.76
-      },
-      {
-        "anio": 2022,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 10897.84
-      },
-      {
-        "anio": 2023,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 13375.09
-      },
-      {
-        "anio": 2024,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 15892.72
-      },
-      {
-        "anio": 2025,
-        "clase": "Pais",
-        "codigo": "TUR",
-        "nombre": "Turkiye",
-        "orden": 2,
-        "valor": 18599.44
-      },
-      {
         "anio": 1987,
         "clase": "Pais",
         "codigo": "TKM",
@@ -92228,6 +91700,534 @@
         "nombre": "Tuvalu",
         "orden": 2,
         "valor": 6041.45
+      },
+      {
+        "anio": 1960,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 267.09
+      },
+      {
+        "anio": 1961,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 274.35
+      },
+      {
+        "anio": 1962,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 298.24
+      },
+      {
+        "anio": 1963,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 337.02
+      },
+      {
+        "anio": 1964,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 354.37
+      },
+      {
+        "anio": 1965,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 369.97
+      },
+      {
+        "anio": 1966,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 424.98
+      },
+      {
+        "anio": 1967,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 459.45
+      },
+      {
+        "anio": 1968,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 501.12
+      },
+      {
+        "anio": 1969,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 543.95
+      },
+      {
+        "anio": 1970,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 487.57
+      },
+      {
+        "anio": 1971,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 430.9
+      },
+      {
+        "anio": 1972,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 537.34
+      },
+      {
+        "anio": 1973,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 661.08
+      },
+      {
+        "anio": 1974,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 880.73
+      },
+      {
+        "anio": 1975,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1121.54
+      },
+      {
+        "anio": 1976,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1227.92
+      },
+      {
+        "anio": 1977,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1371.96
+      },
+      {
+        "anio": 1978,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1510.19
+      },
+      {
+        "anio": 1979,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 2013.37
+      },
+      {
+        "anio": 1980,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1515.65
+      },
+      {
+        "anio": 1981,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1536.67
+      },
+      {
+        "anio": 1982,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1360.24
+      },
+      {
+        "anio": 1983,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1275.68
+      },
+      {
+        "anio": 1984,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1209.05
+      },
+      {
+        "anio": 1985,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1326.43
+      },
+      {
+        "anio": 1986,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1461.5
+      },
+      {
+        "anio": 1987,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1649.96
+      },
+      {
+        "anio": 1988,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1685.69
+      },
+      {
+        "anio": 1989,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 1948.59
+      },
+      {
+        "anio": 1990,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 2689.53
+      },
+      {
+        "anio": 1991,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 2649.27
+      },
+      {
+        "anio": 1992,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 2743.65
+      },
+      {
+        "anio": 1993,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 3057.94
+      },
+      {
+        "anio": 1994,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 2176.28
+      },
+      {
+        "anio": 1995,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 3845.99
+      },
+      {
+        "anio": 1996,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 4041.36
+      },
+      {
+        "anio": 1997,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 4197.38
+      },
+      {
+        "anio": 1998,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 4331.03
+      },
+      {
+        "anio": 1999,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 3973.78
+      },
+      {
+        "anio": 2000,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 4199.38
+      },
+      {
+        "anio": 2001,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 3052.23
+      },
+      {
+        "anio": 2002,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 3591.09
+      },
+      {
+        "anio": 2003,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 4649.64
+      },
+      {
+        "anio": 2004,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 5979.61
+      },
+      {
+        "anio": 2005,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 7331.85
+      },
+      {
+        "anio": 2006,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 7990.08
+      },
+      {
+        "anio": 2007,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 9766.92
+      },
+      {
+        "anio": 2008,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 10913.41
+      },
+      {
+        "anio": 2009,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 9076.92
+      },
+      {
+        "anio": 2010,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 10698.97
+      },
+      {
+        "anio": 2011,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 11373.64
+      },
+      {
+        "anio": 2012,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 11776.76
+      },
+      {
+        "anio": 2013,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 12635.56
+      },
+      {
+        "anio": 2014,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 12209.39
+      },
+      {
+        "anio": 2015,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 11064.65
+      },
+      {
+        "anio": 2016,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 10984.36
+      },
+      {
+        "anio": 2017,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 10756.39
+      },
+      {
+        "anio": 2018,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 9684.12
+      },
+      {
+        "anio": 2019,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 9395.23
+      },
+      {
+        "anio": 2020,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 8798.12
+      },
+      {
+        "anio": 2021,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 9981.76
+      },
+      {
+        "anio": 2022,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 10897.84
+      },
+      {
+        "anio": 2023,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 13375.09
+      },
+      {
+        "anio": 2024,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 15892.72
+      },
+      {
+        "anio": 2025,
+        "clase": "Pais",
+        "codigo": "TUR",
+        "nombre": "Türkiye",
+        "orden": 2,
+        "valor": 18599.44
       },
       {
         "anio": 1960,
@@ -96313,7 +96313,7 @@
         "anio": 1985,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 238.65
       },
@@ -96321,7 +96321,7 @@
         "anio": 1986,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 436.42
       },
@@ -96329,7 +96329,7 @@
         "anio": 1987,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 595.25
       },
@@ -96337,7 +96337,7 @@
         "anio": 1988,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 404.56
       },
@@ -96345,7 +96345,7 @@
         "anio": 1989,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 98.11
       },
@@ -96353,7 +96353,7 @@
         "anio": 1990,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 98.8
       },
@@ -96361,7 +96361,7 @@
         "anio": 1991,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 143.72
       },
@@ -96369,7 +96369,7 @@
         "anio": 1992,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 144.55
       },
@@ -96377,7 +96377,7 @@
         "anio": 1993,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 189.42
       },
@@ -96385,7 +96385,7 @@
         "anio": 1994,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 229.86
       },
@@ -96393,7 +96393,7 @@
         "anio": 1995,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 287.8
       },
@@ -96401,7 +96401,7 @@
         "anio": 1996,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 337.05
       },
@@ -96409,7 +96409,7 @@
         "anio": 1997,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 361.64
       },
@@ -96417,7 +96417,7 @@
         "anio": 1998,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 361.35
       },
@@ -96425,7 +96425,7 @@
         "anio": 1999,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 375.99
       },
@@ -96433,7 +96433,7 @@
         "anio": 2000,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 404.03
       },
@@ -96441,7 +96441,7 @@
         "anio": 2001,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 419.21
       },
@@ -96449,7 +96449,7 @@
         "anio": 2002,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 445.13
       },
@@ -96457,7 +96457,7 @@
         "anio": 2003,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 497.12
       },
@@ -96465,7 +96465,7 @@
         "anio": 2004,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 565.45
       },
@@ -96473,7 +96473,7 @@
         "anio": 2005,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 710.75
       },
@@ -96481,7 +96481,7 @@
         "anio": 2006,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 807.76
       },
@@ -96489,7 +96489,7 @@
         "anio": 2007,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 925.64
       },
@@ -96497,7 +96497,7 @@
         "anio": 2008,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 1163.83
       },
@@ -96505,7 +96505,7 @@
         "anio": 2009,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 1226.17
       },
@@ -96513,7 +96513,7 @@
         "anio": 2010,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 1683.16
       },
@@ -96521,7 +96521,7 @@
         "anio": 2011,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 1950.93
       },
@@ -96529,7 +96529,7 @@
         "anio": 2012,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 2185.12
       },
@@ -96537,7 +96537,7 @@
         "anio": 2013,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 2359.52
       },
@@ -96545,7 +96545,7 @@
         "anio": 2014,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 2546.38
       },
@@ -96553,7 +96553,7 @@
         "anio": 2015,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 2577.57
       },
@@ -96561,7 +96561,7 @@
         "anio": 2016,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 2735.06
       },
@@ -96569,7 +96569,7 @@
         "anio": 2017,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 2956.11
       },
@@ -96577,7 +96577,7 @@
         "anio": 2018,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 3222.31
       },
@@ -96585,7 +96585,7 @@
         "anio": 2019,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 3440.9
       },
@@ -96593,7 +96593,7 @@
         "anio": 2020,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 3534.04
       },
@@ -96601,7 +96601,7 @@
         "anio": 2021,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 3704.19
       },
@@ -96609,7 +96609,7 @@
         "anio": 2022,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 4147.7
       },
@@ -96617,7 +96617,7 @@
         "anio": 2023,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 4322.83
       },
@@ -96625,7 +96625,7 @@
         "anio": 2024,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 4716.66
       },
@@ -96633,7 +96633,7 @@
         "anio": 2025,
         "clase": "Pais",
         "codigo": "VNM",
-        "nombre": "Viet Nam",
+        "nombre": "Vietnam",
         "orden": 2,
         "valor": 5065.99
       },
@@ -98648,12 +98648,12 @@
           "Congo, Dem. Rep.",
           "Congo, Rep.",
           "Costa Rica",
-          "Cote d'Ivoire",
           "Croatia",
           "Cuba",
-          "Curacao",
+          "Curaçao",
           "Cyprus",
           "Czechia",
+          "Côte d’Ivoire",
           "Denmark",
           "Djibouti",
           "Dominica",
@@ -98757,14 +98757,13 @@
           "Philippines",
           "Poland",
           "Portugal",
-          "Puerto Rico (US)",
+          "Puerto Rico",
           "Qatar",
           "Romania",
           "Russian Federation",
           "Rwanda",
           "Samoa",
           "San Marino",
-          "Sao Tome and Principe",
           "Saudi Arabia",
           "Senegal",
           "Serbia",
@@ -98775,7 +98774,7 @@
           "Slovak Republic",
           "Slovenia",
           "Solomon Islands",
-          "Somalia, Fed. Rep.",
+          "Somalia, Federal Republic of",
           "South Africa",
           "South Sudan",
           "Spain",
@@ -98789,6 +98788,7 @@
           "Sweden",
           "Switzerland",
           "Syrian Arab Republic",
+          "São Tomé and Príncipe",
           "Tajikistan",
           "Tanzania",
           "Thailand",
@@ -98797,10 +98797,10 @@
           "Tonga",
           "Trinidad and Tobago",
           "Tunisia",
-          "Turkiye",
           "Turkmenistan",
           "Turks and Caicos Islands",
           "Tuvalu",
+          "Türkiye",
           "Uganda",
           "Ukraine",
           "United Arab Emirates",
@@ -98810,7 +98810,7 @@
           "Uzbekistan",
           "Vanuatu",
           "Venezuela, RB",
-          "Viet Nam",
+          "Vietnam",
           "Virgin Islands (U.S.)",
           "West Bank and Gaza",
           "Yemen, Rep.",
@@ -98865,12 +98865,12 @@
           "COD",
           "COG",
           "CRI",
-          "CIV",
           "HRV",
           "CUB",
           "CUW",
           "CYP",
           "CZE",
+          "CIV",
           "DNK",
           "DJI",
           "DMA",
@@ -98981,7 +98981,6 @@
           "RWA",
           "WSM",
           "SMR",
-          "STP",
           "SAU",
           "SEN",
           "SRB",
@@ -99006,6 +99005,7 @@
           "SWE",
           "CHE",
           "SYR",
+          "STP",
           "TJK",
           "TZA",
           "THA",
@@ -99014,10 +99014,10 @@
           "TON",
           "TTO",
           "TUN",
-          "TUR",
           "TKM",
           "TCA",
           "TUV",
+          "TUR",
           "UGA",
           "UKR",
           "ARE",

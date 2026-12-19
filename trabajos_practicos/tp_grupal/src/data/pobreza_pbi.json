@@ -273,7 +273,7 @@
   },
   {
     "codigo": "CIV",
-    "nombre": "Cote d'Ivoire",
+    "nombre": "Côte d’Ivoire",
     "region": "Sub-Saharan Africa",
     "anio": 2021,
     "pbi": 2455.98,
@@ -449,7 +449,7 @@
   },
   {
     "codigo": "VNM",
-    "nombre": "Viet Nam",
+    "nombre": "Vietnam",
     "region": "East Asia & Pacific",
     "anio": 2022,
     "pbi": 4147.7,
@@ -489,11 +489,11 @@
   },
   {
     "codigo": "TUR",
-    "nombre": "Turkiye",
+    "nombre": "Türkiye",
     "region": "Europe & Central Asia",
     "anio": 2022,
     "pbi": 10897.84,
-    "pobreza": 0.56
+    "pobreza": 0.55
   },
   {
     "codigo": "MEX",
@@ -893,6 +893,6 @@
     "region": "Latin America & Caribbean",
     "anio": 2024,
     "pbi": 24308.5,
-    "pobreza": 0.18
+    "pobreza": 0.17
   }
 ]
