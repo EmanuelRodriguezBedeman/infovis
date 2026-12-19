@@ -142,19 +142,18 @@
         <header class="movement-head">
           <h2>¿Qué género se queda con el tiempo, y en qué se divide?</h2>
           <p>
-            El catálogo tiene ocho géneros: Metal, Punk, Rock, Blues, Hardcore, Rap,
-            Jazz y un resto llamado Otro. El metal suma 1.526 reproducciones entre
-            65 artistas. El punk suma 874 entre solo 18. Uno se abre. El otro insiste.
+            Mi catálogo tiene ocho géneros: Metal, Punk, Rock, Blues, Hardcore, Rap,
+            Jazz y un resto llamado Otro. Hay un universo de escucha en horas, sumergiendose por subgenero al clickear.
           </p>
         </header>
         <div class="chart-slot">
           <div class="tableauPlaceholder" id="viz1797454336130" style="position: relative">
-            <noscript><a href="#"><img alt="Qué género y subgénero se lleva todo mi tiempo" src="https://public.tableau.com/static/images/Yo/YouTubeMusicTreemap/TreemapGeneroySubgenero/1_rss.png" style="border: none" /></a></noscript>
+            <noscript><a href="https://public.tableau.com/views/YouTubeMusicTreemap/TreemapDashboard"><img alt="Qué género y subgénero se lleva todo mi tiempo" src="https://public.tableau.com/static/images/Yo/YouTubeMusicTreemap/TreemapGeneroySubgenero/1_rss.png" style="border: none" /></a></noscript>
             <object class="tableauViz" style="display:none;">
               <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
               <param name="embed_code_version" value="3" />
               <param name="site_root" value="" />
-              <param name="name" value="YouTubeMusicTreemap&#47;TreemapGeneroySubgenero" />
+              <param name="name" value="YouTubeMusicTreemap&#47;TreemapDashboard" />
               <param name="tabs" value="no" />
               <param name="toolbar" value="yes" />
               <param name="static_image" value="https://public.tableau.com/static/images/Yo/YouTubeMusicTreemap/TreemapGeneroySubgenero/1.png" />
@@ -179,12 +178,17 @@
         </div>
       </section>
 
-      <aside class="coda">
-        <p class="tool">Coda</p>
+      <aside class="fuente-datos" aria-label="Fuente de datos">
+        <p class="tool">Fuente de datos</p>
         <p>
-          Lo que suena dura, en la mediana, 246 segundos: cerca de cuatro minutos.
-          Las excepciones son piezas largas. <em>Echoes</em> de Pink Floyd pasa los
-          veinte minutos. Un registro en vivo de Metallica llega a más de dos horas.
+          Historial de reproducciones de <strong>YouTube Music</strong> exportado con
+          <a href="https://takeout.google.com/" target="_blank" rel="noopener">Google Takeout</a>
+          (<code>watch-history.json</code>, filtrado por <code>header = "YouTube Music"</code>).
+          Se enriqueció con la
+          <a href="https://developers.google.com/youtube/v3" target="_blank" rel="noopener">YouTube Data API v3</a>
+          para la duración exacta de cada tema y con
+          <a href="https://musicbrainz.org/doc/MusicBrainz_API" target="_blank" rel="noopener">MusicBrainz</a>
+          para los géneros y subgéneros; los artistas sin género en MusicBrainz se completaron manualmente.
         </p>
       </aside>
 
