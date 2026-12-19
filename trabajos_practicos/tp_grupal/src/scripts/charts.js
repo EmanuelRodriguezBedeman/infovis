@@ -382,7 +382,7 @@ function setupCountryPanel(dataByCode, allRecords, onChange) {
   if (!primaryHost || !compareBody || !compareSelect || !clearButton) return null;
 
   const defaultReadout =
-    "Haga clic en un país para ver su detalle y compararlo con otro.";
+    "Haga clic en un país y luego en otro para verlos y compararlos.";
   const selection = { primary: null, compare: null };
   const sortedRecords = allRecords
     .slice()
@@ -434,7 +434,9 @@ function setupCountryPanel(dataByCode, allRecords, onChange) {
     }
     if (!selection.compare) {
       compareBody.appendChild(
-        emptyMessage("Elija un país en el selector para comparar."),
+        emptyMessage(
+          "Haga clic en otro país del mapa o elíjalo en el selector para comparar.",
+        ),
       );
       return;
     }
@@ -455,17 +457,51 @@ function setupCountryPanel(dataByCode, allRecords, onChange) {
     if (readout) {
       readout.textContent =
         "Seleccionado: " + dataByCode.get(code).nombre +
-        ". Elija otro país para comparar o use CLEAR para deseleccionar.";
+        ". Haga clic en otro país para comparar o use CLEAR para deseleccionar.";
     }
     notify();
   }
 
   function setCompare(code) {
-    selection.compare =
+    const next =
       code && code !== selection.primary && dataByCode.has(code) ? code : null;
-    compareSelect.value = selection.compare || "";
+    selection.compare = next;
+    compareSelect.value = next || "";
     renderCompare();
+    if (readout) {
+      if (next) {
+        readout.textContent =
+          "Comparando " + dataByCode.get(selection.primary).nombre +
+          " con " + dataByCode.get(next).nombre +
+          ". Haga clic en otro país para cambiar la comparación o use CLEAR.";
+      } else if (selection.primary) {
+        readout.textContent =
+          "Seleccionado: " + dataByCode.get(selection.primary).nombre +
+          ". Haga clic en otro país para comparar o use CLEAR para deseleccionar.";
+      } else {
+        readout.textContent = defaultReadout;
+      }
+    }
     notify();
+  }
+
+  // Un clic elige el país principal; el siguiente, el de comparación. Volver a
+  // tocar un país ya elegido lo quita (el principal arrastra a la comparación).
+  function toggleFromMap(code) {
+    if (!dataByCode.has(code)) return;
+    if (selection.primary === code) {
+      clearSelection();
+      return;
+    }
+    if (selection.compare === code) {
+      setCompare(null);
+      return;
+    }
+    if (!selection.primary) {
+      selectPrimary(code);
+      return;
+    }
+    setCompare(code);
   }
 
   function clearSelection() {
@@ -489,6 +525,7 @@ function setupCountryPanel(dataByCode, allRecords, onChange) {
 
   return {
     selectPrimary,
+    toggleFromMap,
     getSelection: () => ({ ...selection }),
   };
 }
@@ -549,15 +586,6 @@ async function drawMap() {
     .fitExtent([[8, 8], [width - 8, height - 8]], { type: "Sphere" });
   const path = d3.geoPath(projection);
 
-  // Resalta en el mapa el país seleccionado y el de comparación.
-  function updateHighlights(selection) {
-    svg.selectAll("path.country")
-      .classed("is-primary", (d) => featureCode(d) === selection.primary)
-      .classed("is-compare", (d) => featureCode(d) === selection.compare);
-  }
-
-  const panel = setupCountryPanel(dataByCode, indicators, updateHighlights);
-
   // Océano de fondo.
   svg.append("path")
     .datum({ type: "Sphere" })
@@ -591,9 +619,50 @@ async function drawMap() {
     .on("click", (event, d) => {
       const code = featureCode(d);
       if (code && dataByCode.has(code) && panel) {
-        panel.selectPrimary(code);
+        panel.toggleFromMap(code);
       }
     });
+
+  // Capa superior para resaltar los países elegidos: halo claro + borde de
+  // color, por encima del resto del mapa (que se atenúa por CSS).
+  const highlightLayer = svg.append("g")
+    .attr("class", "map-highlight")
+    .attr("aria-hidden", "true");
+
+  // Resalta en el mapa el país seleccionado y el de comparación.
+  function updateHighlights(selection) {
+    svg.classed("has-selection", Boolean(selection.primary));
+    svg.selectAll("path.country")
+      .classed("is-primary", (d) => featureCode(d) === selection.primary)
+      .classed("is-compare", (d) => featureCode(d) === selection.compare);
+
+    highlightLayer.selectAll("*").remove();
+    const selected = [
+      { code: selection.primary, className: "is-primary" },
+      { code: selection.compare, className: "is-compare" },
+    ].filter((item) => item.code);
+    const featuresFor = (code) =>
+      countries.filter((feature) => featureCode(feature) === code);
+
+    // Primero todos los halos y después los trazos de color, así el borde de
+    // un país elegido no tapa el halo del otro.
+    selected.forEach(({ code }) => {
+      featuresFor(code).forEach((feature) => {
+        highlightLayer.append("path")
+          .attr("class", "highlight-halo")
+          .attr("d", path(feature));
+      });
+    });
+    selected.forEach(({ code, className }) => {
+      featuresFor(code).forEach((feature) => {
+        highlightLayer.append("path")
+          .attr("class", "highlight-core " + className)
+          .attr("d", path(feature));
+      });
+    });
+  }
+
+  const panel = setupCountryPanel(dataByCode, indicators, updateHighlights);
 }
 
 // ---------------------------------------------------------------------------

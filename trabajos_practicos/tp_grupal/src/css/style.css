@@ -189,16 +189,27 @@ h1.paper {
 
 #chart-map svg { cursor: default; }
 #chart-map .country.has-data { cursor: pointer; }
-#chart-map .country.is-primary {
-  stroke: #b23a2f;
-  stroke-width: 2.4px;
-  paint-order: stroke;
+#chart-map .country { transition: opacity 160ms ease; }
+
+/* Al elegir países, el resto del mapa se atenúa para que los bordes resalten. */
+#chart-map svg.has-selection .country:not(.is-primary):not(.is-compare) {
+  opacity: 0.3;
 }
-#chart-map .country.is-compare {
-  stroke: #3d5a73;
-  stroke-width: 2.4px;
-  paint-order: stroke;
+
+/* Capa de resaltado: halo claro y borde de color por encima de todo el mapa. */
+#chart-map .map-highlight { pointer-events: none; }
+#chart-map .map-highlight path {
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
 }
+#chart-map .map-highlight .highlight-halo {
+  stroke: #f7f3ea;
+  stroke-width: 4.5;
+}
+#chart-map .map-highlight .highlight-core { stroke-width: 2; }
+#chart-map .map-highlight .highlight-core.is-primary { stroke: #3d5a73; }
+#chart-map .map-highlight .highlight-core.is-compare { stroke: #b23a2f; }
 
 .poverty-axis path,
 .poverty-axis line {
